@@ -136,11 +136,11 @@ Durante el Sprint 1, el equipo planificó, diseñó, implementó y desplegó el 
 | **Sprint n – 1 Retrospective Summary** | No aplica. Sprint inicial del ciclo del producto. |
 **Sprint Goal & User Stories**
 
-| Sprint Goal | Description |
-| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Sprint 1 Goal** | Nuestro enfoque está en diseñar una Landing Page clara y estructurada. Creemos que esto permitirá que los usuarios potenciales comprendan el valor del producto. Esto se confirmará cuando los usuarios puedan identificar el problema y la solución en la primera interacción. |
-| **Sprint 1 Velocity** | 14 Story Points |
-| **Sum of Story Points** | 14 Story Points |
+| Sprint Goal | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ------------------- |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Sprint 1 Goal** | Our focus is on dar a conocer Children Path a través de un portal web público que comunique la propuesta de valor, los beneficios diferenciados por tipo de usuario (familias, conductores y colegios) y las medidas de seguridad del servicio, acompañado de una primera versión navegable de la aplicación web que permita explorar la experiencia del producto. We believe it delivers a las familias, conductores y administradores de transporte escolar una comprensión rápida y confiable del servicio, aumentando su interés por solicitar una demostración o contactar al equipo. This will be confirmed when un visitante nuevo, desde cualquier dispositivo, pueda recorrer el portal, identificar el beneficio que corresponde a su rol y completar una solicitud de demostración o de contacto; y cuando un usuario pueda navegar la primera versión de la aplicación web y reconocer los módulos principales del producto sin asistencia |
+| **Sprint 1 Velocity** | 14 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| **Sum of Story Points** | 14 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
 #### **5.2.1.2. Aspect Leaders and Collaborators**
 
@@ -394,11 +394,11 @@ El alcance del incremento comprende el diseño de interfaces de usuario interact
 
 **Sprint Goal & User Stories**
 
-| Campo | Detalle |
-| :--- | :--- |
-| **Sprint 2 Goal** | **Our focus is on** delivering the core Frontend Web Application using Vue 3 and Vite, implementing interactive CRUD views, data tables, and reactive forms for students, boarding attendance, fleet units, assigned routes, and route incident logs consuming a mock API (`json-server`). <br><br>**We believe it delivers** an intuitive, accessible administrative interface allowing **school transport drivers and transport fleet administrators** to manage their operational rosters, record pupil attendance states, and inspect route milestones without server-side dependencies. <br><br>**This will be confirmed when** the frontend application executes locally (`npm run dev`) and passes UI functional checks, validating that form inputs mutate the client-side state correctly and display real-time feedback across responsive viewports. |
-| **Sprint 2 Velocity** | 16 Story Points |
-| **Sum of Story Points** | 16 Story Points (US12: 2 SP, US13: 2 SP, US14: 2 SP, US15: 2 SP, US19: 2 SP, US24: 2 SP, US26: 2 SP, US36: 2 SP) |
+| Campo | Detalle                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| :--- |:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Sprint 2 Goal** | Our focus is on ofrecer a los operadores de transporte escolar una aplicación web funcional y desplegada donde puedan gestionar su operación diaria (estudiantes, abordajes, flota, rutas e incidencias) sobre datos simulados, y consolidar el portal público con mejoras de accesibilidad, contenido y experiencia de navegación. We believe it delivers una experiencia operativa intuitiva y de baja curva de aprendizaje a conductores y administradores de flota, permitiéndoles completar sus tareas diarias desde cualquier navegador sin depender de infraestructura de servidor ni de asistencia técnica.  This will be confirmed when un operador pueda completar de extremo a extremo el flujo operativo principal —registrar un estudiante, marcar abordaje o ausencia, consultar el detalle de un vehículo y registrar una incidencia— en la aplicación desplegada, con retroalimentación visual inmediata y adaptación correcta a móvil y escritorio. |
+| **Sprint 2 Velocity** | 16 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Sum of Story Points** | 16 Story Points (US12: 2 SP, US13: 2 SP, US14: 2 SP, US15: 2 SP, US19: 2 SP, US24: 2 SP, US26: 2 SP, US36: 2 SP)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
 #### **5.2.2.2. Aspect Leaders and Collaborators**
 
@@ -673,11 +673,9 @@ El alcance priorizó el desarrollo de los Bounded Contexts funcionales y operati
 
 | Campo | Detalle |
 | :--- | :--- |
-| **Sprint 3 Goal** | **Our focus is on** delivering the foundational .NET Backend Web Services (`ChildrenPath.Platform`) over a four-week cycle, developing domain models, Entity Framework Core mappings, and documented RESTful API endpoints for Trips, Fleet, Students, Companies, Incidents, and Attendance contexts, alongside key UI refinements in the Landing Page.<br><br>**We believe it delivers** a robust, centralized transactional layer that enables **school transport operators, drivers, and fleet administrators** to persist trip lifecycles, register student boarding events, and query operational fleet data securely without reliance on mock servers, while providing visitors with a polished and transparent informational portal.<br><br>**This will be confirmed when** all implemented RESTful endpoints are exposed through Scalar/Swagger UI, return semantic HTTP status codes (200, 201, 202, 400, 404), successfully connect the Vue frontend with backend routes, and pass integration smoke tests over the relational database schema. |
+| **Sprint 3 Goal** | **Our focus is on** offering clearer product previews and legal transparency to new visitors, providing centralized operational control of fleets, school contracts, trips, alerts, and analytics to school transport companies, and providing reliable trip and student boarding traceability to drivers and parents.<br><br>**We believe it delivers** greater confidence in the platform to prospective visitors, higher operational visibility and efficiency to transport administrators, and greater peace of mind regarding student pickup and boarding to drivers and families.<br><br>**This will be confirmed when** new visitors can explore the mobile app previews, team profile, and legal terms on the landing page; transport administrators can manage vehicles, partner schools, students, and operational alerts directly in the web application with persistent records; and drivers can record trip lifecycles and student boarding events that remain available for real-time tracking and review. |
 | **Sprint 3 Velocity** | 24 Story Points |
-| **Sum of Story Points** | 24 Story Points (US01: 3 SP, US05: 3 SP, US07: 3 SP, US12: 2 SP, US14: 2 SP, US36: 2 SP, US65: 3 SP, US66: 3 SP, US68: 3 SP) |
-
-
+| **Sum of Story Points** | 24 Story Points (US01: 3 SP, US05: 3 SP, US07: 3 SP, US12: 2 SP, US14: 2 SP, US36: 2 SP, US65: 3 SP, US66: 3 SP, US68: 3 SP) |                                                                                                                                                                                                               
 
 #### **5.2.3.2. Aspect Leaders and Collaborators**
 
@@ -953,17 +951,17 @@ Durante el Sprint 3, los esfuerzos de desarrollo se enfocaron en la consolidaci�
 
 A continuación, se presentan las principales evidencias visuales de los componentes desarrollados y del Landing Page mejorado durante la iteración:
 
-* **Figura 5.1:** *Documentación interactiva de endpoints REST en Scalar (OpenAPI).*
+* **Figura 5.5:** *Documentación interactiva de endpoints REST en Scalar (OpenAPI).*
 <p align="center">
   <img src="../assets/chapter-5/scalar-api-evidence-sprint-3.png" width="85%" alt="Scalar API Evidence">
 </p>
 
-* **Figura 5.2:** *Vista general y optimización del Landing Page institucional.*
+* **Figura 5.6:** *Vista general y optimización del Landing Page institucional.*
 <p align="center">
   <img src="../assets/chapter-5/children-path-landing-page-sprint-3.png" width="85%" alt="Landing Page Evidence">
 </p>
 
-* **Figura 5.3:** *Panel operativo y flujos de abordaje integrados en el Frontend.*
+* **Figura 5.7:** *Panel operativo y flujos de abordaje integrados en el Frontend.*
 <p align="center">
   <img src="../assets/chapter-5/frontend-app-evidence-sprint-3.png" width="85%" alt="Frontend App Evidence">
 </p>
@@ -1032,12 +1030,12 @@ Esta sección presenta la ejecución operativa de la solución, mostrando las vi
 ##### **A. Visualización de Vistas del Sistema (Frontend)**
 A continuación se muestran las principales pantallas de la interfaz de usuario que evidencian la integración completa de los módulos desarrollados durante el Sprint 3:
 
-* **Figura 5.4:** *Panel Dashboard y métricas operativas generales del sistema.*
+* **Figura 5.8:** *Panel Dashboard y métricas operativas generales del sistema.*
 <p align="center">
   <img src="../assets/chapter-5/dashboard-web-application-sprint-3.png" width="85%" alt="Frontend Dashboard View">
 </p>
 
-* **Figura 5.5:** *Módulo de gestión de Trips y visualización de rutas escolares.*
+* **Figura 5.9:** *Módulo de gestión de Trips y visualización de rutas escolares.*
 <p align="center">
   <img src="../assets/chapter-5/frontend-app-evidence-sprint-3.png" width="85%" alt="Frontend Trips View">
 </p>
@@ -1132,6 +1130,596 @@ A continuación, se presentan las métricas de colaboración y actividad del rep
 | **Persistencia Transaccional con Entity Framework Core:** | La estandarización en el uso de repositorios base y mapeos relacionales estructurados facilitó la transición desde los datos simulados hacia una base de datos relacional robusta, garantizando la integridad de las operaciones transaccionales. |
 | **Documentación OpenAPI Automatizada con Scalar:** | Integrar la referencia interactiva de API mediante Scalar permitió estandarizar la especificación de los endpoints RESTful, facilitando la verificación de contratos de carga útil y códigos de estado HTTP de manera directa. |
 | **Integración Progresiva del Frontend con la API Real:** | Conectar de manera progresiva los componentes y tiendas Pinia del aplicativo web con los nuevos endpoints transaccionales del backend aseguró una transición fluida y validó la operatividad completa de los flujos del sistema. |
+
+### **5.2.4. Sprint 4**
+
+En esta sección se registra y detalla el avance alcanzado durante el Sprint 4 en términos de incremento de producto y trabajo colaborativo del equipo de **Children Path**, consolidando el cierre funcional del ecosistema web (Backend RESTful, Frontend y Landing Page).
+
+#### **5.2.4.1. Sprint Planning 4**
+
+Durante el Sprint 4, el equipo planificó, ejecutó y desplegó en producción la **versión final consolidada** de la plataforma **Children Path**, cerrando el ciclo de madurez del producto iniciado en sprints anteriores. El enfoque primordial de este incremento consistió en integrar de extremo a extremo los cuatro componentes del ecosistema —**Landing Page institucional**, **Frontend Web Application**, **Backend RESTful API** y **Base de Datos relacional**— sobre infraestructura en la nube, garantizando disponibilidad continua, comunicación cifrada mediante HTTPS y trazabilidad transaccional completa.
+
+El alcance priorizó los siguientes frentes: (1) **consolidación del contexto IAM**, incorporando el flujo completo de inicio de sesión, registro de usuarios y control de acceso basado en roles (RBAC) sobre los endpoints y las vistas del frontend; (2) **cierre y refactorización integral de los Bounded Contexts del backend**, activando los módulos de **Alerts**, **Analytics**, **Tracking** y **Dashboard**, además de completar **Attendance**, **Subscriptions**, **Assignments**, **Students**, **Drivers** y **Fleet**, junto con la estandarización transversal del núcleo **Shared**; (3) **despliegue productivo del backend** y su base de datos **MySQL** en infraestructura cloud, sustituyendo por completo el entorno local; (4) **cierre de la Landing Page** incorporando la sección del equipo, vistas previas de la aplicación móvil, apartados legales y correcciones finales de accesibilidad WCAG; y (5) **pruebas integrales** de punta a punta sobre el ecosistema desplegado, validando el flujo operativo completo del usuario.
+
+| **Sprint #** | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | |
+| **Date** | 2026-11-15 |
+| **Time** | 09:00 PM |
+| **Location** | Reunión virtual vía Google Meet |
+| **Prepared By** | Huaco Oliva, Luis Alonso |
+| **Attendees (to planning meeting)** | Huaco Oliva, Luis Alonso / Pareja Cáceres, Diana / Soto, Brandon |
+| **Sprint n – 1 Review Summary** | Entrega del backend RESTful en ASP.NET Core con los primeros Bounded Contexts funcionales (Trips, Fleet, Companies, Students, Attendance, Alerts, Analytics), documentación interactiva con Scalar/OpenAPI y conexión progresiva del Frontend con los endpoints reales. Como retroalimentación, se destacó la importancia de alinear los objetivos del sprint al valor ofrecido a cada segmento y completar el despliegue en la nube junto con los módulos pendientes. |
+| **Sprint n – 1 Retrospective Summary** | Se acordó priorizar el despliegue productivo del backend y la base de datos MySQL en la nube para eliminar la dependencia del entorno local, así como redistribuir el trabajo entre los tres integrantes para cerrar IAM, Tracking, Dashboard, Attendance, Subscriptions, Assignments, Students, Drivers, Fleet, Alerts y Analytics, y ejecutar una ronda final de pruebas de humo integrales antes del cierre. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | **Our focus is on** offering visitors a complete and accessible informational portal, and providing school transport companies, drivers, and families with the full online Children Path experience, including secure account access, operational alerts, and performance reports.<br><br>**We believe it delivers** greater confidence to prospective visitors and a ready-to-use, secure, all-in-one solution to school transport operators, administrators, drivers, and parents, centralizing daily operations and service communication across any device.<br><br>**This will be confirmed when** visitors can browse the public portal with full service details, and real users can sign up, sign in according to their role, complete end-to-end operational workflows, receive alerts, and review performance reports with continuous online availability. |
+| **Sprint 4 Velocity** | 22 Story Points |
+| **Sum of Story Points** | 22 Story Points (US15: 2 SP, US19: 2 SP, US37: 2 SP, US39: 3 SP, US48: 3 SP, US55: 3 SP, US71: 5 SP, US74: 2 SP) |
+
+#### **5.2.4.2. Aspect Leaders and Collaborators**
+
+Para coordinar el cierre integral de **Children Path** durante el Sprint 4 con un equipo de tres integrantes, se definieron cinco aspectos clave alineados al alcance funcional y técnico del incremento, los cuales estructuran la posterior asignación de tareas en el Sprint Backlog:
+
+1. **IAM, Alerts & Analytics:** consolidación de la autenticación, autorización basada en roles (RBAC) y activación de los módulos de alertas operativas y reportes analíticos junto con el núcleo transversal `Shared`.
+2. **Attendance, Assignments & Subscriptions:** implementación, refactorización bajo DDD/CQRS e integración con el frontend de los contextos de control de asistencia/abordajes, asignación de rutas y gestión de planes, facturas y métodos de pago.
+3. **Students, Drivers & Fleet:** implementación, refactorización e integración de los contextos encargados del padrón de estudiantes, gestión de conductores y administración de la flota vehicular.
+4. **Tracking, Dashboard & Cloud Deployment:** consolidación del seguimiento en tiempo real, panel operativo general, refactorización de módulos transversales y despliegue productivo de la API y base de datos MySQL en la nube.
+5. **Landing Page Closure & E2E Validation:** cierre del portal público (sección del equipo, vistas previas móviles, apartados legales, video *About-the-Product* y ajustes de accesibilidad WCAG) junto con las pruebas integrales de punta a punta sobre el ecosistema desplegado.
+
+En la siguiente *Leadership-and-Collaboration Matrix (LACX)* se identifica al líder (**L**) y a los colaboradores (**C**) por cada aspecto:
+
+| Team Member (Last Name, First Name) | GitHub Username | IAM, Alerts & Analytics<br>Leader (L) / Collaborator (C) | Attendance, Assignments & Subscriptions<br>Leader (L) / Collaborator (C) | Students, Drivers & Fleet<br>Leader (L) / Collaborator (C) | Tracking, Dashboard & Cloud Deployment<br>Leader (L) / Collaborator (C) | Landing Page Closure & E2E Validation<br>Leader (L) / Collaborator (C) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| Huaco Oliva, Luis Alonso | `perghormaru-pixel` | **L** | C | C | **L** | C |
+| Pareja Cáceres, Diana | `DianaParejaCaceres` | C | **L** | C | C | C |
+| Soto, Brandon | `Brandon1677` | C | C | **L** | C | **L** |
+
+**Leyenda:** L = Leader (Líder) | C = Collaborator (Colaborador)
+
+#### **5.2.4.3. Sprint Backlog 4**
+
+Durante el Sprint 4, el objetivo principal del equipo se centró en consolidar e integrar de extremo a extremo la versión final de **Children Path** —publicando la aplicación web en **Firebase Hosting** y el Landing Page institucional en **GitHub Pages**, cerrando los Bounded Contexts pendientes de la API RESTful en ASP.NET Core (.NET 10) (`IAM`, `Alerts`, `Analytics`, `Tracking`, `Dashboard`, `Attendance`, `Assignments`, `Subscriptions`, `Students`, `Drivers`, `Fleet` y el núcleo `Shared`) y configurando el despliegue en la nube del backend junto con la base de datos relacional **MySQL en Microsoft Azure**—. A continuación, se presenta el enlace al tablero de control, su evidencia visual y la descomposición en tareas de ingeniería:
+
+* **Enlace al Board del Sprint (Trello):** [Children Path - Sprint 4 (Trello)](https://trello.com/invite/b/6b0cff7c9ebc316fc007d0a4/ATTI98c96f156f7048441964b2faa5400f9eCCE38BB8/children-path-sprint-4)
+* **Evidencia del Board (Sprint Board Screenshot):**
+
+<p align="center">
+  <img src="../assets/chapter-5/sprint-4-trello.png" width="85%" alt="Sprint 4 Board Screenshot">
+</p>
+
+A continuación, se detalla la descomposición de las Historias de Usuario asignadas al Sprint 4 y las tareas transversales de arquitectura, seguridad y despliegue en múltiples *Engineering Tasks* (tareas de ingeniería), con estimaciones acotadas entre 4 y 8 horas y su estado de ejecución:
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th style="text-align:center">Sprint #</th>
+      <th colspan="7" style="text-align:left">Sprint 4</th>
+    </tr>
+    <tr>
+      <th colspan="2" style="text-align:center">User Story</th>
+      <th colspan="6" style="text-align:center">Work-Item / Task</th>
+    </tr>
+    <tr>
+      <th style="width: 8%; text-align:center">Story Id</th>
+      <th style="width: 18%; text-align:center">Story Title</th>
+      <th style="width: 7%; text-align:center">Task Id</th>
+      <th style="width: 18%; text-align:center">Task Title</th>
+      <th style="width: 27%; text-align:center">Task Description</th>
+      <th style="width: 6%; text-align:center">Estimation (Hours)</th>
+      <th style="width: 10%; text-align:center">Assigned To</th>
+      <th style="width: 6%; text-align:center">Status<br>(To-do / In-Process / To-Review / Done)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- US15 -->
+    <tr>
+      <td rowspan="3" align="center" style="font-weight:bold; vertical-align:middle">US15</td>
+      <td rowspan="3" style="vertical-align:middle">Registrar ausencia</td>
+      <td align="center">TK01</td>
+      <td>Attendance Domain &amp; CQRS Refactor</td>
+      <td>Consolidar agregados, comandos y reglas de dominio del Bounded Context <code>Attendance</code> para soportar el registro y trazabilidad de ausencias.</td>
+      <td align="center">6h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK02</td>
+      <td>Attendance Persistence &amp; REST Endpoints</td>
+      <td>Configurar mapeos en EF Core sobre MySQL y exponer endpoints RESTful en <code>AttendanceController</code> validados en Scalar.</td>
+      <td align="center">6h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK03</td>
+      <td>Frontend Absence Recording Integration</td>
+      <td>Conectar la vista de control de asistencia en Vue 3 con los endpoints reales para registrar ausencias y actualizar estados en tiempo real.</td>
+      <td align="center">4h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US19 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US19</td>
+      <td rowspan="2" style="vertical-align:middle">Visualizar ruta asignada</td>
+      <td align="center">TK04</td>
+      <td>Assignments Domain, Queries &amp; Commands</td>
+      <td>Implementar el modelo de dominio, repositorios, consultas y comandos CQRS del Bounded Context <code>Assignments</code> bajo Clean Architecture.</td>
+      <td align="center">6h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK05</td>
+      <td>Assignments API &amp; Route View Integration</td>
+      <td>Exponer los endpoints REST de asignaciones y conectar la vista de rutas asignadas en el frontend web.</td>
+      <td align="center">6h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US37 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US37</td>
+      <td rowspan="2" style="vertical-align:middle">Visualizar estados de los vehículos</td>
+      <td align="center">TK06</td>
+      <td>Fleet &amp; Drivers Backend Refactoring</td>
+      <td>Completar y refactorizar los Bounded Contexts <code>Fleet</code> y <code>Drivers</code> bajo DDD/CQRS con persistencia relacional en MySQL.</td>
+      <td align="center">8h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK07</td>
+      <td>Vehicle Status Endpoints &amp; Frontend Sync</td>
+      <td>Exponer y conectar los servicios de consulta de estado vehicular en las vistas operativas de flota del frontend en Vue 3.</td>
+      <td align="center">6h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US39 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US39</td>
+      <td rowspan="2" style="vertical-align:middle">Alertas de desviación</td>
+      <td align="center">TK08</td>
+      <td>Alerts Domain Rules &amp; Persistence</td>
+      <td>Activar y completar las entidades, servicios de aplicación y persistencia del Bounded Context <code>Alerts</code> para incidencias y desviaciones.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK09</td>
+      <td>Alerts REST API &amp; Frontend Notifications</td>
+      <td>Conectar el panel de alertas operativas del frontend con los endpoints reales del módulo <code>Alerts</code>.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US48 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US48</td>
+      <td rowspan="2" style="vertical-align:middle">Resumen general</td>
+      <td align="center">TK10</td>
+      <td>Analytics &amp; Dashboard Query Services</td>
+      <td>Implementar los servicios de consulta y consolidación de métricas en los Bounded Contexts <code>Analytics</code> y <code>Dashboard</code>.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK11</td>
+      <td>Operational Dashboard Frontend Connection</td>
+      <td>Integrar las tarjetas de indicadores clave y reportes de desempeño en Vue 3 con datos reales desde la API.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US55 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US55</td>
+      <td rowspan="2" style="vertical-align:middle">Visualizar ubicación en tiempo real de mi hijo</td>
+      <td align="center">TK12</td>
+      <td>Tracking Bounded Context Implementation</td>
+      <td>Implementar el dominio, persistencia y endpoints REST del Bounded Context <code>Tracking</code> para el seguimiento de recorridos activos.</td>
+      <td align="center">8h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK13</td>
+      <td>Live Tracking View Integration</td>
+      <td>Enlazar la vista de monitoreo y ubicación en tiempo real del frontend web con los endpoints de <code>Tracking</code>.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US71 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US71</td>
+      <td rowspan="2" style="vertical-align:middle">Accesibilidad del Landing Page (a11y)</td>
+      <td align="center">TK14</td>
+      <td>WCAG Accessibility &amp; Contrast Audit</td>
+      <td>Aplicar correcciones finales de accesibilidad WCAG (atributos ARIA, contraste mínimo y navegación por teclado) en el Landing Page.</td>
+      <td align="center">6h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK15</td>
+      <td>Mobile App Previews &amp; Responsive Fixes</td>
+      <td>Integrar las vistas previas de la aplicación móvil y corregir ajustes visuales responsive en las secciones del portal público.</td>
+      <td align="center">4h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US74 -->
+    <tr>
+      <td rowspan="1" align="center" style="font-weight:bold; vertical-align:middle">US74</td>
+      <td rowspan="1" style="vertical-align:middle">Acceder a términos, privacidad y políticas legales</td>
+      <td align="center">TK16</td>
+      <td>Legal Policies &amp; Team Section Closure</td>
+      <td>Completar los apartados legales (términos, privacidad y código de ética) y finalizar la sección del equipo en el Landing Page.</td>
+      <td align="center">4h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- TRANSVERSAL TASKS (GENERAL CONSTRAINTS) -->
+    <tr>
+      <td rowspan="7" align="center" style="font-weight:bold; vertical-align:middle">-</td>
+      <td rowspan="7" style="vertical-align:middle">Tareas transversales de arquitectura, seguridad, gestión comercial y despliegue productivo</td>
+      <td align="center">TK17</td>
+      <td>IAM Context &amp; RBAC Security</td>
+      <td>Consolidar el Bounded Context <code>IAM</code> (registro, inicio de sesión, JWT y control de acceso basado en roles RBAC) en endpoints y vistas del frontend.</td>
+      <td align="center">8h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK18</td>
+      <td>Subscriptions Bounded Context (DDD/CQRS)</td>
+      <td>Implementar agregados <code>Plan</code> y <code>Subscription</code>, facturación, métodos de pago y endpoints REST/dashboard conectados al módulo de suscripciones en Vue 3.</td>
+      <td align="center">8h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK19</td>
+      <td>Students Backend Completion &amp; Integration</td>
+      <td>Completar y refactorizar el Bounded Context <code>Students</code> en .NET e integrar el padrón escolar con el frontend web.</td>
+      <td align="center">6h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK20</td>
+      <td>Shared Kernel &amp; Cross-Context Refactor</td>
+      <td>Estandarizar el núcleo <code>Shared</code>, <code>AppDbContext</code> y <code>Program.cs</code>, completando la refactorización del resto de Bounded Contexts de la plataforma.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK21</td>
+      <td>Frontend &amp; Landing Page Deployment</td>
+      <td>Desplegar y validar en producción la aplicación web en <strong>Firebase Hosting</strong> y el Landing Page institucional en <strong>GitHub Pages</strong> bajo HTTPS.</td>
+      <td align="center">4h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK22</td>
+      <td>Backend API &amp; Azure MySQL Deployment</td>
+      <td>Aprovisionar el servidor flexible <strong>Azure Database for MySQL 8.4</strong> (<code>my-children-path-basedata</code>) y desplegar en producción la API RESTful (.NET 10) sobre <strong>Azure Container Apps</strong> (<code>children-path-api</code>) en la región Chile Central.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK23</td>
+      <td>End-to-End Integration Smoke Testing</td>
+      <td>Ejecutar pruebas integrales de punta a punta validando autenticación, flujos operativos, alertas, analítica y portal público sobre los entornos publicados en Azure, Firebase Hosting y GitHub Pages.</td>
+      <td align="center">4h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+  </tbody>
+</table>
+
+#### **5.2.4.4. Development Evidence for Sprint Review**
+
+Durante el Sprint 4 se registraron avances sustanciales en los tres productos de software del ecosistema **Children Path**, consolidando la arquitectura completa de servicios RESTful, la integración con la aplicación web y el mantenimiento final del portal público:
+
+* **Web Services (`children-path-backend`):** se completó la implementación bajo **DDD** y **Clean Architecture** de los Bounded Contexts pendientes —`IAM`, `Tracking`, `Dashboard`, `Subscriptions`, `Assignments`, `Attendance`, `Drivers`, `Students` y `Fleet`—, se activaron las consultas y snapshots de `Alerts` y `Analytics`, se estandarizó el núcleo transversal `Shared` y se ejecutó una refactorización integral sobre todos los contextos (`Companies`, `Trips`, `Profiles` y los módulos anteriores) para unificar contratos, persistencia en EF Core y controladores REST.
+* **Web Application (`children-path-web-application`):** se integraron los servicios y stores de Pinia con los endpoints reales del backend, se aplicaron correcciones orientadas al entorno productivo, se depuraron líneas de código obsoletas y se consolidó la versión de lanzamiento `release/3.0.0` hacia `main`.
+* **Landing Page (`children-path-website`):** se sincronizó la rama de desarrollo hacia producción (`main`) y se ejecutaron depuraciones de seguridad y recursos estáticos para dejar estable la publicación del portal institucional.
+
+A continuación, se presentan las principales evidencias visuales de los avances consolidados en los tres productos durante la iteración:
+
+* **Figura 5.10:** *Arquitectura completa de servicios RESTful y Bounded Contexts documentados en Scalar (OpenAPI).*
+
+![Figura 5.10](../assets/chapter-5/4-sprint-iam.png)
+
+* **Figura 5.11:** *Vista operativa de la aplicación web integrada con los endpoints del backend (Dashboard).*
+
+![Figura 5.11](../assets/chapter-5/4-sprint-frontend-dashboard.png)
+
+* **Figura 5.12:** *Versión final publicada del Landing Page institucional de Children Path.*
+
+![Figura 5.12](../assets/chapter-5/4-sprint-landing-page-home.png)
+
+* **Figura 5.13:** *Esquema relacional y persistencia de datos generados por Entity Framework Core en MySQL (`childrenpath_db`).*
+
+![Figura 5.13](../assets/chapter-5/4-sprint-mysql.png)
+
+A continuación, se presenta el registro de los principales *commits* efectuados por el equipo en cada repositorio durante la iteración:
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `fa9cab4` | Merge branch 'feature/fixing-some-bounded-contexts' into develop | Integración de la refactorización transversal de los Bounded Contexts del backend hacia la rama de desarrollo y consolidación en `main`. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `6edcc1e` | feat: adding a depedencies dashboard | Registro de dependencias y servicios de aplicación correspondientes al Bounded Context `Dashboard` en el contenedor de inyección de dependencias. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `6197029` | refactor(drivers): refactor Drivers | Estandarización de estructura, servicios y contratos del Bounded Context `Drivers` para alinearlo con el resto de la plataforma. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `e9bddcc` | refactor(profiles): refactor profile controller | Ajustes en el controlador REST de `Profiles` para homogenizar rutas, respuestas HTTP y manejo de recursos. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `886c04a` | refactor(trips): refactor trips | Refactorización de componentes del Bounded Context `Trips` para mantener compatibilidad con los cambios transversales de persistencia y seguridad. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `db82a6b` | refactor(Company): refactor company bounded context | Actualización de reglas y capas del Bounded Context `Companies` conforme a los estándares del proyecto. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `9cc19a1` | refactor(students): refactor students bounded context | Refinamiento del Bounded Context `Students` para asegurar coherencia en consultas, comandos y mapeos. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `9e343d6` | refactor(Attendance): refactor attendance | Ajustes de integración y lectura sobre el Bounded Context `Attendance` para su consumo directo desde el frontend. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `13c65f5` | refactor(tracking): refactor bounded context tracking | Reestructuración de capas y consultas en el Bounded Context `Tracking` para estabilizar el seguimiento de rutas activas. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `209d5ae` | refactor(fleet): refactor bounded context fleet | Refactorización del Bounded Context `Fleet` para unificar la gestión de unidades y compatibilidad entre conductores independientes y empresas. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `d9501de` | refactor(Dashboard): refactor dashboard queries | Optimización de las consultas de resumen operativo en el Bounded Context `Dashboard`. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `42c1567` | refactor(Assignments): refactor assignment to read | Adecuación de operaciones de lectura en el Bounded Context `Assignments` para exponer rutas y asignaciones activas. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `bf805da` | refactor(Alert): refactor Alert queries | Ajuste de las consultas del Bounded Context `Alerts` para la recuperación de incidencias y notificaciones operativas. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `a7b628e` | refactor(Analytics): refactor analytics bounded context | Refactorización integral del Bounded Context `Analytics` para consolidar reportes e indicadores de desempeño. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `14f0d93` | refactor(IAM): refactor authenticated | Refinamiento de los flujos de autenticación y autorización basada en roles dentro del Bounded Context `IAM`. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `b8597fa` | feat(Dashboard): implement dashboard in appdbcontext | Integración de las configuraciones y entidades de `Dashboard` dentro del contexto principal `AppDbContext`. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `8c3e3b6` | feat(Alert): create Alert Dashboard Snapshot | Implementación del modelo de instantánea (`Alert Dashboard Snapshot`) para resumir alertas en el panel administrativo. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `1bfad16` | feat(Alert): create Alert Dashboard Query Service | Creación del servicio de consulta de alertas para alimentar el dashboard operativo con métricas actualizadas. | 27/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `d1b5597` | Merge branch 'feature/advancing-and-refactoring-iam' into develop | Integración de los avances y refactorizaciones del módulo de seguridad y autenticación (`IAM`). | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `fb68f45` | Merge pull request #8 from upc-202620-1asi0730-8084-Creatividad/feature/subscriptions | Incorporación completa del Bounded Context `Subscriptions` al código base mediante Pull Request #8. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `65197a8` | feat(subscriptions): implement SubscriptionsController endpoints and register DI | Implementación de los endpoints REST en `SubscriptionsController` y registro de servicios y repositorios en `Program.cs`. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `0659c41` | feat(subscriptions): add REST and dashboard resources and assemblers | Creación de recursos DTO de entrada/salida y assemblers de transformación para endpoints REST y dashboard de suscripciones. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `0bd2554` | feat(subscriptions): add plan and subscription commands and command services | Implementación de comandos y servicios de comando CQRS para gestión de planes, cambios de suscripción, pagos y facturación. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `9cda086` | feat(subscriptions): implement PlanRepository and SubscriptionRepository with EF Core | Desarrollo de los repositorios de persistencia `PlanRepository` y `SubscriptionRepository` usando Entity Framework Core. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `17551a3` | feat(subscriptions): add domain model, aggregates, entities, and EF Core configuration | Definición del modelo de dominio, agregados, entidades y configuración relacional EF Core para `Subscriptions`. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `66a64a4` | Merge pull request #7 from upc-202620-1asi0730-8084-Creatividad/feature/drivers | Integración completa del Bounded Context `Drivers` al código principal mediante Pull Request #7. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `ea71742` | feat(drivers): register driver-related services in the dependency injection container | Registro de servicios de comando, consulta y repositorios del módulo `Drivers` en el contenedor DI. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `d0faa89` | feat(drivers): implement DriverManagementController and enhance DriversController for improved driver management APIs | Implementación de `DriverManagementController` y ampliación de `DriversController` para exponer operaciones completas de conductores. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `4ab0801` | feat(drivers): implement DriverCommandService and DriverQueryService for driver management | Implementación de los servicios de aplicación CQRS (`DriverCommandService` y `DriverQueryService`) para gestionar conductores, turnos y reseñas. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `9218bd3` | Merge pull request #6 from upc-202620-1asi0730-8084-Creatividad/feature/students | Integración completa del Bounded Context `Students` mediante Pull Request #6. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `dae0148` | feat(students): implement student management controller with CRUD operations | Desarrollo del controlador REST de gestión de estudiantes con operaciones CRUD y resúmenes operativos. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `0556ca6` | feat(students): add EF Core repositories | Implementación de los repositorios EF Core para persistencia de estudiantes y registro de actividad escolar. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `a138010` | feat(students): add student aggregate model | Definición del agregado de dominio `Student`, entidades relacionadas y reglas de negocio del padrón escolar. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `632f74e` | fix(shared): fixing repositories | Corrección en las implementaciones base de repositorios dentro del núcleo transversal `Shared`. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `d32aef0` | Merge pull request #5 from upc-202620-1asi0730-8084-Creatividad/feature/assignments | Integración completa del Bounded Context `Assignments` mediante Pull Request #5. | 25/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `6a8271a` | feat(assignments): implement AssignmentsController endpoints and register DI | Implementación de endpoints REST en `AssignmentsController` y registro de dependencias en `Program.cs`. | 25/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `915f0d3` | feat(assignments): implement AssignmentRepository with EF Core | Desarrollo del repositorio de asignaciones de rutas y estudiantes con Entity Framework Core. | 25/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `3df82fc` | feat(assignments): add Assignment aggregate, value objects, and EF Core configuration | Creación del agregado `Assignment`, objetos de valor y configuración relacional de tablas en EF Core. | 25/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `728076a` | feat(tracking): advancing bounded context tracking | Avance en la lógica de dominio y servicios del Bounded Context `Tracking` para monitoreo de recorridos. | 25/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `7d56899` | feat(IAM): adding bounded context IAM | Incorporación de la estructura base y componentes de autenticación del Bounded Context `IAM`. | 25/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `f4496eb` | Merge branch 'feature/correction-and-advancing-analytics-bounded-context' into develop | Integración de correcciones y avances funcionales del Bounded Context `Analytics`. | 24/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `9b62d13` | Merge pull request #4 from upc-202620-1asi0730-8084-Creatividad/feature/Fleet | Integración completa del Bounded Context `Fleet` mediante Pull Request #4. | 24/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `e9bcf33` | feat(fleet): add FleetController and VehiclesController for fleet management APIs | Implementación de `FleetController` y `VehiclesController` para administrar flotas, vehículos y alertas de mantenimiento. | 24/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `090b401` | feat(fleet): add TransportFleet and Vehicle aggregates with command constructors | Definición de los agregados `TransportFleet` y `Vehicle` con constructores orientados a comandos CQRS. | 24/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `b013521` | Merge pull request #3 from upc-202620-1asi0730-8084-Creatividad/feature/attendance | Integración completa de la refactorización del Bounded Context `Attendance` mediante Pull Request #3. | 24/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `a43769f` | feat(attendance): implement AttendanceController endpoints and register DI | Exposición de endpoints RESTful en `AttendanceController` y registro de dependencias para el control de abordajes y ausencias. | 24/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-backend` | `main` | `5927fe1` | refactor(attendance): structure domain aggregate, entities, value objects and EF Core config | Reestructuración del agregado de dominio, entidades, objetos de valor y configuración EF Core en `Attendance`. | 24/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-web-application` | `develop` | `abaef07` | Fix: Delete strange and useless code lines | Depuración y limpieza de código residual en la aplicación web para mantener la estabilidad de compilación. | 26/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-web-application` | `develop` | `f70e6fa` | fix: fixing production | Ajustes de configuración y correcciones en el entorno productivo del frontend desplegado en Firebase Hosting. | 16/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-web-application` | `main` | `6422636` | Merge branch 'release/3.0.0' into main | Consolidación de la versión de lanzamiento `release/3.0.0` de la aplicación web en la rama principal `main`. | 13/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-web-application` | `main` | `5ebe979` | fix: fixing production | Corrección de compilación y rutas de entorno para asegurar la ejecución en producción del frontend en Vue 3. | 13/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-web-application` | `main` | `34c4b47` | Merge pull request #12 from upc-202620-1asi0730-8084-Creatividad/feature/trips | Integración de la conexión real del módulo `Trips` del frontend con la API RESTful mediante Pull Request #12. | 12/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-web-application` | `main` | `e40f1f1` | feat(trips): integrate Pinia store with live backend endpoints | Integración del store de Pinia del módulo de viajes con los endpoints reales del backend, reemplazando datos simulados. | 12/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-web-application` | `main` | `b8277e8` | feat(trips): connect TripsApi to backend REST endpoints | Conexión del cliente HTTP `TripsApi` hacia los endpoints transaccionales de la API RESTful en ASP.NET Core. | 12/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-website` | `main` | `f372285` | Merge branch 'main' of https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-website | Sincronización final de la rama principal del Landing Page para su publicación continua en GitHub Pages. | 29/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-website` | `main` | `24716e5` | Feat: Remove malicious font files | Eliminación de archivos tipográficos inseguros para sanear los recursos estáticos del portal institucional. | 13/11/2026 |
+| `upc-202620-1asi0730-8084-Creatividad/children-path-website` | `main` | `cbb3b6e` | Merge branch 'develop' | Integración de los últimos cambios validados en `develop` hacia `main` en el repositorio del Landing Page. | 13/11/2026 |
+
+#### **5.2.4.5. Execution Evidence for Sprint Review**
+
+Esta sección presenta el resumen de lo alcanzado durante el Sprint 4 y la evidencia operativa de ejecución de los componentes del ecosistema **Children Path**. En esta iteración se consolidó la publicación de la aplicación web en **Firebase Hosting** (`https://children-path-4d5c3.web.app`) y del portal institucional en **GitHub Pages**, se completó e integró la refactorización integral de todos los Bounded Contexts del backend en ASP.NET Core (.NET 10) —incorporando seguridad y control de acceso en `IAM`, además de `Subscriptions`, `Assignments`, `Attendance`, `Students`, `Drivers`, `Fleet`, `Tracking`, `Dashboard`, `Alerts`, `Analytics`, `Companies`, `Profiles` y `Trips`— y se validaron sus contratos y códigos de respuesta HTTP mediante la interfaz interactiva de **Scalar / OpenAPI**.
+
+**A. Visualización de Vistas del Sistema (Frontend y Landing Page)**
+
+A continuación, se presentan las principales capturas de las vistas desplegadas que evidencian la integración funcional y los ajustes finales realizados durante el **Sprint 4**:
+
+* **Figura 5.14:** *Portal público (Landing Page) desplegado en GitHub Pages con mejoras de accesibilidad, sección del equipo y políticas legales.*
+
+<p align="center">
+  <img src="../assets/chapter-5/4-sprint-landing-page.png" width="85%" alt="Sprint 4 Landing Page Screenshot">
+</p>
+
+* **Figura 5.15:** *Flujo de autenticación e inicio de sesión por rol (IAM) en la aplicación web desplegada en Firebase Hosting.*
+
+<p align="center">
+  <img src="../assets/chapter-5/4-sprint-login-evidence.png" width="85%" alt="Sprint 4 IAM Sign In Screenshot">
+</p>
+
+* **Figura 5.16:** *Panel operativo general (Dashboard), alertas activas y seguimiento en tiempo real (`Tracking`) conectados al backend.*
+
+<p align="center">
+  <img src="../assets/chapter-5/4-sprint-frontend-dashboard.png" width="85%" alt="Sprint 4 Dashboard and Live Tracking Screenshot">
+</p>
+
+* **Figura 5.17:** *Módulos de control de asistencia (`Attendance`) y gestión de asignaciones de ruta (`Assignments`) en operación.*
+
+<p align="center">
+  <img src="../assets/chapter-5/4-sprint-frontend-Attendance.png" width="85%" alt="Sprint 4 Attendance and Assignments Screenshot">
+</p>
+
+* **Figura 5.18:** *Gestión de flota vehicular (`Fleet`), conductores (`Drivers`) y estudiantes (`Students`).*
+
+<p align="center">
+  <img src="../assets/chapter-5/4-sprint-frontend-students.png" width="85%" alt="Sprint 4 Subscriptions and Fleet Screenshot">
+</p>
+
+**B. Validación de Servicios Backend y Endpoints (Scalar / OpenAPI)**
+
+Durante el Sprint 4 se ejecutó la solución backend refactorizada en .NET 10 conectada a la base de datos relacional **MySQL**, verificando en la consola interactiva de **Scalar** las operaciones CRUD, las consultas de dashboard, las reglas de negocio y la autenticación de los Bounded Contexts consolidados:
+
+| Bounded Context | Artefacto / Controlador | Descripción de la Ejecución | Evidencia |
+| :--- | :--- | :--- | :---: |
+| **IAM** | `AuthenticationController.cs` | Validación de registro, inicio de sesión (`POST /api/v1/authentication/sign-in`), emisión de tokens JWT y control de acceso basado en roles (RBAC). | <img src="../assets/chapter-5/4-sprint-iam.png" width="280" alt="Scalar IAM Evidence"> |
+| **Subscriptions** | `SubscriptionsController.cs` | Prueba de endpoints REST y de dashboard para consulta de planes, gestión de suscripciones activas, facturación y métodos de pago. | <img src="../assets/chapter-5/4-sprint-Subscriptions.png" width="280" alt="Scalar Subscriptions Evidence"> |
+| **Assignments** | `AssignmentsController.cs` | Validación de creación, actualización y consulta de asignaciones entre vehículos, conductores, rutas y estudiantes. | <img src="../assets/chapter-5/4-sprint-Assignments.png" width="280" alt="Scalar Assignments Evidence"> |
+| **Attendance** | `AttendanceController.cs` | Prueba funcional de registro y corrección de estados de abordaje y ausencia escolar con persistencia en MySQL. | <img src="../assets/chapter-5/4-sprint-Attendance.png" width="280" alt="Scalar Attendance Evidence"> |
+| **Students** | `StudentManagementController.cs` | Validación de operaciones CRUD del padrón de estudiantes, severidad médica, actividad escolar y resúmenes de dashboard. | <img src="../assets/chapter-5/4-sprint-Students.png" width="280" alt="Scalar Students Evidence"> |
+| **Drivers** | `DriverManagementController.cs`<br>`DriversController.cs` | Ejecución de endpoints para gestión de conductores, turnos, disponibilidad, reseñas y métricas de resumen. | <img src="../assets/chapter-5/4-sprint-Drivers.png" width="280" alt="Scalar Drivers Evidence"> |
+| **Fleet** | `FleetController.cs`<br>`VehiclesController.cs` | Validación de consultas y comandos de flota, detalle de unidades, documentos vehiculares y resolución de alertas de mantenimiento. | <img src="../assets/chapter-5/4-sprint-Fleet.png" width="280" alt="Scalar Fleet Evidence"> |
+| **Tracking** | `TrackingController.cs` | Prueba de registro y lectura de ubicaciones en tiempo real y seguimiento de recorridos escolares activos. | <img src="../assets/chapter-5/4-sprint-Tracking.png" width="280" alt="Scalar Tracking Evidence"> |
+| **Dashboard** | `DashboardController.cs` | Consulta consolidada de indicadores operativos generales integrados en `AppDbContext`. | <img src="../assets/chapter-5/4-sprint-Dashboard.png" width="280" alt="Scalar Dashboard Evidence"> |
+| **Alerts** | `AlertsController.cs` | Validación del despacho de alertas operativas, instantáneas (`Alert Dashboard Snapshot`) y formateo de tiempo relativo. | <img src="../assets/chapter-5/4-sprint-Alerts.png" width="280" alt="Scalar Alerts Evidence"> |
+| **Analytics** | `AnalyticsController.cs` | Generación y consulta de métricas refactorizadas de puntualidad, asistencia y desempeño operativo. | <img src="../assets/chapter-5/4-sprint-Analytics.png" width="280" alt="Scalar Analytics Evidence"> |
+| **Companies** | `CompaniesController.cs` | Validación de la refactorización de reglas de negocio para empresas transportistas y centros educativos aliados. | <img src="../assets/chapter-5/4-sprint-Companies.png" width="280" alt="Scalar Companies Evidence"> |
+| **Profiles** | `ProfilesController.cs` | Prueba del controlador refactorizado para consulta y administración de perfiles de usuario del sistema. | <img src="../assets/chapter-5/4-sprint-Profiles.png" width="280" alt="Scalar Profiles Evidence"> |
+| **Trips** | `TripsController.cs` | Validación de endpoints REST del ciclo de vida de viajes escolares y paradas tras la refactorización transversal. | <img src="../assets/chapter-5/4-sprint-Trips.png" width="280" alt="Scalar Trips Evidence"> |
+
+#### **5.2.4.6. Services Documentation Evidence for Sprint Review**
+
+Durante el Sprint 4 se completó la implementación, estandarización de rutas bajo convención *kebab-case* y documentación interactiva de todos los servicios RESTful del ecosistema **Children Path** mediante la especificación **OpenAPI (v3)** y **Scalar (`Scalar API Reference`)** en ASP.NET Core, desplegados en **Microsoft Azure Container Apps** con persistencia relacional en **Azure Database for MySQL (`my-children-path-basedata`)** a través de Entity Framework Core (`AppDbContext`). La documentación interactiva en producción de los contratos de API se encuentra disponible en [`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1`](https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1).
+
+A continuación, se detallan los **Bounded Contexts** documentados, las acciones HTTP soportadas en cada controlador, la sintaxis de llamada de sus endpoints principales, parámetros requeridos y ejemplos reales de respuesta validados con datos de muestra:
+
+| Bounded Context | Acciones Soportadas | Endpoint Principal Documentado y Enlace Scalar | Parámetros | Códigos HTTP | Explicación y Ejemplo de Response |
+| :--- | :---: | :--- | :--- | :---: | :--- |
+| **IAM** (`Authentication` / `User Management`) | `POST` | `POST /api/v1/Tokens`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/authentication/POST/api/v1/Tokens` | Body (JSON):<br>`{"username": "diana", "password": "123"}` | `200 OK`<br>`401 Unauthorized` | Valida las credenciales del usuario registrado (`POST /api/v1/Users`) y emite un token JWT para sesiones autenticadas.<br>`{"id": 1, "username": "diana", "token": "eyJhbGciOiJIUzI1NiIs..."}` |
+| **Trips** | `GET`, `POST`, `PATCH` | `GET /api/v1/Trips`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/trips/GET/api/v1/Trips` | N/A *(soporta `id` en ruta y filtros por `status`/`shift`)* | `200 OK` | Retorna el listado de viajes escolares programados y en curso con su ruta, unidad, conductor, capacidad y paradas asociadas.<br>`[{"id": 1, "code": "TRP-1001", "routeName": "San Isidro Morning Route", "vehiclePlate": "KW-118", "driverName": "Elena Castillo", "status": "inprogress", "stops": [{"id": 1, "name": "Calle Pino 42", "status": "reached"}]}]` |
+| **Tracking** | `GET`, `POST` | `GET /api/v1/Tracking/{id}`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/tracking/GET/api/v1/Tracking/{id}` | Path: `id` *(int, requerido)* | `200 OK`<br>`404 Not Found` | Obtiene el estado activo y las coordenadas de geolocalización de una sesión de rastreo vehicular vinculada a un viaje.<br>`{"id": 1, "tripId": 1, "vehicleId": 1, "status": "Active", "startedAt": "2026-11-30T13:41:14.320789", "currentLatitude": 0, "currentLongitude": 0, "currentSpeed": 0}` |
+| **Subscriptions** | `GET`, `POST`, `PUT`, `PATCH` | `GET /api/v1/Subscriptions/plans`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/subscriptions/GET/api/v1/Subscriptions/plans` | Query: `activeOnly` *(boolean, opcional)* | `200 OK` | Devuelve el catálogo de planes comerciales disponibles con tarifas, periodicidad y límites de vehículos, estudiantes y usuarios.<br>`[{"id": 1, "code": "basic", "name": "Basic Plan", "price": 49.99, "currency": "USD", "interval": "month", "vehicleLimit": 5, "studentLimit": 50, "isActive": true}]` |
+| **Students** (`Student Management`) | `GET`, `POST`, `PUT`, `DELETE` | `GET /api/v1/students`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/students/GET/api/v1/students` | N/A *(soporta `id` en ruta para consulta y edición puntual)* | `200 OK` | Lista el padrón de estudiantes registrados junto con los datos de contacto del apoderado, ruta asignada, punto de recojo y tasa de asistencia.<br>`[{"id": 1, "code": "STU-001", "firstName": "Lucía", "lastName": "Vargas", "grade": "4th Grade", "school": "Lima Norte School", "routeCode": "TRP-1001", "authorizationStatus": "approved", "attendanceRate": 98}]` |
+| **Profiles** | `GET`, `POST` | `GET /api/v1/Profiles`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/profiles/GET/api/v1/Profiles` | N/A *(soporta `id` en ruta; `POST` recibe `userId`, `firstName`, `lastName`, `phone`, `role`)* | `200 OK` | Retorna los perfiles personales y operativos asociados a cada cuenta de usuario registrada en la plataforma.<br>`[{"id": 1, "userId": 1, "firstName": "Diana", "lastName": "Pareja", "phone": "987654321", "role": "Parent"}]` |
+| **Fleet & Vehicles** | `GET`, `POST`, `PUT`, `PATCH`, `DELETE` | `GET /api/v1/Fleet/summary`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/fleet/GET/api/v1/Fleet/summary` | N/A | `200 OK` | Consolida los indicadores operativos de la flota vehicular, unidades disponibles, vehículos en mantenimiento y ocupación promedio.<br>`{"totalVehicles": 3, "availableVehicles": 1, "onRouteVehicles": 0, "maintenanceVehicles": 1, "averageAvailability": 74, "averageCapacityUsage": 48}` |
+| **Drivers** (`Driver Management`) | `GET`, `POST`, `PUT`, `DELETE` | `GET /api/v1/drivers`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/drivers/GET/api/v1/drivers` | N/A *(soporta `id` en ruta para consulta, edición y baja)* | `200 OK` | Retorna la nómina de conductores registrados, vigencia de licencias, vehículo y ruta asignada, disponibilidad e indicadores de seguridad y puntualidad.<br>`[{"id": 2, "code": "DRV-002", "fullName": "Carlos Ruiz", "licenseNumber": "AIIb-998811", "assignedVehicle": "KW-204", "status": "onRoute", "safetyScore": 88, "punctualityScore": 85}]` |
+| **Dashboard** | `GET` | `GET /api/v1/dashboardViews`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/dashboard/GET/api/v1/dashboardViews` | Query: `role` *(string, requerido, ej. `company`)* | `200 OK`<br>`400 Bad Request` | Entrega las tarjetas de métricas principales y tendencias operativas personalizadas según el rol del usuario autenticado.<br>`{"role": "company", "heroValue": "96.8%", "metrics": [{"id": "trips", "value": "12", "labelKey": "Active trips", "trend": "+3", "trendDirection": "up"}]}` |
+| **Companies** (`Company Management`) | `GET`, `POST`, `PUT`, `DELETE` | `GET /api/v1/companies`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/companies/GET/api/v1/companies` | N/A *(soporta `id` en ruta)* | `200 OK` | Lista las empresas de transporte escolar registradas, plan contratado, límites operativos y distritos autorizados.<br>`[{"id": 1, "legalName": "Transportes Escolares del Perú S.A.C.", "commercialName": "TransEscolar S.A.C.", "ruc": "20601234567", "status": "active", "plan": "Enterprise Fleet", "verified": true}]` |
+| **Attendance** | `GET`, `POST`, `PUT`, `PATCH` | `GET /api/v1`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/attendance/GET/api/v1` | N/A *(soporta `id`, `tripId` y `studentId` en consultas y actualizaciones)* | `200 OK` | Retorna el historial de eventos de abordaje y descenso escolar registrados por estudiante y viaje con sus marcas de tiempo.<br>`[{"id": 1, "studentId": 1, "tripId": 1, "status": "DroppedOff", "timestamp": "2026-11-30T13:41:14.643429", "droppedOffAt": "2026-11-30T13:41:14.643098"}]` |
+| **Assignments** | `GET`, `POST`, `PUT`, `PATCH`, `DELETE` | `GET /api/v1/Assignments`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/assignments/GET/api/v1/Assignments` | N/A *(soporta filtros por `id`, `status`, `shift` y `studentCode`)* | `200 OK` | Devuelve las asignaciones validadas que vinculan a cada estudiante con su ruta, vehículo, conductor y ventana horaria de recojo.<br>`[{"id": 5, "studentCode": "STU-005", "studentName": "Camila Torres", "routeCode": "TRP-1006", "vehiclePlate": "KW-401", "driverName": "Luis Paredes", "status": "Validated"}]` |
+| **Analytics** | `GET`, `POST` | `GET /api/v1/analyticsDashboard`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/analytics/GET/api/v1/analyticsDashboard` | N/A | `200 OK` | Consolida las métricas analíticas de puntualidad, tasa de asistencia, calidad de servicio y rutas monitoreadas en tiempo real.<br>`{"summary": {"totalTrips": 184, "transportedStudents": 2450, "onTimeRate": 91, "attendanceRate": 96.8, "serviceQualityScore": 93}, "monitoringMetrics": [{"id": "m1", "label": "Active monitored routes", "value": "14", "status": "healthy"}]}` |
+| **Alerts** | `GET`, `POST`, `PATCH` | `GET /api/v1/Alerts/notification-center`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/alerts/GET/api/v1/Alerts/notification-center` | N/A | `200 OK` | Obtiene el *Alert Dashboard Snapshot* con el resumen de alertas abiertas/críticas y el listado de notificaciones formateadas con tiempo relativo.<br>`{"summary": {"total": 12, "unread": 12, "criticalAlerts": 2, "deliveryRate": 98.4}, "items": [{"id": "al-001", "type": "delay", "priority": "high", "title": "Route delay detected", "time": "1:36 PM", "date": "Today", "vehiclePlate": "KW-118"}]}` |
+
+**Explicación de Evidencias Visuales de Interacción:**
+La validación funcional e interactiva de los endpoints documentados en OpenAPI/Scalar —correspondientes a los servicios desplegados en **Azure Container Apps** con persistencia en **Azure Database for MySQL**— se encuentra ilustrada y desglosada por módulo en la matriz de evidencias de la sección **5.2.4.5** (*Execution Evidence for Sprint Review*, apartado **B**), así como en la vista general de arquitectura OpenAPI de la **Figura 5.10** (sección **5.2.4.4**). En cada captura se evidencia el verbo HTTP ejecutado, la ruta del recurso, los parámetros de entrada (*Request Body* / *Path* / *Query*), el código de respuesta satisfactorio (`200 OK`) y la estructura JSON retornada.
+
+* **URL del Repositorio de Web Services:** [https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-backend/tree/develop](https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-backend/tree/develop)
+* **Commits Clave Relacionados con Endpoints, Contratos y Documentación OpenAPI (Sprint 4):**
+  * **Estandarización de rutas y persistencia SQL:** `453df08` (*add kebab-case route naming convention*), `565f783` (*emigrations tables sql*) y `40610b5` (*using BD*).
+  * **Controladores y recursos REST por Bounded Context:** `a43769f` / `5e0a0c0` (*AttendanceController endpoints*), `6a8271a` / `44da530` / merge `d32aef0` (*AssignmentsController endpoints*), `dae0148` / `b7f654a` / merge `9218bd3` (*StudentManagementController CRUD endpoints*), `d0faa89` / `f149494` / merge `66a64a4` (*DriverManagementController y DriversController APIs*), y `65197a8` / `0659c41` / merge `fb68f45` (*SubscriptionsController endpoints*).
+  * **Consolidación, refactorización de endpoints y snapshots:** `d1b5597` (*merge feature/advancing-and-refactoring-iam*), `fa9cab4` (*merge feature/fixing-some-bounded-contexts*, consolidando `6edcc1e`, `b8597fa`, `8c3e3b6`, `1bfad16` y `81094d9`), `5e5e806` (*merge feature/adding-end-points* / `195731e`) y `1e2f1cc` (*merge feature/refactor-bounded-context-attendance* / `f5ae8e6`).
+    
+
+#### **5.2.4.7. Software Deployment Evidence for Sprint Review**
+
+Durante el Sprint 4 se ejecutaron actividades de configuración de entornos, empaquetado de compilaciones de producción, publicación en plataformas *cloud* y validación de persistencia relacional para los tres productos del ecosistema **Children Path** (*Landing Page*, *Web Application* y *Web Services*):
+
+- **Landing Page (`children-path-website`):** Se consolidó la publicación continua en **GitHub Pages** mediante el flujo automatizado `pages-build-deployment`, que reconstruye y actualiza el portal institucional cada vez que se integra un *Pull Request* en la rama `main`.
+- **Web Application (`children-path-web-application`):** Se configuraron las variables de entorno de producción en `.env.production` apuntando a la API desplegada en Azure (`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/api/v1`), junto con los archivos de enlace a **Firebase Hosting** (`.firebaserc` y `firebase.json`), generando el paquete optimizado `dist/` mediante `npm run build` (`vite v6.3.2`) y desplegándolo en [`https://children-path-4d5c3.web.app/iam/sign-in?role=parent`](https://children-path-4d5c3.web.app/iam/sign-in?role=parent).
+- **Web Services & Cloud Database (`children-path-backend`):** Se aprovisionó en **Microsoft Azure** (región **Chile Central**, grupo de recursos `my-children-path`) el servidor flexible **Azure Database for MySQL 8.4** (`my-children-path-basedata`) y se desplegó el contenedor de la API RESTful en **ASP.NET Core (.NET 10.0)** sobre **Azure Container Apps** (`children-path-api`), habilitando políticas CORS hacia Firebase Hosting y documentación interactiva **Scalar (OpenAPI)** en producción.
+
+A continuación, se resume el estado de despliegue, infraestructura y acceso de cada producto al cierre del Sprint 4:
+
+| Producto / Componente | Plataforma / Infraestructura | Entorno | URL / Punto de Acceso | Evidencia de Operación |
+| :--- | :--- | :---: | :--- | :--- |
+| **Landing Page** (`children-path-website`) | GitHub Pages (`pages-build-deployment`) | Producción | [https://upc-202620-1asi0730-8084-creatividad.github.io/children-path-website/](https://upc-202620-1asi0730-8084-creatividad.github.io/children-path-website/) | Despliegue automático activo desde la rama `main` con soporte bilingüe (EN/ES), video *About The Team* y recursos estáticos optimizados. |
+| **Frontend Web Application** (`children-path-web-application`) | Firebase Hosting (`firebase.json` / `.firebaserc`) | Producción | [https://children-path-4d5c3.web.app/iam/sign-in?role=parent](https://children-path-4d5c3.web.app/iam/sign-in?role=parent) | Aplicación SPA compilada con Vite (`dist/`) y publicada en Firebase Hosting conectada al backend en Azure con selección de roles (Apoderados, Conductores y Empresas). |
+| **RESTful Web Services API** (`children-path-backend`) | Microsoft Azure Container Apps (.NET 10.0)<br>Entorno: `managedEnvironment-mychildrenpath-83f7` (`57.156.45.149`) | Producción | [https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1](https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1) | Contenedor `children-path-api` en ejecución en Chile Central con los 14 *Bounded Contexts*, CORS configurado y documentación OpenAPI en Scalar. |
+| **Base de Datos Relacional** (`childrenpath_db`) | Microsoft Azure Database for MySQL (Servidor flexible v8.4) | Producción | `my-children-path-basedata.mysql.database.azure.com` | Instancia `my-children-path-basedata` en estado *Ready* (Chile Central, 20 GiB) persistiendo las tablas y registros generados por Entity Framework Core. |
+
+**Pasos Realizados y Evidencias Visuales del Proceso de Deployment:**
+
+1. **Despliegue Automatizado de la Landing Page en GitHub Pages:** Tras integrar los cambios finales en la rama `main` del repositorio `children-path-website`, GitHub Actions ejecutó automáticamente el flujo `pages-build-deployment`, dejando publicada la versión activa del portal institucional.
+
+- **Figura 5.19:** *Historial de despliegues automatizados (`github-pages`) y URL pública activa de la Landing Page.*
+
+![Figura 5.19](../assets/chapter-5/4-sprint-deploy-landing.png)
+
+2. **Configuración de Entorno de Producción y Compilación de la Web Application:** En el proyecto `children-path-web-application` se parametrizaron las rutas hacia el backend en Azure dentro de `.env.production` y la configuración de Firebase Hosting (`.firebaserc` y `firebase.json`). Posteriormente se ejecutó el comando `npm run build`, generando los activos estáticos optimizados en la carpeta `dist/`.
+
+- **Figura 5.20:** *Configuración de variables de producción (`.env.production`) y generación exitosa del bundle `dist/` mediante `npm run build`.*
+
+![Figura 5.20](../assets/chapter-5/4-sprint-deploy-webapp-build.png)
+
+3. **Despliegue y Verificación en Firebase Hosting:** Se vinculó el proyecto `Children-Path` (`children-path-4d5c3`) en Firebase Console y se ejecutó la publicación del paquete de compilación (`dist/`), verificando tanto el registro de implementación en la nube como el acceso público al flujo de inicio de sesión (`https://children-path-4d5c3.web.app/iam/sign-in?role=parent`).
+
+- **Figura 5.21:** *Panel de Firebase Console (`Children-Path`) confirmando el estado de implementación en Hosting.*
+
+![Figura 5.21](../assets/chapter-5/4-sprint-deploy-frontend.jpg)
+
+- **Figura 5.22:** *Aplicación web de Children Path desplegada y operativa en el navegador (`children-path-4d5c3.web.app/iam/sign-in?role=parent`).*
+
+![Figura 5.22](../assets/chapter-5/4-sprint-login-evidence.png)
+
+4. **Aprovisionamiento de Base de Datos en Azure Database for MySQL:** Se creó el servidor flexible `my-children-path-basedata` (MySQL 8.4, región Chile Central, grupo de recursos `my-children-path`) habilitando el punto de conexión `my-children-path-basedata.mysql.database.azure.com` para almacenar las entidades relacionales de la plataforma.
+
+- **Figura 5.23:** *Servidor flexible `my-children-path-basedata` en Azure Database for MySQL v8.4 en estado Ready.*
+
+![Figura 5.23](../assets/chapter-5/4-sprint-deploy-azure-mysql.jpg)
+
+5. **Despliegue de Web Services en Azure Container Apps:** Se configuró el entorno `managedEnvironment-mychildrenpath-83f7` (IP estática `57.156.45.149`) y se desplegó la aplicación contenedora `children-path-api` (.NET 10.0) conectada a la base de datos en Azure, exponiendo públicamente los endpoints RESTful y la referencia interactiva Scalar en `https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1`.
+
+- **Figura 5.24:** *Entorno de Azure Container Apps (`managedEnvironment-mychildrenpath-83f7`) con IP estática y aplicación contenedora asociada.*
+
+![Figura 5.24](../assets/chapter-5/4-sprint-deploy-azure-env.jpg)
+
+- **Figura 5.25:** *Aplicación contenedora `children-path-api` en ejecución en Microsoft Azure con URL pública HTTPS activa.*
+
+![Figura 5.25](../assets/chapter-5/4-sprint-deploy-azure-api.jpg)
+
+#### **5.2.4.8. Team Collaboration Insights for Sprint Review**
+
+Durante el Sprint 4, el equipo de desarrollo consolidó una dinámica de trabajo colaborativa basada en **GitFlow** y arquitectura modular por **Bounded Contexts (DDD)**, coordinando la implementación, integración y despliegue continuo de los tres productos del ecosistema **Children Path** (*Web Services*, *Web Application* y *Landing Page*).
+
+##### **1. Dinámica de Trabajo y Participación por Producto**
+
+La distribución de responsabilidades permitió avanzar en paralelo sin conflictos de integración, asegurando la participación del equipo en los tres repositorios:
+
+* **Web Services (`children-path-backend`):**
+  * **Diana Pareja Caceres (`DianaParejaCaceres`):** Implementación integral (dominio, repositorios en Entity Framework Core, comandos/consultas y controladores REST) de los *Bounded Contexts* de `Trips`, `Attendance`, `Assignments` y `Subscriptions`.
+  * **Brandon (`Brandon1677`):** Desarrollo completo de los módulos `Students` (`StudentManagementController`) y `Drivers` (`DriverManagementController` y `DriversController`), además de la estandarización global de rutas bajo convención *kebab-case*.
+  * **Luis Alonso Huaco Oliva (`perghormaru-pixel`):** Configuración de persistencia relacional en MySQL (`AppDbContext` y migraciones de tablas), refactorización transversal de los contextos `IAM`, `Dashboard`, `Alerts`, `Analytics`, `Fleet`, `Profiles` y `Companies`, y consolidación unificada de endpoints.
+* **Web Application (`children-path-web-application`):**
+  * **Integración y Despliegue (`perghormaru-pixel`, `Brandon1677`, `DianaParejaCaceres`):** Conexión de los servicios API (`*-api.js`) y tiendas Pinia con los contratos REST del backend, creación de la vista de gestión de perfiles (`Profile`), validación funcional de flujos operativos por rol y empaquetado de la versión `release/4.0.0` hacia `main` para su publicación en Firebase Hosting.
+* **Landing Page (`children-path-website`):**
+  * **Actualización y Mantenimiento Continuo (`Brandon1677`, `perghormaru-pixel`, `DianaParejaCaceres`):** Incorporación de la sección *About the Team* con video institucional embebido, ajustes de contraste tipográfico, actualización de información del producto, depuración de recursos estáticos y revisión visual de contenidos y perfiles del equipo desplegados en GitHub Pages.
+
+##### **2. Evidencias de Analíticos de Colaboración (`Insights`) y Commits en GitHub**
+
+A continuación, se presentan las métricas de contribución extraídas de **GitHub Insights (`Contributors`)** para cada repositorio del proyecto al cierre del Sprint 4:
+
+* **Figura 5.26:** *Analíticos de contribución e historial de actividad del equipo en `children-path-backend` (Web Services).*
+
+![Figura 5.26](../assets/insight/backend-sprint4-contribuidores.png)
+
+* **Figura 5.27:** *Analíticos de contribución e historial de actividad del equipo en `children-path-web-application` (Web Application).*
+
+![Figura 5.27](../assets/insight/frontend-sprint4-contribuidores.png)
+
+* **Figura 5.28:** *Analíticos de contribución e historial de actividad del equipo en `children-path-website` (Landing Page).*
+
+![Figura 5.28](../assets/insight/landing-sprint4-contribuidores.png)
+
+**Historial de Commits Representativos del Sprint 4 por Repositorio:**
+
+* **Web Services (`children-path-backend`):**
+  * `453df08` — Estandarización de nomenclatura de rutas REST en formato *kebab-case*.
+  * `565f783` / `40610b5` — Configuración de esquemas SQL y habilitación de persistencia relacional en MySQL.
+  * `d32aef0` / `9218bd3` / `66a64a4` / `fb68f45` — Integración de *Pull Requests* para los *Bounded Contexts* de `Assignments`, `Students`, `Drivers` y `Subscriptions`.
+  * `fa9cab4` / `5e5e806` / `1e2f1cc` — Refactorización transversal de controladores, *snapshots* de alertas/analítica y unificación de endpoints.
+* **Web Application (`children-path-web-application`):**
+  * `15a513c` / `3813ff8` — Refactorización e integración de endpoints del backend en los servicios de infraestructura del frontend.
+  * `32ac5f4` / `f27af73` — Implementación de la vista y flujo de gestión de perfiles de usuario (`Profile`).
+  * `91793f2` / `443527f` — Consolidación de `develop` e integración de `release/4.0.0` en la rama `main` para producción.
+* **Landing Page (`children-path-website`):**
+  * `24716e5` — Limpieza y depuración de archivos de fuentes estáticas del portal.
+  * `b4c0af5` / `68603df` — Actualización de la sección del equipo e inserción del video institucional (*Pull Request #12*).
+  * `c27cede` / `9819f52` — Ajuste visual de contraste en el encabezado de la sección *About the Team* (*Pull Request #13*).
+
+##### **3. Lecciones Aprendidas y Prácticas de Ingeniería**
+
+| Insight | Descripción |
+| :--- | :--- |
+| **Desacoplamiento por Bounded Contexts (DDD):** | Estructurar el backend en 14 contextos independientes con capas bien definidas de dominio, aplicación e infraestructura permitió que cada integrante desarrollara sus módulos en ramas `feature/*` sin bloquear el avance del resto del equipo. |
+| **Transición Fluida a Persistencia Relacional:** | La unificación de configuraciones de entidades en `AppDbContext` y la siembra controlada de datos (`SeedData`) facilitaron el paso de pruebas aisladas a una base de datos MySQL consistente para validar todos los flujos de negocio. |
+| **Contratos Estandarizados con OpenAPI / Scalar:** | Mantener rutas uniformes (*kebab-case*) y respuestas documentadas en Scalar agilizó la conexión de las tiendas Pinia de la aplicación web con los servicios RESTful reales. |
+| **Automatización de Entregas Continuas:** | La combinación de ramas de lanzamiento (`release/*` hacia `main`) con flujos automatizados en GitHub Pages y compilaciones parametrizadas (`.env.production`) para Firebase Hosting aseguró despliegues ordenados y verificables. |
+
 
 
 ## **5.3. Validation Interviews**
@@ -1412,27 +2000,20 @@ El análisis conjunto de las tres sesiones de validación realizadas con padres 
 
 ### **5.3.3. Evaluations Based on Heuristics**
 
-## **5.4. About-the-Product Video**
+En esta sección se documentan las evaluaciones heurísticas realizadas bajo criterios de usabilidad (*Usability*), diseño inclusivo (*Inclusive Design*) y arquitectura de la información (*Information Architecture*). Se presentan tanto la auditoría ejecutada por **Grupo Creatividad** sobre la aplicación web *InstAlert*, como la evaluación recibida sobre **Children Path** por parte del equipo par *Grupo LosIncreibles*, permitiendo contrastar hallazgos y oportunidades de mejora en la experiencia de usuario.
 
-| Atributo | Contenido |
-|----------|-----------|
-| **Duración** | 3:31 |
-|**Link**|[Link de about the product](https://www.youtube.com/watch?v=j_AJ4PF_nkI)|
+#### **5.3.3.1. Auditoría Realizada (Evaluación Heurística a InstAlert)**
 
-## **5.5. Auditoria Realizada**
-
-#### UX Heuristics & Principles Evaluation
-
+**UX Heuristics & Principles Evaluation**  
 **Usability – Inclusive Design – Information Architecture**
 
 **CARRERA:** Ingeniería de Software<br>
 **CURSO:** Aplicaciones Web<br>
 **SECCIÓN:** 8084<br>
 **PROFESOR:** Angel Augusto Velasquez Nuñez<br>
-**AUDITOR:**<br>
+**AUDITOR:** Grupo Creatividad<br>
 **CLIENTE(S):** Segmento 1: administradores y dueños de establecimientos comerciales. Segmento 2: personal operativo.<br>
 **SITE O APP A EVALUAR:** InstAlert — Aplicación web.
-
 #### Alcance y procedimiento
 
 Se inspeccionaron seis situaciones de la interfaz del administrador utilizando capturas de pantalla. Se consideraron principios de usabilidad, arquitectura de información y diseño inclusivo. Aunque el producto se dirige a ambos segmentos, las evidencias de esta evaluación corresponden a la vista del administrador y no permiten generalizar los resultados a la interfaz del personal operativo.
@@ -1610,7 +2191,7 @@ Esto limita la información para decidir si el incremento de precio corresponde 
 
 Incluir una tabla comparativa con criterios equivalentes: cupo de empleados, funciones de alertas, alcance de reportes, tipo y horario de soporte y condiciones de renovación y cancelación. Explicar «prioritario» y «acompañamiento» con condiciones concretas y verificables. Los detalles deben ampliar beneficios y condiciones reales, no repetir únicamente el cupo.
 
-## **5.6. Auditoría Realizada**
+#### **5.3.3.2. Auditoría Realizada por Grupo LosIncreibles (Evaluación a Children Path)**
 
 **UX Heuristics & Principles Evaluation**
 **Usability – Inclusive Design – Information Architecture**
@@ -1710,11 +2291,6 @@ En las vistas del Web Application destinadas al administrador (como el directori
 **Recomendación:**
 Diseñar e implementar un "Empty State" (estado vacío) para las tablas. Cuando no haya resultados, se debe mostrar un ícono representativo acompañado de un mensaje claro como: *"No se encontraron vehículos con ese filtro"*. Además, se debe incluir un botón que permita *"Limpiar filtros"* para que el usuario pueda volver a ver la lista completa fácilmente.
 
----
-
-Claro que sí, la URL que me compartiste es de mucha ayuda. He podido explorar la vista de **Assignment Management** (Gestión de Asignaciones) y he identificado varios puntos que, desde la perspectiva de la evaluación heurística, pueden representar problemas de usabilidad, accesibilidad y arquitectura de la información.
-
-A continuación, te redacto **3 problemas** siguiendo el formato exacto que has estado utilizando, listos para que los incorpores a tu documento.
 
 ---
 
@@ -1760,6 +2336,22 @@ La tabla de "Assignment registry" lista 24 asignaciones (según la tarjeta "Tota
 
 **Recomendación:**
 Se debe incorporar una barra de búsqueda encima de la tabla que permita buscar por nombre de estudiante o ID. Asimismo, se deben añadir filtros rápidos (por ejemplo, botones o un menú desplegable) para mostrar solo las asignaciones en estado "Validated", "Pending" o "Conflict". También sería útil permitir la ordenación de las columnas haciendo clic en sus encabezados.
+
+
+## **5.4. About-the-Product Video**
+
+El video *About-the-Product* de **Children Path** presenta nuestra propuesta de valor y modelo de negocio orientado a modernizar y asegurar el transporte escolar. Dirigido tanto a los visitantes del *Landing Page* —interesados en conocer el alcance comercial y los planes de suscripción de la plataforma— como a los usuarios finales de nuestras aplicaciones (empresas de transporte escolar, conductores y padres de familia), el video recorre las funcionalidades clave que respaldan la operación diaria: gestión de flotas y conductores, administración de estudiantes y asignaciones de rutas, control de viajes y abordajes, monitoreo, alertas operativas y gestión de suscripciones.
+
+La narración mantiene un tono cercano, profesional y enfocado en la seguridad y transparencia, consistente con la identidad de **Children Path**. Asimismo, el material audiovisual incorpora el testimonio positivo de un usuario participante en nuestras entrevistas de validación, quien respalda la utilidad y claridad de la plataforma para optimizar el seguimiento y la coordinación del traslado escolar.
+
+| Atributo | Contenido |
+|----------|-----------|
+| **Duración** | 3:31 |
+|**Link**|[Link de about the product](https://www.youtube.com/watch?v=j_AJ4PF_nkI)|
+
+**Vista previa del video:**
+
+![Screenshot del Video About-the-Product de Children Path](../assets/chapter-5/about-the-product.png)
 
 ---
 
