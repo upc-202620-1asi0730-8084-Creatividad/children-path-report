@@ -1433,6 +1433,24 @@ Durante el Sprint 4 se registraron avances sustanciales en los tres productos de
 * **Web Application (`children-path-web-application`):** se integraron los servicios y stores de Pinia con los endpoints reales del backend, se aplicaron correcciones orientadas al entorno productivo, se depuraron líneas de código obsoletas y se consolidó la versión de lanzamiento `release/3.0.0` hacia `main`.
 * **Landing Page (`children-path-website`):** se sincronizó la rama de desarrollo hacia producción (`main`) y se ejecutaron depuraciones de seguridad y recursos estáticos para dejar estable la publicación del portal institucional.
 
+A continuación, se presentan las principales evidencias visuales de los avances consolidados en los tres productos durante la iteración:
+
+* **Figura 5.3:** *Arquitectura completa de servicios RESTful y Bounded Contexts documentados en Scalar (OpenAPI).*
+
+![Figura 5.3](../assets/chapter-5/4-sprint-iam.png)
+
+* **Figura 5.4:** *Vista operativa de la aplicación web integrada con los endpoints del backend (Dashboard).*
+
+![Figura 5.4](../assets/chapter-5/4-sprint-frontend-dashboard.png)
+
+* **Figura 5.5:** *Versión final publicada del Landing Page institucional de Children Path.*
+
+![Figura 5.5](../assets/chapter-5/4-sprint-landing-page-home.png)
+
+* **Figura 5.6:** *Esquema relacional y persistencia de datos generados por Entity Framework Core en MySQL (`childrenpath_db`).*
+
+![Figura 5.6](../assets/chapter-5/4-sprint-mysql.png)
+
 A continuación, se presenta el registro de los principales *commits* efectuados por el equipo en cada repositorio durante la iteración:
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
