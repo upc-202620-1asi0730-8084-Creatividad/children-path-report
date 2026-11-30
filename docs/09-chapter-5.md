@@ -1495,6 +1495,72 @@ A continuación, se presenta el registro de los principales *commits* efectuados
 | `upc-202620-1asi0730-8084-Creatividad/children-path-website` | `main` | `24716e5` | Feat: Remove malicious font files | Eliminación de archivos tipográficos inseguros para sanear los recursos estáticos del portal institucional. | 13/11/2026 |
 | `upc-202620-1asi0730-8084-Creatividad/children-path-website` | `main` | `cbb3b6e` | Merge branch 'develop' | Integración de los últimos cambios validados en `develop` hacia `main` en el repositorio del Landing Page. | 13/11/2026 |
 
+#### **5.2.4.5. Execution Evidence for Sprint Review**
+
+Esta sección presenta el resumen de lo alcanzado durante el Sprint 4 y la evidencia operativa de ejecución de los componentes del ecosistema **Children Path**. En esta iteración se consolidó la publicación de la aplicación web en **Firebase Hosting** (`https://children-path-4d5c3.web.app`) y del portal institucional en **GitHub Pages**, se completó e integró la refactorización integral de todos los Bounded Contexts del backend en ASP.NET Core (.NET 10) —incorporando seguridad y control de acceso en `IAM`, además de `Subscriptions`, `Assignments`, `Attendance`, `Students`, `Drivers`, `Fleet`, `Tracking`, `Dashboard`, `Alerts`, `Analytics`, `Companies`, `Profiles` y `Trips`— y se validaron sus contratos y códigos de respuesta HTTP mediante la interfaz interactiva de **Scalar / OpenAPI**.
+
+**A. Visualización de Vistas del Sistema (Frontend y Landing Page)**
+
+A continuación, se presentan las principales capturas de las vistas desplegadas que evidencian la integración funcional y los ajustes finales realizados durante el **Sprint 4**:
+
+* **Figura 5.6:** *Portal público (Landing Page) desplegado en GitHub Pages con mejoras de accesibilidad, sección del equipo y políticas legales.*
+
+<p align="center">
+  <img src="../assets/chapter-5/sprint4-landing-page.png" width="85%" alt="Sprint 4 Landing Page Screenshot">
+</p>
+
+* **Figura 5.7:** *Flujo de autenticación e inicio de sesión por rol (IAM) en la aplicación web desplegada en Firebase Hosting.*
+
+<p align="center">
+  <img src="../assets/chapter-5/sprint4-iam-login.png" width="85%" alt="Sprint 4 IAM Sign In Screenshot">
+</p>
+
+* **Figura 5.8:** *Panel operativo general (Dashboard), alertas activas y seguimiento en tiempo real (`Tracking`) conectados al backend.*
+
+<p align="center">
+  <img src="../assets/chapter-5/sprint4-dashboard-tracking.png" width="85%" alt="Sprint 4 Dashboard and Live Tracking Screenshot">
+</p>
+
+* **Figura 5.9:** *Módulos de control de asistencia (`Attendance`) y gestión de asignaciones de ruta (`Assignments`) en operación.*
+
+<p align="center">
+  <img src="../assets/chapter-5/sprint4-attendance-assignments.png" width="85%" alt="Sprint 4 Attendance and Assignments Screenshot">
+</p>
+
+* **Figura 5.10:** *Gestión de suscripciones (`Subscriptions`), flota vehicular (`Fleet`), conductores (`Drivers`) y estudiantes (`Students`).*
+
+<p align="center">
+  <img src="../assets/chapter-5/sprint4-subscriptions-fleet.png" width="85%" alt="Sprint 4 Subscriptions and Fleet Screenshot">
+</p>
+
+**B. Validación de Servicios Backend y Endpoints (Scalar / OpenAPI)**
+
+Durante el Sprint 4 se ejecutó la solución backend refactorizada en .NET 10 conectada a la base de datos relacional **MySQL**, verificando en la consola interactiva de **Scalar** las operaciones CRUD, las consultas de dashboard, las reglas de negocio y la autenticación de los Bounded Contexts consolidados:
+
+| Bounded Context | Artefacto / Controlador | Descripción de la Ejecución | Evidencia |
+| :--- | :--- | :--- | :---: |
+| **IAM** | `AuthenticationController.cs` | Validación de registro, inicio de sesión (`POST /api/v1/authentication/sign-in`), emisión de tokens JWT y control de acceso basado en roles (RBAC). | <img src="../assets/chapter-5/sprint4-scalar-iam.png" width="280" alt="Scalar IAM Evidence"> |
+| **Subscriptions** | `SubscriptionsController.cs` | Prueba de endpoints REST y de dashboard para consulta de planes, gestión de suscripciones activas, facturación y métodos de pago. | <img src="../assets/chapter-5/sprint4-scalar-subscriptions.png" width="280" alt="Scalar Subscriptions Evidence"> |
+| **Assignments** | `AssignmentsController.cs` | Validación de creación, actualización y consulta de asignaciones entre vehículos, conductores, rutas y estudiantes. | <img src="../assets/chapter-5/sprint4-scalar-assignments.png" width="280" alt="Scalar Assignments Evidence"> |
+| **Attendance** | `AttendanceController.cs` | Prueba funcional de registro y corrección de estados de abordaje y ausencia escolar con persistencia en MySQL. | <img src="../assets/chapter-5/sprint4-scalar-attendance.png" width="280" alt="Scalar Attendance Evidence"> |
+| **Students** | `StudentManagementController.cs` | Validación de operaciones CRUD del padrón de estudiantes, severidad médica, actividad escolar y resúmenes de dashboard. | <img src="../assets/chapter-5/sprint4-scalar-students.png" width="280" alt="Scalar Students Evidence"> |
+| **Drivers** | `DriverManagementController.cs`<br>`DriversController.cs` | Ejecución de endpoints para gestión de conductores, turnos, disponibilidad, reseñas y métricas de resumen. | <img src="../assets/chapter-5/sprint4-scalar-drivers.png" width="280" alt="Scalar Drivers Evidence"> |
+| **Fleet** | `FleetController.cs`<br>`VehiclesController.cs` | Validación de consultas y comandos de flota, detalle de unidades, documentos vehiculares y resolución de alertas de mantenimiento. | <img src="../assets/chapter-5/sprint4-scalar-fleet.png" width="280" alt="Scalar Fleet Evidence"> |
+| **Tracking** | `TrackingController.cs` | Prueba de registro y lectura de ubicaciones en tiempo real y seguimiento de recorridos escolares activos. | <img src="../assets/chapter-5/sprint4-scalar-tracking.png" width="280" alt="Scalar Tracking Evidence"> |
+| **Dashboard** | `DashboardController.cs` | Consulta consolidada de indicadores operativos generales integrados en `AppDbContext`. | <img src="../assets/chapter-5/sprint4-scalar-dashboard.png" width="280" alt="Scalar Dashboard Evidence"> |
+| **Alerts** | `AlertsController.cs` | Validación del despacho de alertas operativas, instantáneas (`Alert Dashboard Snapshot`) y formateo de tiempo relativo. | <img src="../assets/chapter-5/sprint4-scalar-alerts.png" width="280" alt="Scalar Alerts Evidence"> |
+| **Analytics** | `AnalyticsController.cs` | Generación y consulta de métricas refactorizadas de puntualidad, asistencia y desempeño operativo. | <img src="../assets/chapter-5/sprint4-scalar-analytics.png" width="280" alt="Scalar Analytics Evidence"> |
+| **Companies** | `CompaniesController.cs` | Validación de la refactorización de reglas de negocio para empresas transportistas y centros educativos aliados. | <img src="../assets/chapter-5/sprint4-scalar-companies.png" width="280" alt="Scalar Companies Evidence"> |
+| **Profiles** | `ProfilesController.cs` | Prueba del controlador refactorizado para consulta y administración de perfiles de usuario del sistema. | <img src="../assets/chapter-5/sprint4-scalar-profiles.png" width="280" alt="Scalar Profiles Evidence"> |
+| **Trips** | `TripsController.cs` | Validación de endpoints REST del ciclo de vida de viajes escolares y paradas tras la refactorización transversal. | <img src="../assets/chapter-5/sprint4-scalar-trips.png" width="280" alt="Scalar Trips Evidence"> |
+
+Services Documentation Evidence for Sprint Review**
+
+#### **5.2.2.7. Software Deployment Evidence for Sprint Review** corregir titulo numeracion
+
+#### **5.2.2.8. Team Collaboration Insights during Sprint**
+
+
 ## **5.3. Validation Interviews**
 
 En esta sección se registran y explican las actividades de entrevistas de validación realizadas durante el proyecto, enfocadas en el segmento objetivo de padres de familia interactuando con el Landing Page y las aplicaciones de Children Path.
