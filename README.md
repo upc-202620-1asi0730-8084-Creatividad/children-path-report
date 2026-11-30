@@ -27,10 +27,6 @@
       <td>Pareja Caceres, Diana</td>
     </tr>
     <tr>
-      <td>U202213484</td>
-      <td>Razuri Ucañan, Piero Alejandro</td>
-    </tr>
-    <tr>
       <td>U202315640</td>
       <td>Soto Palacios, Brandon Wilder</td>
     </tr>
