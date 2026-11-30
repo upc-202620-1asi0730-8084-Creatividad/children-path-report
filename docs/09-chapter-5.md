@@ -1685,15 +1685,15 @@ A continuación, se presentan las métricas de contribución extraídas de **Git
 
 * **Figura 5.11:** *Analíticos de contribución e historial de actividad del equipo en `children-path-backend` (Web Services).*
 
-![Figura 5.11](../assets/chapter-5/sprint4-insights-backend.png)
+![Figura 5.11](../assets/insight/backend-sprint4-contribuidores.png)
 
 * **Figura 5.12:** *Analíticos de contribución e historial de actividad del equipo en `children-path-web-application` (Web Application).*
 
-![Figura 5.12](../assets/chapter-5/sprint4-insights-webapp.png)
+![Figura 5.12](../assets/insight/frontend-sprint4-contribuidores.png)
 
 * **Figura 5.13:** *Analíticos de contribución e historial de actividad del equipo en `children-path-website` (Landing Page).*
 
-![Figura 5.13](../assets/chapter-5/sprint4-insights-landing.png)
+![Figura 5.13](../assets/insight/landing-sprint4-contribuidores.png)
 
 **Historial de Commits Representativos del Sprint 4 por Repositorio:**
 
