@@ -1176,6 +1176,255 @@ En la siguiente *Leadership-and-Collaboration Matrix (LACX)* se identifica al l�
 
 **Leyenda:** L = Leader (Líder) | C = Collaborator (Colaborador)
 
+#### **5.2.4.3. Sprint Backlog 4**
+
+Durante el Sprint 4, el objetivo principal del equipo se centró en consolidar e integrar de extremo a extremo la versión final de **Children Path** —publicando la aplicación web en **Firebase Hosting** y el Landing Page institucional en **GitHub Pages**, cerrando los Bounded Contexts pendientes de la API RESTful en ASP.NET Core (.NET 10) (`IAM`, `Alerts`, `Analytics`, `Tracking`, `Dashboard`, `Attendance`, `Assignments`, `Subscriptions`, `Students`, `Drivers`, `Fleet` y el núcleo `Shared`) y configurando el despliegue en la nube del backend junto con la base de datos relacional **MySQL en Microsoft Azure**—. A continuación, se presenta el enlace al tablero de control, su evidencia visual y la descomposición en tareas de ingeniería:
+
+* **Enlace al Board del Sprint (Trello):** [https://trello.com/invite/b/6b0cff7c9ebc316fc007d0a4/ATTI98c96f156f7048441964b2faa5400f9eCCE38BB8/children-path-sprint-4](URL_TRELLO_SPRINT_4)
+* **Evidencia del Board (Sprint Board Screenshot):**
+
+<p align="center">
+  <img src="../assets/chapter-5/sprint-4-trello.png" width="85%" alt="Sprint 4 Board Screenshot">
+</p>
+
+A continuación, se detalla la descomposición de las Historias de Usuario asignadas al Sprint 4 y las tareas transversales de arquitectura, seguridad y despliegue en múltiples *Engineering Tasks* (tareas de ingeniería), con estimaciones acotadas entre 4 y 8 horas y su estado de ejecución:
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th style="text-align:center">Sprint #</th>
+      <th colspan="7" style="text-align:left">Sprint 4</th>
+    </tr>
+    <tr>
+      <th colspan="2" style="text-align:center">User Story</th>
+      <th colspan="6" style="text-align:center">Work-Item / Task</th>
+    </tr>
+    <tr>
+      <th style="width: 8%; text-align:center">Story Id</th>
+      <th style="width: 18%; text-align:center">Story Title</th>
+      <th style="width: 7%; text-align:center">Task Id</th>
+      <th style="width: 18%; text-align:center">Task Title</th>
+      <th style="width: 27%; text-align:center">Task Description</th>
+      <th style="width: 6%; text-align:center">Estimation (Hours)</th>
+      <th style="width: 10%; text-align:center">Assigned To</th>
+      <th style="width: 6%; text-align:center">Status<br>(To-do / In-Process / To-Review / Done)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- US15 -->
+    <tr>
+      <td rowspan="3" align="center" style="font-weight:bold; vertical-align:middle">US15</td>
+      <td rowspan="3" style="vertical-align:middle">Registrar ausencia</td>
+      <td align="center">TK01</td>
+      <td>Attendance Domain &amp; CQRS Refactor</td>
+      <td>Consolidar agregados, comandos y reglas de dominio del Bounded Context <code>Attendance</code> para soportar el registro y trazabilidad de ausencias.</td>
+      <td align="center">6h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK02</td>
+      <td>Attendance Persistence &amp; REST Endpoints</td>
+      <td>Configurar mapeos en EF Core sobre MySQL y exponer endpoints RESTful en <code>AttendanceController</code> validados en Scalar.</td>
+      <td align="center">6h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK03</td>
+      <td>Frontend Absence Recording Integration</td>
+      <td>Conectar la vista de control de asistencia en Vue 3 con los endpoints reales para registrar ausencias y actualizar estados en tiempo real.</td>
+      <td align="center">4h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US19 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US19</td>
+      <td rowspan="2" style="vertical-align:middle">Visualizar ruta asignada</td>
+      <td align="center">TK04</td>
+      <td>Assignments Domain, Queries &amp; Commands</td>
+      <td>Implementar el modelo de dominio, repositorios, consultas y comandos CQRS del Bounded Context <code>Assignments</code> bajo Clean Architecture.</td>
+      <td align="center">6h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK05</td>
+      <td>Assignments API &amp; Route View Integration</td>
+      <td>Exponer los endpoints REST de asignaciones y conectar la vista de rutas asignadas en el frontend web.</td>
+      <td align="center">6h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US37 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US37</td>
+      <td rowspan="2" style="vertical-align:middle">Visualizar estados de los vehículos</td>
+      <td align="center">TK06</td>
+      <td>Fleet &amp; Drivers Backend Refactoring</td>
+      <td>Completar y refactorizar los Bounded Contexts <code>Fleet</code> y <code>Drivers</code> bajo DDD/CQRS con persistencia relacional en MySQL.</td>
+      <td align="center">8h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK07</td>
+      <td>Vehicle Status Endpoints &amp; Frontend Sync</td>
+      <td>Exponer y conectar los servicios de consulta de estado vehicular en las vistas operativas de flota del frontend en Vue 3.</td>
+      <td align="center">6h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US39 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US39</td>
+      <td rowspan="2" style="vertical-align:middle">Alertas de desviación</td>
+      <td align="center">TK08</td>
+      <td>Alerts Domain Rules &amp; Persistence</td>
+      <td>Activar y completar las entidades, servicios de aplicación y persistencia del Bounded Context <code>Alerts</code> para incidencias y desviaciones.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK09</td>
+      <td>Alerts REST API &amp; Frontend Notifications</td>
+      <td>Conectar el panel de alertas operativas del frontend con los endpoints reales del módulo <code>Alerts</code>.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US48 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US48</td>
+      <td rowspan="2" style="vertical-align:middle">Resumen general</td>
+      <td align="center">TK10</td>
+      <td>Analytics &amp; Dashboard Query Services</td>
+      <td>Implementar los servicios de consulta y consolidación de métricas en los Bounded Contexts <code>Analytics</code> y <code>Dashboard</code>.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK11</td>
+      <td>Operational Dashboard Frontend Connection</td>
+      <td>Integrar las tarjetas de indicadores clave y reportes de desempeño en Vue 3 con datos reales desde la API.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US55 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US55</td>
+      <td rowspan="2" style="vertical-align:middle">Visualizar ubicación en tiempo real de mi hijo</td>
+      <td align="center">TK12</td>
+      <td>Tracking Bounded Context Implementation</td>
+      <td>Implementar el dominio, persistencia y endpoints REST del Bounded Context <code>Tracking</code> para el seguimiento de recorridos activos.</td>
+      <td align="center">8h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK13</td>
+      <td>Live Tracking View Integration</td>
+      <td>Enlazar la vista de monitoreo y ubicación en tiempo real del frontend web con los endpoints de <code>Tracking</code>.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US71 -->
+    <tr>
+      <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US71</td>
+      <td rowspan="2" style="vertical-align:middle">Accesibilidad del Landing Page (a11y)</td>
+      <td align="center">TK14</td>
+      <td>WCAG Accessibility &amp; Contrast Audit</td>
+      <td>Aplicar correcciones finales de accesibilidad WCAG (atributos ARIA, contraste mínimo y navegación por teclado) en el Landing Page.</td>
+      <td align="center">6h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK15</td>
+      <td>Mobile App Previews &amp; Responsive Fixes</td>
+      <td>Integrar las vistas previas de la aplicación móvil y corregir ajustes visuales responsive en las secciones del portal público.</td>
+      <td align="center">4h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- US74 -->
+    <tr>
+      <td rowspan="1" align="center" style="font-weight:bold; vertical-align:middle">US74</td>
+      <td rowspan="1" style="vertical-align:middle">Acceder a términos, privacidad y políticas legales</td>
+      <td align="center">TK16</td>
+      <td>Legal Policies &amp; Team Section Closure</td>
+      <td>Completar los apartados legales (términos, privacidad y código de ética) y finalizar la sección del equipo en el Landing Page.</td>
+      <td align="center">4h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <!-- TRANSVERSAL TASKS (GENERAL CONSTRAINTS) -->
+    <tr>
+      <td rowspan="7" align="center" style="font-weight:bold; vertical-align:middle">-</td>
+      <td rowspan="7" style="vertical-align:middle">Tareas transversales de arquitectura, seguridad, gestión comercial y despliegue productivo</td>
+      <td align="center">TK17</td>
+      <td>IAM Context &amp; RBAC Security</td>
+      <td>Consolidar el Bounded Context <code>IAM</code> (registro, inicio de sesión, JWT y control de acceso basado en roles RBAC) en endpoints y vistas del frontend.</td>
+      <td align="center">8h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK18</td>
+      <td>Subscriptions Bounded Context (DDD/CQRS)</td>
+      <td>Implementar agregados <code>Plan</code> y <code>Subscription</code>, facturación, métodos de pago y endpoints REST/dashboard conectados al módulo de suscripciones en Vue 3.</td>
+      <td align="center">8h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK19</td>
+      <td>Students Backend Completion &amp; Integration</td>
+      <td>Completar y refactorizar el Bounded Context <code>Students</code> en .NET e integrar el padrón escolar con el frontend web.</td>
+      <td align="center">6h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK20</td>
+      <td>Shared Kernel &amp; Cross-Context Refactor</td>
+      <td>Estandarizar el núcleo <code>Shared</code>, <code>AppDbContext</code> y <code>Program.cs</code>, completando la refactorización del resto de Bounded Contexts de la plataforma.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK21</td>
+      <td>Frontend &amp; Landing Page Deployment</td>
+      <td>Desplegar y validar en producción la aplicación web en <strong>Firebase Hosting</strong> y el Landing Page institucional en <strong>GitHub Pages</strong> bajo HTTPS.</td>
+      <td align="center">4h</td>
+      <td>Soto, Brandon</td>
+      <td align="center">Done</td>
+    </tr>
+    <tr>
+      <td align="center">TK22</td>
+      <td>Backend API &amp; Azure MySQL Deployment</td>
+      <td>Aprovisionar la base de datos relacional <strong>MySQL en Microsoft Azure</strong> y configurar el despliegue en la nube de la API RESTful (.NET 10) para eliminar la dependencia del entorno local.</td>
+      <td align="center">6h</td>
+      <td>Huaco Oliva, Luis Alonso</td>
+      <td align="center">In-Process</td>
+    </tr>
+    <tr>
+      <td align="center">TK23</td>
+      <td>End-to-End Integration Smoke Testing</td>
+      <td>Ejecutar pruebas integrales de punta a punta validando autenticación, flujos operativos, alertas, analítica y portal público sobre los entornos publicados.</td>
+      <td align="center">4h</td>
+      <td>Pareja Cáceres, Diana</td>
+      <td align="center">To-Review</td>
+    </tr>
+  </tbody>
+</table>
+
 ## **5.3. Validation Interviews**
 
 En esta sección se registran y explican las actividades de entrevistas de validación realizadas durante el proyecto, enfocadas en el segmento objetivo de padres de familia interactuando con el Landing Page y las aplicaciones de Children Path.
