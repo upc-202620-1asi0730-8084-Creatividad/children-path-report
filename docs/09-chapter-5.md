@@ -5,6 +5,7 @@
 Esta sección describe las herramientas, configuraciones y convenciones adoptadas por el equipo para garantizar la consistencia, calidad y trazabilidad a lo largo del ciclo de vida del producto **Children Path**.
 
 La implementación de prácticas de gestión de la configuración permitió una colaboración efectiva, un control de versiones adecuado y un proceso de desarrollo estructurado, asegurando que todos los componentes de la solución estuvieran alineados y fueran mantenibles.
+<img width="917" height="508" alt="image" src="https://github.com/user-attachments/assets/bc9d9508-c5b3-4610-b592-83cd154ee2bf" />
 
 ### **5.1.1. Configuración del Entorno de Desarrollo de Software**
 
@@ -1180,7 +1181,7 @@ En la siguiente *Leadership-and-Collaboration Matrix (LACX)* se identifica al l�
 
 Durante el Sprint 4, el objetivo principal del equipo se centró en consolidar e integrar de extremo a extremo la versión final de **Children Path** —publicando la aplicación web en **Firebase Hosting** y el Landing Page institucional en **GitHub Pages**, cerrando los Bounded Contexts pendientes de la API RESTful en ASP.NET Core (.NET 10) (`IAM`, `Alerts`, `Analytics`, `Tracking`, `Dashboard`, `Attendance`, `Assignments`, `Subscriptions`, `Students`, `Drivers`, `Fleet` y el núcleo `Shared`) y configurando el despliegue en la nube del backend junto con la base de datos relacional **MySQL en Microsoft Azure**—. A continuación, se presenta el enlace al tablero de control, su evidencia visual y la descomposición en tareas de ingeniería:
 
-* **Enlace al Board del Sprint (Trello):** [https://trello.com/invite/b/6b0cff7c9ebc316fc007d0a4/ATTI98c96f156f7048441964b2faa5400f9eCCE38BB8/children-path-sprint-4](URL_TRELLO_SPRINT_4)
+* **Enlace al Board del Sprint (Trello):** [Children Path - Sprint 4 (Trello)](https://trello.com/invite/b/6b0cff7c9ebc316fc007d0a4/ATTI98c96f156f7048441964b2faa5400f9eCCE38BB8/children-path-sprint-4)
 * **Evidencia del Board (Sprint Board Screenshot):**
 
 <p align="center">
