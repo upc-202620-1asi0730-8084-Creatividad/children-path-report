@@ -35,6 +35,10 @@ El proyecto utiliza **GitHub** como sistema de control de versiones. Se crearon 
   
     [Link del repositorio children-path-report](https://github.com/upc-202610-1asi0730-8084-Creatividad/children-path-report)
 
+   - **children-path-backend:** Repositorio dedicado a los servicios RESTful desarrollados en ASP.NET Core (.NET 10) y Entity Framework Core.
+
+    [Link del repositorio children-path-backend](https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-backend)
+
 El equipo adoptó el modelo de ramificación **GitFlow** para gestionar el desarrollo de manera eficiente:
 
 - **main:** contiene la versión estable de producción.
@@ -96,6 +100,10 @@ El archivo styles.css se estructuró bajo la "Google HTML/CSS Style Guide", apli
 
 La lógica de cliente se fundamenta en las "MDN JavaScript guidelines" y la "W3C JavaScript Style Guide", priorizando un código modular, seguro y de alto rendimiento. Se emplea tanto en el desarrollo del Landing Page para la interactividad del sitio estático, como en la Web Application como base del framework Vue.js. Se aplica la convención camelCase para la nomenclatura de variables y funciones, y se utilizan comentarios descriptivos en inglés para documentar la finalidad de cada bloque funcional.
 
+**C# (Backend ASP.NET Core)**
+
+Siguiendo las *C# Coding Conventions* y las *Microsoft ASP.NET Core Coding Guidelines*, se utiliza `PascalCase` para clases, interfaces (prefijadas con `I`), métodos y propiedades públicas, y `camelCase` con guion bajo (`_camelCase`) para campos privados inyectados. Los endpoints RESTful siguen rutas en `kebab-case` bajo `/api/v1/` y aplican el patrón *Result* y separación por capas DDD (*Domain*, *Application*, *Infrastructure*, *Interfaces*).
+
 **Estructura y elementos técnicos aplicados:**
 
 - **Selección del DOM:** Uso de métodos estandarizados como `document.getElementById()` y `document.querySelector()` para la captura de elementos de la interfaz.
@@ -132,7 +140,7 @@ Durante el Sprint 1, el equipo planificó, diseñó, implementó y desplegó el 
 | **Location** | Reunión virtual vía Google Meet |
 | **Prepared By** | Huaco Oliva, Luis Alonso |
 | **Attendees (to planning meeting)** | Huaco Oliva, Luis Alonso / Pareja Cáceres, Diana / Soto, Brandon / Rázuri, Piero |
-| **Sprint n – 1 Rew Summary** | No aplica. Sprint inicial del ciclo del producto. |
+| **Sprint n – 1 Review Summary** | No aplica. Sprint inicial del ciclo del producto. |
 | **Sprint n – 1 Retrospective Summary** | No aplica. Sprint inicial del ciclo del producto. |
 **Sprint Goal & User Stories**
 
@@ -191,7 +199,7 @@ El Sprint Backlog se enfocó en definir la estructura y el diseño inicial de la
     <tr>
       <td align="center">TS1-02</td>
       <td>Implementación de Botones CTA y Redirección Login</td>
-      <td>Configurar botones "Request a demo", "View plans" y enlace de acceso al aplicativo en JavaScript.</td>
+      <td>Configurar botones "Request a demo", "View plans" y enlace de acceso a la aplicación web en JavaScript.</td>
       <td align="center">5</td>
       <td>Brandon Soto</td>
       <td align="center">Done</td>
@@ -256,7 +264,7 @@ El Sprint Backlog se enfocó en definir la estructura y el diseño inicial de la
     <!-- US63 -->
     <tr>
       <td rowspan="2" align="center" style="font-weight:bold; vertical-align:middle">US63</td>
-      <td rowspan="2" style="vertical-align:middle">Rsar testimonios reales y preguntas frecuentes (FAQ)</td>
+      <td rowspan="2" style="vertical-align:middle">Revisar testimonios reales y preguntas frecuentes (FAQ)</td>
       <td align="center">TS1-09</td>
       <td>Maquetación de Testimonios (Social Proof)</td>
       <td>Crear tarjetas con citas y perfiles de apoderados, conductores y directivos de centros educativos en Lima.</td>
@@ -294,7 +302,7 @@ El Sprint Backlog se enfocó en definir la estructura y el diseño inicial de la
   </tbody>
 </table>
 
-#### **5.2.1.4. Development dence for Sprint Rew**
+#### **5.2.1.4. Development Evidence for Sprint Review**
 
 Durante este Sprint, el equipo completó el diseño conceptual de la Landing Page.
 
@@ -320,7 +328,7 @@ Durante este Sprint, el equipo completó el diseño conceptual de la Landing Pag
 | children-path-landing-page | `feature/scripts` | `3577fd3` | Feat: add main interactive JS for UI behaviors | Programmed FAQ collapsible accordion and smooth scrolling behavior for action buttons. | 2026-10-05 |
 | children-path-landing-page | `develop` | `923fcab` | Chore: Initial commits | Initialized Git repository structure and root directories. | 2026-10-05 |
 
-#### **5.2.1.5. Execution dence for Sprint Rew**
+#### **5.2.1.5. Execution Evidence for Sprint Review**
 
 Durante este Sprint, el equipo validó la estructura y claridad de la Landing Page.
 
@@ -338,7 +346,7 @@ Durante este Sprint, el equipo validó la estructura y claridad de la Landing Pa
   ![Hero Section Children Path](../assets/chapter-5/Hero-Section.png)
 
 * **Figura 5.2:** *Beneficios Segmentados para Stakeholders y Módulos de Operación ("How ChildrenPath Works").*  
-  Cuadrícula con listas de verificación para Familias, Conductores y Cosprint 3legios, complementada con los módulos de alertas inmediatas, asistencia digital y trazabilidad segura.  
+  Cuadrícula con listas de verificación para Familias, Conductores y y Colegios, complementada con los módulos de alertas inmediatas, asistencia digital y trazabilidad segura.  
   ![Beneficios por Stakeholder](../assets/chapter-5/Beneficios-Segmentados.png)
 
 * **Figura 5.3:** *Planes de Suscripción Comerciales y Preguntas Frecuentes (FAQ).*  
@@ -377,7 +385,7 @@ A continuación, se detalla la evidencia del despliegue en producción del sitio
 
 #### **5.2.2.1. Sprint Planning 2**
 
-Durante el Sprint 2, el equipo planificó, diseñó e implementó la primera versión del aplicativo web frontend (**Frontend Web Application**) de **Children Path** en el repositorio `children-path-frontend`. Siguiendo el enfoque pedagógico y técnico del curso, el desarrollo se concentró estrictamente en la capa de presentación (Frontend UI) mediante una arquitectura modular en **Vue 3 y Vite**, prescindiendo de lógica de negocio transaccional compleja de backend. 
+Durante el Sprint 2, el equipo planificó, diseñó e implementó la primera versión de la aplicación web frontend (**Frontend Web Application**) de **Children Path** en el repositorio `children-path-frontend`. Siguiendo el enfoque pedagógico y técnico del curso, el desarrollo se concentró estrictamente en la capa de presentación (Frontend UI) mediante una arquitectura modular en **Vue 3 y Vite**, prescindiendo de lógica de negocio transaccional compleja de backend. 
 
 El alcance del incremento comprende el diseño de interfaces de usuario interactivas, formularios reactivos de captura de datos, vistas de catálogos tabulares y operaciones fundamentales de lectura, registro, actualización y eliminación (**CRUD**) conectadas a un servicio de datos simulado (Fake API con `json-server`). Los módulos implementados corresponden a los Bounded Contexts centrales de la operación: gestión de estudiantes, control de abordaje en paradas, administración de unidades vehiculares y conductores, visualización de secuencias de ruta y registro estructurado de incidencias.
 
@@ -610,7 +618,7 @@ Durante el Sprint 2, el equipo desarrolló la arquitectura modular del Frontend 
 
 #### **5.2.2.5. Execution Evidence for Sprint Review**
 
-Durante el Sprint 2 se implementó y validó la ejecución de la primera versión del aplicativo web frontend (**Frontend Web Application**) desarrollado en Vue 3 y Vite, ejecutándose de forma local y consumiendo datos simulados a través de Fake API (`json-server`). A continuación, se presenta la evidencia de ejecución conformada por el registro visual de las 7 vistas principales de la aplicación:
+Durante el Sprint 2 se implementó y validó la ejecución de la primera versión de la aplicación web frontend (**Frontend Web Application**) desarrollado en Vue 3 y Vite, ejecutándose de forma local y consumiendo datos simulados a través de Fake API (`json-server`). A continuación, se presenta la evidencia de ejecución conformada por el registro visual de las 7 vistas principales de la aplicación:
 
 | Bounded Context | Vista / Componente | Descripción de la Evidencia | Captura de Pantalla |
 | :--- | :--- | :--- | :---: |
@@ -636,7 +644,7 @@ A continuación, se detalla la evidencia técnica del despliegue en producción 
 
 | Aplicativo / Entregable | Plataforma de Despliegue | Entorno | URL Pública del Despliegue | Evidencia de Operación |
 | :--- | :--- | :---: | :--- | :--- |
-| **Landing Page** (Nueva Versión) | GitHub Pages | Producción | [https://upc-202610-1asi0730-8084-creatividad.github.io/children-path-landing-page/](https://upc-202610-1asi0730-8084-creatividad.github.io/children-path-landing-page/) | Sitio web estático desplegado mediante pipeline de GitHub Actions, con certificado SSL/TLS activo y enlace de redirección funcional hacia el acceso del aplicativo. |
+| **Landing Page** (Nueva Versión) | GitHub Pages | Producción | [https://upc-202610-1asi0730-8084-creatividad.github.io/children-path-landing-page/](https://upc-202610-1asi0730-8084-creatividad.github.io/children-path-landing-page/) | Sitio web estático desplegado mediante pipeline de GitHub Actions, con certificado SSL/TLS activo y enlace de redirección funcional hacia el acceso de la aplicación web. |
 | **Frontend Web Application** (v0.1.0) | Firebase Hosting (Google Cloud) | Producción | [https://children-path-4d5c3.web.app/iam](https://children-path-4d5c3.web.app/iam) | Aplicación SPA desarrollada en Vue 3 y Vite desplegada en la infraestructura global de Firebase con CDN y HTTPS, permitiendo la navegación interactiva a través de los Bounded Contexts y el Dashboard operativo (`/app/dashboard`). |
 
 #### **5.2.2.8. Team Collaboration Insights during Sprint**
@@ -648,7 +656,7 @@ Durante el desarrollo del Sprint 2, el equipo consolidó las siguientes leccione
 | **Estructuración DDD por Bounded Contexts:** La división del frontend en subdirectorios independientes (`dashboard`, `drivers`, `fleet`, `incidents`, `companies`, `tracking`) con sus propias capas de presentación, modelos y almacenes (Pinia) evitó conflictos de merge al trabajar múltiples integrantes de forma simultánea. |
 | **Desacoplamiento con Fake API (json-server):** Utilizar contratos de datos simulados y capas de ensamblado (*assemblers*) facilitó la construcción de vistas y tablas CRUD sin depender de la disponibilidad del backend real, agilizando las pruebas funcionales de la UI. |
 | **Enfoque estricto en funcionalidades Core y formularios reactivos:** Centrar los esfuerzos en el flujo operativo esencial (gestión de flotas, conductores, estados de abordaje y registro rápido de incidencias) permitió optimizar la usabilidad y los tiempos de interacción de las vistas principales antes de incorporar lógica más compleja. |
-| **Estandarización de componentes reutilizables:** Establecer convenciones uniformes para tablas de datos, botones de acción rápida y modales de diálogo aseguró una experiencia visual homogénea y coherente a lo largo de todos los módulos del aplicativo web. |
+| **Estandarización de componentes reutilizables:** Establecer convenciones uniformes para tablas de datos, botones de acción rápida y modales de diálogo aseguró una experiencia visual homogénea y coherente a lo largo de todos los módulos de la aplicación web. |
 
 ### **5.2.3. Sprint 3**
 
@@ -656,7 +664,7 @@ Durante el desarrollo del Sprint 2, el equipo consolidó las siguientes leccione
 
 Durante el Sprint 3, el equipo planificó, diseñó e implementó la arquitectura base de servicios backend (**Web Services / RESTful API**) para **Children Path** en la solución .NET (`ChildrenPath.Platform`). El enfoque primordial de este incremento de cuatro semanas consistió en establecer el núcleo de persistencia transaccional y los primeros endpoints RESTful documentados bajo OpenAPI/Scalar, estructurados estrictamente bajo principios de **Domain-Driven Design (DDD)** y **Clean Architecture**. 
 
-El alcance priorizó el desarrollo de los Bounded Contexts funcionales y operativos implementados en esta etapa: **Trips** (control del ciclo de vida de viajes y paradas), **Fleet** (administración de unidades y especificaciones de vehículos), **Companies** (gestión de transportistas y colegios aliados), **Students** (padrón de escolares), **Attendance** (registro y trazabilidad de abordajes), además de los módulos de **Alerts** y **Analytics**, asegurando el mapeo relacional mediante Entity Framework Core y migraciones estructuradas. Asimismo, en el ámbito del **Frontend**, se realizó la integración progresiva de los componentes de la aplicación web para enrutar las peticiones dinámicas directamente hacia los nuevos endpoints transaccionales de la API, reemplazando las fuentes de datos simuladas. Finalmente, se optimizó el Landing Page incorporando correcciones visuales clave, vistas previas de la aplicación móvil, la sección del equipo de trabajo y los apartados legales (términos y condiciones).
+El alcance priorizó el desarrollo de los Bounded Contexts funcionales y operativos implementados en esta etapa: **Trips** (control del ciclo de vida de viajes y paradas), **Fleet** (administración de unidades y especificaciones de vehículos), **Companies** (gestión de transportistas y colegios aliados), **Students** (padrón de escolares), **Attendance** (registro y trazabilidad de abordajes), además de los módulos de **Alerts** y **Analytics**, asegurando el mapeo relacional mediante Entity Framework Core y migraciones estructuradas. Asimismo, en el ámbito del **Frontend**, se realizó la integración progresiva de los componentes de la aplicación web para enrutar las peticiones dinámicas directamente hacia los nuevos endpoints transaccionales de la API, reemplazando las fuentes de datos simuladas. Finalmente, se optimizó el Landing Page incorporando correcciones visuales clave, vistas previas de la aplicación móvil, la sección del equipo de trabajo y las secciones legales (términos y condiciones).
 
 | Sprint # | Sprint 3 |
 | :--- | :--- |
@@ -1129,7 +1137,7 @@ A continuación, se presentan las métricas de colaboración y actividad del rep
 | **Arquitectura Limpia y DDD por Bounded Contexts:** | La separación modular de la solución .NET en contextos independientes (`Trips`, `Fleet`, `Attendance`, `Students`, `Companies`, `Tracking`, `Alerts` y `Analytics`) con sus propias capas de dominio, aplicación e infraestructura permitió una asignación clara de responsabilidades y evitó conflictos en el control de versiones al trabajar de forma simultánea. |
 | **Persistencia Transaccional con Entity Framework Core:** | La estandarización en el uso de repositorios base y mapeos relacionales estructurados facilitó la transición desde los datos simulados hacia una base de datos relacional robusta, garantizando la integridad de las operaciones transaccionales. |
 | **Documentación OpenAPI Automatizada con Scalar:** | Integrar la referencia interactiva de API mediante Scalar permitió estandarizar la especificación de los endpoints RESTful, facilitando la verificación de contratos de carga útil y códigos de estado HTTP de manera directa. |
-| **Integración Progresiva del Frontend con la API Real:** | Conectar de manera progresiva los componentes y tiendas Pinia del aplicativo web con los nuevos endpoints transaccionales del backend aseguró una transición fluida y validó la operatividad completa de los flujos del sistema. |
+| **Integración Progresiva del Frontend con la API Real:** | Conectar de manera progresiva los componentes y tiendas Pinia de la aplicación web con los nuevos endpoints transaccionales del backend aseguró una transición fluida y validó la operatividad completa de los flujos del sistema. |
 
 ### **5.2.4. Sprint 4**
 
@@ -1139,7 +1147,7 @@ En esta sección se registra y detalla el avance alcanzado durante el Sprint 4 e
 
 Durante el Sprint 4, el equipo planificó, ejecutó y desplegó en producción la **versión final consolidada** de la plataforma **Children Path**, cerrando el ciclo de madurez del producto iniciado en sprints anteriores. El enfoque primordial de este incremento consistió en integrar de extremo a extremo los cuatro componentes del ecosistema —**Landing Page institucional**, **Frontend Web Application**, **Backend RESTful API** y **Base de Datos relacional**— sobre infraestructura en la nube, garantizando disponibilidad continua, comunicación cifrada mediante HTTPS y trazabilidad transaccional completa.
 
-El alcance priorizó los siguientes frentes: (1) **consolidación del contexto IAM**, incorporando el flujo completo de inicio de sesión, registro de usuarios y control de acceso basado en roles (RBAC) sobre los endpoints y las vistas del frontend; (2) **cierre y refactorización integral de los Bounded Contexts del backend**, activando los módulos de **Alerts**, **Analytics**, **Tracking** y **Dashboard**, además de completar **Attendance**, **Subscriptions**, **Assignments**, **Students**, **Drivers** y **Fleet**, junto con la estandarización transversal del núcleo **Shared**; (3) **despliegue productivo del backend** y su base de datos **MySQL** en infraestructura cloud, sustituyendo por completo el entorno local; (4) **cierre de la Landing Page** incorporando la sección del equipo, vistas previas de la aplicación móvil, apartados legales y correcciones finales de accesibilidad WCAG; y (5) **pruebas integrales** de punta a punta sobre el ecosistema desplegado, validando el flujo operativo completo del usuario.
+El alcance priorizó los siguientes frentes: (1) **consolidación del contexto IAM**, incorporando el flujo completo de inicio de sesión, registro de usuarios y control de acceso basado en roles (RBAC) sobre los endpoints y las vistas del frontend; (2) **cierre y refactorización integral de los Bounded Contexts del backend**, activando los módulos de **Alerts**, **Analytics**, **Tracking** y **Dashboard**, además de completar **Attendance**, **Subscriptions**, **Assignments**, **Students**, **Drivers** y **Fleet**, junto con la estandarización transversal del núcleo **Shared**; (3) **despliegue productivo del backend** y su base de datos **MySQL** en infraestructura cloud, sustituyendo por completo el entorno local; (4) **cierre de la Landing Page** incorporando la sección del equipo, vistas previas de la aplicación móvil, secciones legales y correcciones finales de accesibilidad WCAG; y (5) **pruebas integrales** de punta a punta sobre el ecosistema desplegado, validando el flujo operativo completo del usuario.
 
 | **Sprint #** | Sprint 4 |
 | :--- | :--- |
@@ -1164,7 +1172,7 @@ Para coordinar el cierre integral de **Children Path** durante el Sprint 4 con u
 2. **Attendance, Assignments & Subscriptions:** implementación, refactorización bajo DDD/CQRS e integración con el frontend de los contextos de control de asistencia/abordajes, asignación de rutas y gestión de planes, facturas y métodos de pago.
 3. **Students, Drivers & Fleet:** implementación, refactorización e integración de los contextos encargados del padrón de estudiantes, gestión de conductores y administración de la flota vehicular.
 4. **Tracking, Dashboard & Cloud Deployment:** consolidación del seguimiento en tiempo real, panel operativo general, refactorización de módulos transversales y despliegue productivo de la API y base de datos MySQL en la nube.
-5. **Landing Page Closure & E2E Validation:** cierre del portal público (sección del equipo, vistas previas móviles, apartados legales, video *About-the-Product* y ajustes de accesibilidad WCAG) junto con las pruebas integrales de punta a punta sobre el ecosistema desplegado.
+5. **Landing Page Closure & E2E Validation:** cierre del portal público (sección del equipo, vistas previas móviles, secciones legales, video *About-the-Product* y ajustes de accesibilidad WCAG) junto con las pruebas integrales de punta a punta sobre el ecosistema desplegado.
 
 En la siguiente *Leadership-and-Collaboration Matrix (LACX)* se identifica al líder (**L**) y a los colaboradores (**C**) por cada aspecto:
 
@@ -1358,7 +1366,7 @@ A continuación, se detalla la descomposición de las Historias de Usuario asign
       <td rowspan="1" style="vertical-align:middle">Acceder a términos, privacidad y políticas legales</td>
       <td align="center">TK16</td>
       <td>Legal Policies &amp; Team Section Closure</td>
-      <td>Completar los apartados legales (términos, privacidad y código de ética) y finalizar la sección del equipo en el Landing Page.</td>
+      <td>Completar las secciones legales (términos, privacidad y código de ética) y finalizar la sección del equipo en el Landing Page.</td>
       <td align="center">4h</td>
       <td>Soto, Brandon</td>
       <td align="center">Done</td>
@@ -1596,7 +1604,7 @@ A continuación, se detallan los **Bounded Contexts** documentados, las acciones
 | **Alerts** | `GET`, `POST`, `PATCH` | `GET /api/v1/Alerts/notification-center`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/alerts/GET/api/v1/Alerts/notification-center` | N/A | `200 OK` | Obtiene el *Alert Dashboard Snapshot* con el resumen de alertas abiertas/críticas y el listado de notificaciones formateadas con tiempo relativo.<br>`{"summary": {"total": 12, "unread": 12, "criticalAlerts": 2, "deliveryRate": 98.4}, "items": [{"id": "al-001", "type": "delay", "priority": "high", "title": "Route delay detected", "time": "1:36 PM", "date": "Today", "vehiclePlate": "KW-118"}]}` |
 
 **Explicación de Evidencias Visuales de Interacción:**
-La validación funcional e interactiva de los endpoints documentados en OpenAPI/Scalar —correspondientes a los servicios desplegados en **Azure Container Apps** con persistencia en **Azure Database for MySQL**— se encuentra ilustrada y desglosada por módulo en la matriz de evidencias de la sección **5.2.4.5** (*Execution Evidence for Sprint Review*, apartado **B**), así como en la vista general de arquitectura OpenAPI de la **Figura 5.10** (sección **5.2.4.4**). En cada captura se evidencia el verbo HTTP ejecutado, la ruta del recurso, los parámetros de entrada (*Request Body* / *Path* / *Query*), el código de respuesta satisfactorio (`200 OK`) y la estructura JSON retornada.
+La validación funcional e interactiva de los endpoints documentados en OpenAPI/Scalar —correspondientes a los servicios desplegados en **Azure Container Apps** con persistencia en **Azure Database for MySQL**— se encuentra ilustrada y desglosada por módulo en la matriz de evidencias de la sección **5.2.4.5** (*Execution Evidence for Sprint Review*, sección **B**), así como en la vista general de arquitectura OpenAPI de la **Figura 5.10** (sección **5.2.4.4**). En cada captura se evidencia el verbo HTTP ejecutado, la ruta del recurso, los parámetros de entrada (*Request Body* / *Path* / *Query*), el código de respuesta satisfactorio (`200 OK`) y la estructura JSON retornada.
 
 * **URL del Repositorio de Web Services:** [https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-backend/tree/develop](https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-backend/tree/develop)
 * **Commits Clave Relacionados con Endpoints, Contratos y Documentación OpenAPI (Sprint 4):**
@@ -1982,7 +1990,7 @@ Alejandro participó en la sesión interactuando con el Landing Page y los proto
 
 
 
-### **Conclusión Consolidada del Análisis de Validaciones**
+#### **Conclusión Consolidada del Análisis de Validaciones**
 
 El análisis conjunto de las tres sesiones de validación realizadas con padres de familia permite extraer las siguientes conclusiones clave para el desarrollo de **Children Path**:
 
@@ -1990,7 +1998,7 @@ El análisis conjunto de las tres sesiones de validación realizadas con padres 
 2. **Robustez en la Experiencia de Usuario (UX/UI Inicial):** Los flujos evaluados en el *Landing Page* (visibilidad de planes, cambio de idioma y transición al módulo de padres) demostraron ser intuitivos, rápidos y estables, cumpliendo con los objetivos de diseño planteados para la interfaz web.
 3. **Retroalimentación Accionable para Próximos Sprints:** Las sugerencias de mejora aportadas por los usuarios (incrementar el contraste en botones de acción rápida, destacar las marcas horarias en el historial de notificaciones y dotar de mayor notoriedad a las alertas de llegada) representan *insights* de severidad menor muy valiosos que deben incorporarse en el *Backlog* de la siguiente iteración para terminar de pulir la accesibilidad y la experiencia móvil de la plataforma.
    
-### Próximos Pasos y Mejora Continua
+#### Próximos Pasos y Mejora Continua
 
 * **Optimización y Consolidación de la Seguridad (IAM Avanzado):** Se recomienda para los siguientes sprints profundizar en la implementación de los servicios de autenticación y autorización robusta basados en tokens **JWT (JSON Web Tokens)** e identidad corporativa segura, garantizando que el acceso a los Bounded Contexts del backend esté estrictamente segregado por roles (Padre, Conductor, Administrador de Empresa y Superadministrador).
 * **Mejoras Derivadas de la Evaluación Heurística:** Es imperativo incorporar en el *Backlog* del próximo ciclo las recomendaciones de usabilidad detectadas en las entrevistas de validación, específicamente incrementar la relación de contraste en los botones de acción rápida (*Call to Action*) para facilitar su uso bajo luz solar directa y rediseñar las tarjetas de notificaciones móviles para priorizar la visibilidad de las marcas temporales.
@@ -2207,7 +2215,7 @@ Incluir una tabla comparativa con criterios equivalentes: cupo de empleados, fun
 
 **SITE o APP A EVALUAR:** Children Path (Landing Page y Web Application)
 
-### TAREAS A EVALUAR:
+#### TAREAS A EVALUAR:
 El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas:
 1. Registro de un nuevo apoderado (Padre de familia).
 2. Búsqueda y lectura de los planes de suscripción.
@@ -2220,7 +2228,7 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 2. Generación y exportación de reportes en PDF.
 3. Configuración avanzada de geocercas.
 
-### ESCALA DE SEVERIDAD:
+#### ESCALA DE SEVERIDAD:
 Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 | Nivel | Descripción |
@@ -2230,7 +2238,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 | **3** | Problema mayor: ocurre frecuentemente o los usuarios no son capaces de resolverlos. Es importante que sean corregidos y se les debe asignar una prioridad alta. |
 | **4** | Problema muy grave: un error de gran impacto que impide al usuario continuar con el uso de la herramienta. Es imperativo que sea corregido antes del lanzamiento. |
 
-### TABLA RESUMEN:
+#### TABLA RESUMEN:
 
 | # | Problema | Escala de severidad | Heurística/Principio violada(o) |
 |:-:| :--- | :---: | :--- |
@@ -2243,7 +2251,7 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 
 ---
 
-### DESCRIPCIÓN DE PROBLEMAS:
+#### DESCRIPCIÓN DE PROBLEMAS:
 
 #### PROBLEMA #1: Redirección confusa en el Call to Action (CTA) para padres.
 
@@ -2278,7 +2286,7 @@ Agregar el atributo `alt` a todas las etiquetas `<img>`. Para imágenes decorati
 
 ---
 
-#### PROBLEMA #3: Falta de "Empty States" en las tablas de administración..
+#### PROBLEMA #3: Falta de "Empty States" en las tablas de administración.
 
 * **Severidad:** 2
 * **Heurística violada:** Usability - Prevención de errores / Ayuda a los usuarios a reconocer, diagnosticar y recuperarse de errores.
@@ -2294,7 +2302,7 @@ Diseñar e implementar un "Empty State" (estado vacío) para las tablas. Cuando 
 
 ---
 
-#### PROBLEMA #4: Falta de acciones visibles y claras para resolver conflictos..
+#### PROBLEMA #4: Falta de acciones visibles y claras para resolver conflictos.
 
 * **Severidad:** 3
 * **Heurística violada:** Usability - Ayuda a los usuarios a reconocer, diagnosticar y recuperarse de errores / Control y libertad del usuario.
