@@ -48,7 +48,7 @@ Convertirnos en la plataforma líder y referente de seguridad en el transporte e
     </tr>
           <tr>
       <td width="30%" align="center" valign="middle">
-        <img src="../assets/chapter-1/img/diana-pareja.png" alt="Foto de Diana Pareja" width="180" style="border-radius: 8px;">
+        <img src="../assets/chapter-1/img/diana-carnet.jpg" alt="Foto de Diana Pareja" width="180" style="border-radius: 8px;">
         <br>
         <i></i>
       </td>
@@ -60,21 +60,6 @@ Convertirnos en la plataforma líder y referente de seguridad en el transporte e
         <br>
 <p><b>Sobre mí:</b></p>
 <p>Estudiante de software con alta capacidad de aprendizaje y gusto por la excelencia técnica. Cuento con formación en lógica de programación, HTML y desarrollo de Aplicaciones Web. Me considero una persona meticulosa y orientada al detalle, enfocada en dominar las tecnologías desde su raíz para aplicarlas de forma versátil y con criterio en diversos contextos digitales.</p>
-    </tr>
-          <tr>
-      <td width="30%" align="center" valign="middle">
-        <img src="../assets/chapter-1/img/piero-razuri.png" alt="Foto de Piero Razuri" width="180" style="border-radius: 8px;">
-        <br>
-        <i></i>
-      </td>
-      <td width="70%" valign="top" style="padding-left: 20px;">
-        <h3>Piero Alejandro Razuri Ucañan</h3>
-        <p><b>Código de Estudiante: u202213484</b> </p>
-        <p><b>Edad: 24</b> </p>
-        <p><b>Especialidad: Ingeniería de Software</b> </p>
-        <br>
-<p><b>Sobre mí:</b></p>
-<p>Me apasiona la tecnología y el reto constante de superar mis propios límites. Aunque aún estoy construyendo mi camino y perfeccionando mis habilidades, cuento con bases en lógica de programación, HTML y actualmente continúo aprendiendo en Aplicaciones Web. Me defino como una persona constante y perseverante, con una enorme disposición para aprender de los errores, buscar soluciones con actitud positiva y dar siempre lo mejor de mí en cada proyecto.</p>
     </tr>
            <tr>
       <td width="30%" align="center" valign="middle">
