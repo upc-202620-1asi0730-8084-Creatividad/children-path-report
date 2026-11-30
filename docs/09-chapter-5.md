@@ -951,17 +951,17 @@ Durante el Sprint 3, los esfuerzos de desarrollo se enfocaron en la consolidaci�
 
 A continuación, se presentan las principales evidencias visuales de los componentes desarrollados y del Landing Page mejorado durante la iteración:
 
-* **Figura 5.1:** *Documentación interactiva de endpoints REST en Scalar (OpenAPI).*
+* **Figura 5.5:** *Documentación interactiva de endpoints REST en Scalar (OpenAPI).*
 <p align="center">
   <img src="../assets/chapter-5/scalar-api-evidence-sprint-3.png" width="85%" alt="Scalar API Evidence">
 </p>
 
-* **Figura 5.2:** *Vista general y optimización del Landing Page institucional.*
+* **Figura 5.6:** *Vista general y optimización del Landing Page institucional.*
 <p align="center">
   <img src="../assets/chapter-5/children-path-landing-page-sprint-3.png" width="85%" alt="Landing Page Evidence">
 </p>
 
-* **Figura 5.3:** *Panel operativo y flujos de abordaje integrados en el Frontend.*
+* **Figura 5.7:** *Panel operativo y flujos de abordaje integrados en el Frontend.*
 <p align="center">
   <img src="../assets/chapter-5/frontend-app-evidence-sprint-3.png" width="85%" alt="Frontend App Evidence">
 </p>
@@ -1030,12 +1030,12 @@ Esta sección presenta la ejecución operativa de la solución, mostrando las vi
 ##### **A. Visualización de Vistas del Sistema (Frontend)**
 A continuación se muestran las principales pantallas de la interfaz de usuario que evidencian la integración completa de los módulos desarrollados durante el Sprint 3:
 
-* **Figura 5.4:** *Panel Dashboard y métricas operativas generales del sistema.*
+* **Figura 5.8:** *Panel Dashboard y métricas operativas generales del sistema.*
 <p align="center">
   <img src="../assets/chapter-5/dashboard-web-application-sprint-3.png" width="85%" alt="Frontend Dashboard View">
 </p>
 
-* **Figura 5.5:** *Módulo de gestión de Trips y visualización de rutas escolares.*
+* **Figura 5.9:** *Módulo de gestión de Trips y visualización de rutas escolares.*
 <p align="center">
   <img src="../assets/chapter-5/frontend-app-evidence-sprint-3.png" width="85%" alt="Frontend Trips View">
 </p>
@@ -1435,21 +1435,21 @@ Durante el Sprint 4 se registraron avances sustanciales en los tres productos de
 
 A continuación, se presentan las principales evidencias visuales de los avances consolidados en los tres productos durante la iteración:
 
-* **Figura 5.3:** *Arquitectura completa de servicios RESTful y Bounded Contexts documentados en Scalar (OpenAPI).*
+* **Figura 5.10:** *Arquitectura completa de servicios RESTful y Bounded Contexts documentados en Scalar (OpenAPI).*
 
-![Figura 5.3](../assets/chapter-5/4-sprint-iam.png)
+![Figura 5.10](../assets/chapter-5/4-sprint-iam.png)
 
-* **Figura 5.4:** *Vista operativa de la aplicación web integrada con los endpoints del backend (Dashboard).*
+* **Figura 5.11:** *Vista operativa de la aplicación web integrada con los endpoints del backend (Dashboard).*
 
-![Figura 5.4](../assets/chapter-5/4-sprint-frontend-dashboard.png)
+![Figura 5.11](../assets/chapter-5/4-sprint-frontend-dashboard.png)
 
-* **Figura 5.5:** *Versión final publicada del Landing Page institucional de Children Path.*
+* **Figura 5.12:** *Versión final publicada del Landing Page institucional de Children Path.*
 
-![Figura 5.5](../assets/chapter-5/4-sprint-landing-page-home.png)
+![Figura 5.12](../assets/chapter-5/4-sprint-landing-page-home.png)
 
-* **Figura 5.6:** *Esquema relacional y persistencia de datos generados por Entity Framework Core en MySQL (`childrenpath_db`).*
+* **Figura 5.13:** *Esquema relacional y persistencia de datos generados por Entity Framework Core en MySQL (`childrenpath_db`).*
 
-![Figura 5.6](../assets/chapter-5/4-sprint-mysql.png)
+![Figura 5.13](../assets/chapter-5/4-sprint-mysql.png)
 
 A continuación, se presenta el registro de los principales *commits* efectuados por el equipo en cada repositorio durante la iteración:
 
@@ -1521,31 +1521,31 @@ Esta sección presenta el resumen de lo alcanzado durante el Sprint 4 y la evide
 
 A continuación, se presentan las principales capturas de las vistas desplegadas que evidencian la integración funcional y los ajustes finales realizados durante el **Sprint 4**:
 
-* **Figura 5.6:** *Portal público (Landing Page) desplegado en GitHub Pages con mejoras de accesibilidad, sección del equipo y políticas legales.*
+* **Figura 5.14:** *Portal público (Landing Page) desplegado en GitHub Pages con mejoras de accesibilidad, sección del equipo y políticas legales.*
 
 <p align="center">
   <img src="../assets/chapter-5/4-sprint-landing-page.png" width="85%" alt="Sprint 4 Landing Page Screenshot">
 </p>
 
-* **Figura 5.7:** *Flujo de autenticación e inicio de sesión por rol (IAM) en la aplicación web desplegada en Firebase Hosting.*
+* **Figura 5.15:** *Flujo de autenticación e inicio de sesión por rol (IAM) en la aplicación web desplegada en Firebase Hosting.*
 
 <p align="center">
   <img src="../assets/chapter-5/4-sprint-login-evidence.png" width="85%" alt="Sprint 4 IAM Sign In Screenshot">
 </p>
 
-* **Figura 5.8:** *Panel operativo general (Dashboard), alertas activas y seguimiento en tiempo real (`Tracking`) conectados al backend.*
+* **Figura 5.16:** *Panel operativo general (Dashboard), alertas activas y seguimiento en tiempo real (`Tracking`) conectados al backend.*
 
 <p align="center">
   <img src="../assets/chapter-5/4-sprint-frontend-dashboard.png" width="85%" alt="Sprint 4 Dashboard and Live Tracking Screenshot">
 </p>
 
-* **Figura 5.9:** *Módulos de control de asistencia (`Attendance`) y gestión de asignaciones de ruta (`Assignments`) en operación.*
+* **Figura 5.17:** *Módulos de control de asistencia (`Attendance`) y gestión de asignaciones de ruta (`Assignments`) en operación.*
 
 <p align="center">
   <img src="../assets/chapter-5/4-sprint-frontend-Attendance.png" width="85%" alt="Sprint 4 Attendance and Assignments Screenshot">
 </p>
 
-* **Figura 5.10:** *Gestión de flota vehicular (`Fleet`), conductores (`Drivers`) y estudiantes (`Students`).*
+* **Figura 5.18:** *Gestión de flota vehicular (`Fleet`), conductores (`Drivers`) y estudiantes (`Students`).*
 
 <p align="center">
   <img src="../assets/chapter-5/4-sprint-frontend-students.png" width="85%" alt="Sprint 4 Subscriptions and Fleet Screenshot">
@@ -1596,7 +1596,7 @@ A continuación, se detallan los **Bounded Contexts** documentados, las acciones
 | **Alerts** | `GET`, `POST`, `PATCH` | `GET /api/v1/Alerts/notification-center`<br>`https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1#tag/alerts/GET/api/v1/Alerts/notification-center` | N/A | `200 OK` | Obtiene el *Alert Dashboard Snapshot* con el resumen de alertas abiertas/críticas y el listado de notificaciones formateadas con tiempo relativo.<br>`{"summary": {"total": 12, "unread": 12, "criticalAlerts": 2, "deliveryRate": 98.4}, "items": [{"id": "al-001", "type": "delay", "priority": "high", "title": "Route delay detected", "time": "1:36 PM", "date": "Today", "vehiclePlate": "KW-118"}]}` |
 
 **Explicación de Evidencias Visuales de Interacción:**
-La validación funcional e interactiva de los endpoints documentados en OpenAPI/Scalar —correspondientes a los servicios desplegados en **Azure Container Apps** con persistencia en **Azure Database for MySQL**— se encuentra ilustrada y desglosada por módulo en la matriz de evidencias de la sección **5.2.4.5** (*Execution Evidence for Sprint Review*, apartado **B**), así como en la vista general de arquitectura OpenAPI de la **Figura 5.3** (sección **5.2.4.4**). En cada captura se evidencia el verbo HTTP ejecutado, la ruta del recurso, los parámetros de entrada (*Request Body* / *Path* / *Query*), el código de respuesta satisfactorio (`200 OK`) y la estructura JSON retornada.
+La validación funcional e interactiva de los endpoints documentados en OpenAPI/Scalar —correspondientes a los servicios desplegados en **Azure Container Apps** con persistencia en **Azure Database for MySQL**— se encuentra ilustrada y desglosada por módulo en la matriz de evidencias de la sección **5.2.4.5** (*Execution Evidence for Sprint Review*, apartado **B**), así como en la vista general de arquitectura OpenAPI de la **Figura 5.10** (sección **5.2.4.4**). En cada captura se evidencia el verbo HTTP ejecutado, la ruta del recurso, los parámetros de entrada (*Request Body* / *Path* / *Query*), el código de respuesta satisfactorio (`200 OK`) y la estructura JSON retornada.
 
 * **URL del Repositorio de Web Services:** [https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-backend/tree/develop](https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-backend/tree/develop)
 * **Commits Clave Relacionados con Endpoints, Contratos y Documentación OpenAPI (Sprint 4):**
@@ -1626,41 +1626,41 @@ A continuación, se resume el estado de despliegue, infraestructura y acceso de 
 
 1. **Despliegue Automatizado de la Landing Page en GitHub Pages:** Tras integrar los cambios finales en la rama `main` del repositorio `children-path-website`, GitHub Actions ejecutó automáticamente el flujo `pages-build-deployment`, dejando publicada la versión activa del portal institucional.
 
-- **Figura 5.7:** *Historial de despliegues automatizados (`github-pages`) y URL pública activa de la Landing Page.*
+- **Figura 5.19:** *Historial de despliegues automatizados (`github-pages`) y URL pública activa de la Landing Page.*
 
-![Figura 5.7](../assets/chapter-5/4-sprint-deploy-landing.png)
+![Figura 5.19](../assets/chapter-5/4-sprint-deploy-landing.png)
 
 2. **Configuración de Entorno de Producción y Compilación de la Web Application:** En el proyecto `children-path-web-application` se parametrizaron las rutas hacia el backend en Azure dentro de `.env.production` y la configuración de Firebase Hosting (`.firebaserc` y `firebase.json`). Posteriormente se ejecutó el comando `npm run build`, generando los activos estáticos optimizados en la carpeta `dist/`.
 
-- **Figura 5.8:** *Configuración de variables de producción (`.env.production`) y generación exitosa del bundle `dist/` mediante `npm run build`.*
+- **Figura 5.20:** *Configuración de variables de producción (`.env.production`) y generación exitosa del bundle `dist/` mediante `npm run build`.*
 
-![Figura 5.8](../assets/chapter-5/4-sprint-deploy-webapp-build.png)
+![Figura 5.20](../assets/chapter-5/4-sprint-deploy-webapp-build.png)
 
 3. **Despliegue y Verificación en Firebase Hosting:** Se vinculó el proyecto `Children-Path` (`children-path-4d5c3`) en Firebase Console y se ejecutó la publicación del paquete de compilación (`dist/`), verificando tanto el registro de implementación en la nube como el acceso público al flujo de inicio de sesión (`https://children-path-4d5c3.web.app/iam/sign-in?role=parent`).
 
-- **Figura 5.9:** *Panel de Firebase Console (`Children-Path`) confirmando el estado de implementación en Hosting.*
+- **Figura 5.21:** *Panel de Firebase Console (`Children-Path`) confirmando el estado de implementación en Hosting.*
 
-![Figura 5.9](../assets/chapter-5/4-sprint-deploy-frontend.jpg)
+![Figura 5.21](../assets/chapter-5/4-sprint-deploy-frontend.jpg)
 
-- **Figura 5.10:** *Aplicación web de Children Path desplegada y operativa en el navegador (`children-path-4d5c3.web.app/iam/sign-in?role=parent`).*
+- **Figura 5.22:** *Aplicación web de Children Path desplegada y operativa en el navegador (`children-path-4d5c3.web.app/iam/sign-in?role=parent`).*
 
-![Figura 5.10](../assets/chapter-5/4-sprint-login-evidence.png)
+![Figura 5.22](../assets/chapter-5/4-sprint-login-evidence.png)
 
 4. **Aprovisionamiento de Base de Datos en Azure Database for MySQL:** Se creó el servidor flexible `my-children-path-basedata` (MySQL 8.4, región Chile Central, grupo de recursos `my-children-path`) habilitando el punto de conexión `my-children-path-basedata.mysql.database.azure.com` para almacenar las entidades relacionales de la plataforma.
 
-- **Figura 5.11:** *Servidor flexible `my-children-path-basedata` en Azure Database for MySQL v8.4 en estado Ready.*
+- **Figura 5.23:** *Servidor flexible `my-children-path-basedata` en Azure Database for MySQL v8.4 en estado Ready.*
 
-![Figura 5.11](../assets/chapter-5/4-sprint-deploy-azure-mysql.jpg)
+![Figura 5.23](../assets/chapter-5/4-sprint-deploy-azure-mysql.jpg)
 
 5. **Despliegue de Web Services en Azure Container Apps:** Se configuró el entorno `managedEnvironment-mychildrenpath-83f7` (IP estática `57.156.45.149`) y se desplegó la aplicación contenedora `children-path-api` (.NET 10.0) conectada a la base de datos en Azure, exponiendo públicamente los endpoints RESTful y la referencia interactiva Scalar en `https://children-path-api.kindgrass-f23ee219.chilecentral.azurecontainerapps.io/scalar/v1`.
 
-- **Figura 5.12:** *Entorno de Azure Container Apps (`managedEnvironment-mychildrenpath-83f7`) con IP estática y aplicación contenedora asociada.*
+- **Figura 5.24:** *Entorno de Azure Container Apps (`managedEnvironment-mychildrenpath-83f7`) con IP estática y aplicación contenedora asociada.*
 
-![Figura 5.12](../assets/chapter-5/4-sprint-deploy-azure-env.jpg)
+![Figura 5.24](../assets/chapter-5/4-sprint-deploy-azure-env.jpg)
 
-- **Figura 5.13:** *Aplicación contenedora `children-path-api` en ejecución en Microsoft Azure con URL pública HTTPS activa.*
+- **Figura 5.25:** *Aplicación contenedora `children-path-api` en ejecución en Microsoft Azure con URL pública HTTPS activa.*
 
-![Figura 5.13](../assets/chapter-5/4-sprint-deploy-azure-api.jpg)
+![Figura 5.25](../assets/chapter-5/4-sprint-deploy-azure-api.jpg)
 
 #### **5.2.4.8. Team Collaboration Insights for Sprint Review**
 
@@ -1683,17 +1683,17 @@ La distribución de responsabilidades permitió avanzar en paralelo sin conflict
 
 A continuación, se presentan las métricas de contribución extraídas de **GitHub Insights (`Contributors`)** para cada repositorio del proyecto al cierre del Sprint 4:
 
-* **Figura 5.11:** *Analíticos de contribución e historial de actividad del equipo en `children-path-backend` (Web Services).*
+* **Figura 5.26:** *Analíticos de contribución e historial de actividad del equipo en `children-path-backend` (Web Services).*
 
-![Figura 5.11](../assets/insight/backend-sprint4-contribuidores.png)
+![Figura 5.26](../assets/insight/backend-sprint4-contribuidores.png)
 
-* **Figura 5.12:** *Analíticos de contribución e historial de actividad del equipo en `children-path-web-application` (Web Application).*
+* **Figura 5.27:** *Analíticos de contribución e historial de actividad del equipo en `children-path-web-application` (Web Application).*
 
-![Figura 5.12](../assets/insight/frontend-sprint4-contribuidores.png)
+![Figura 5.27](../assets/insight/frontend-sprint4-contribuidores.png)
 
-* **Figura 5.13:** *Analíticos de contribución e historial de actividad del equipo en `children-path-website` (Landing Page).*
+* **Figura 5.28:** *Analíticos de contribución e historial de actividad del equipo en `children-path-website` (Landing Page).*
 
-![Figura 5.13](../assets/insight/landing-sprint4-contribuidores.png)
+![Figura 5.28](../assets/insight/landing-sprint4-contribuidores.png)
 
 **Historial de Commits Representativos del Sprint 4 por Repositorio:**
 
@@ -2000,19 +2000,20 @@ El análisis conjunto de las tres sesiones de validación realizadas con padres 
 
 ### **5.3.3. Evaluations Based on Heuristics**
 
+En esta sección se documentan las evaluaciones heurísticas realizadas bajo criterios de usabilidad (*Usability*), diseño inclusivo (*Inclusive Design*) y arquitectura de la información (*Information Architecture*). Se presentan tanto la auditoría ejecutada por **Grupo Creatividad** sobre la aplicación web *InstAlert*, como la evaluación recibida sobre **Children Path** por parte del equipo par *Grupo LosIncreibles*, permitiendo contrastar hallazgos y oportunidades de mejora en la experiencia de usuario.
 
-#### UX Heuristics & Principles Evaluation
+#### **5.3.3.1. Auditoría Realizada (Evaluación Heurística a InstAlert)**
 
+**UX Heuristics & Principles Evaluation**  
 **Usability – Inclusive Design – Information Architecture**
 
 **CARRERA:** Ingeniería de Software<br>
 **CURSO:** Aplicaciones Web<br>
 **SECCIÓN:** 8084<br>
 **PROFESOR:** Angel Augusto Velasquez Nuñez<br>
-**AUDITOR:**<br>
+**AUDITOR:** Grupo Creatividad<br>
 **CLIENTE(S):** Segmento 1: administradores y dueños de establecimientos comerciales. Segmento 2: personal operativo.<br>
 **SITE O APP A EVALUAR:** InstAlert — Aplicación web.
-
 #### Alcance y procedimiento
 
 Se inspeccionaron seis situaciones de la interfaz del administrador utilizando capturas de pantalla. Se consideraron principios de usabilidad, arquitectura de información y diseño inclusivo. Aunque el producto se dirige a ambos segmentos, las evidencias de esta evaluación corresponden a la vista del administrador y no permiten generalizar los resultados a la interfaz del personal operativo.
@@ -2190,7 +2191,7 @@ Esto limita la información para decidir si el incremento de precio corresponde 
 
 Incluir una tabla comparativa con criterios equivalentes: cupo de empleados, funciones de alertas, alcance de reportes, tipo y horario de soporte y condiciones de renovación y cancelación. Explicar «prioritario» y «acompañamiento» con condiciones concretas y verificables. Los detalles deben ampliar beneficios y condiciones reales, no repetir únicamente el cupo.
 
-## **5.6. Auditoría Realizada**
+#### **5.3.3.2. Auditoría Realizada por Grupo LosIncreibles (Evaluación a Children Path)**
 
 **UX Heuristics & Principles Evaluation**
 **Usability – Inclusive Design – Information Architecture**
@@ -2290,11 +2291,6 @@ En las vistas del Web Application destinadas al administrador (como el directori
 **Recomendación:**
 Diseñar e implementar un "Empty State" (estado vacío) para las tablas. Cuando no haya resultados, se debe mostrar un ícono representativo acompañado de un mensaje claro como: *"No se encontraron vehículos con ese filtro"*. Además, se debe incluir un botón que permita *"Limpiar filtros"* para que el usuario pueda volver a ver la lista completa fácilmente.
 
----
-
-Claro que sí, la URL que me compartiste es de mucha ayuda. He podido explorar la vista de **Assignment Management** (Gestión de Asignaciones) y he identificado varios puntos que, desde la perspectiva de la evaluación heurística, pueden representar problemas de usabilidad, accesibilidad y arquitectura de la información.
-
-A continuación, te redacto **3 problemas** siguiendo el formato exacto que has estado utilizando, listos para que los incorpores a tu documento.
 
 ---
 
