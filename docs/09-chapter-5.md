@@ -5,7 +5,6 @@
 Esta sección describe las herramientas, configuraciones y convenciones adoptadas por el equipo para garantizar la consistencia, calidad y trazabilidad a lo largo del ciclo de vida del producto **Children Path**.
 
 La implementación de prácticas de gestión de la configuración permitió una colaboración efectiva, un control de versiones adecuado y un proceso de desarrollo estructurado, asegurando que todos los componentes de la solución estuvieran alineados y fueran mantenibles.
-<img width="917" height="508" alt="image" src="https://github.com/user-attachments/assets/bc9d9508-c5b3-4610-b592-83cd154ee2bf" />
 
 ### **5.1.1. Configuración del Entorno de Desarrollo de Software**
 
