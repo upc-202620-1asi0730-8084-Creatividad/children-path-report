@@ -37,8 +37,8 @@ Children Path combina diferentes sistemas y esquemas de organización de acuerdo
 | Producto / contenido | Sistema de organización | Aplicación |
 | :--- | :--- | :--- |
 | **Landing Page** | Jerárquico | El visitante visualiza primero la propuesta de valor centrada en la seguridad y tranquilidad escolar, seguida de los beneficios específicos por segmento, testimonios y llamadas a la acción (CTA) para conductores, colegios y padres. |
-| **Flujo de Ejecución de Ruta (Driver App)** | Secuencial | Organiza el recorrido diario paso a paso en su orden natural: inicio de turno, parada secuencial actual, confirmación de abordaje o ausencia, siguiente parada y llegada a la institución educativa. |
-| **Plataforma Integral (Web / Móvil)** | Según audiencia | Segmenta el acceso y la arquitectura de información en tres perfiles independientes: interfaz táctil simplificada para Conductores, panel administrativo de monitoreo para Empresas, y aplicación pasiva de seguimiento para Padres de Familia. |
+| **Flujo de Ejecución de Ruta (Vista de Conductor)** | Secuencial | Organiza el recorrido diario paso a paso en su orden natural: inicio de turno, parada secuencial actual, confirmación de abordaje o ausencia, siguiente parada y llegada a la institución educativa. |
+| **lataforma Web Adaptable (Desktop / Mobile Web)** | Según audiencia | Segmenta el acceso y la arquitectura de información en tres perfiles independientes: interfaz táctil simplificada para Conductores, panel administrativo de monitoreo para Empresas, y aplicación pasiva de seguimiento para Padres de Familia. |
 | **Supervisión Parental (Parent Dashboard)** | Jerárquico | El estado actual del estudiante ("En camino", "Abordado", "Llegó al colegio") ocupa el nivel superior de prioridad, seguido por el mapa con seguimiento GPS en tiempo real y, en un nivel complementario, la información del vehículo y la hora estimada de llegada (ETA). |
 | **Registro Rápido de Incidencias** | Secuencial y por tópicos | Proceso guiado de dos pasos: el conductor elige el tipo de evento categorizado por temática (Retraso, Desvío, Avería, Emergencia médica) y el sistema completa automáticamente las coordenadas geográficas y la hora. |
 | **Trip Timeline y Notificaciones** | Cronológico | Los eventos de abordaje, alertas de proximidad, descensos e incidentes del trayecto se muestran en una línea de tiempo ordenados según el momento exacto en que ocurrieron, desde el más reciente al más antiguo. |
@@ -619,6 +619,7 @@ Hemos priorizado los siguientes flujos críticos:
 
 ## **Web Applications Prototyping**
 
+Los prototipos interactivos de **Children Path** permiten simular y validar la navegación y las micro-interacciones clave antes de su implementación en código. Las decisiones de diseño priorizan una arquitectura de navegación clara (menú lateral en escritorio y barra colapsable en dispositivos móviles), manteniendo consistencia con los *User Flow Diagrams* para que padres, conductores y administradores completen sus tareas críticas en un máximo de tres interacciones.
 
 ## **4.6. Domain-Driven Software Architecture**
 
