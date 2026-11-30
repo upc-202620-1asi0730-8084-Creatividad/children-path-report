@@ -2355,7 +2355,7 @@ La narración mantiene un tono cercano, profesional y enfocado en la seguridad y
 | Atributo | Contenido |
 |----------|-----------|
 | **Duración** | 3:31 |
-|**Link**|[Link de about the product](https://www.youtube.com/watch?v=j_AJ4PF_nkI)|
+|**Link**|[Link de about the product](https://youtu.be/MkpQFCLBED4?si=iw0546EOIvJnl_6u)|
 
 **Vista previa del video:**
 
