@@ -281,5 +281,41 @@
     <td style="text-align: center;">Pareja Caceres, Diana</td>
     <td style="text-align: justify;"> Consolidación de las conclusiones, recomendaciones y análisis de colaboración (Team Collaboration Insights) del Sprint 3.</td>
   </tr>
+  <!-- ROW 5.0 (Sprint 4 - Full-Stack Integration) -->
+  <tr>
+    <td style="text-align: center;">1.3.0</td>
+    <td style="text-align: center;">18/11/2026</td>
+    <td style="text-align: center;">Huaco Oliva, Luis Alonso</td>
+    <td style="text-align: justify;">Integración completa entre el Frontend (Vue 3) y el Backend RESTful (.NET 10), configuración de políticas CORS y validación de flujos funcionales end-to-end.</td>
+  </tr>
+  <!-- ROW 5.1 (Sprint 4 - Landing Page & UI Refinements) -->
+  <tr>
+    <td style="text-align: center;">1.3.1</td>
+    <td style="text-align: center;">24/11/2026</td>
+    <td style="text-align: center;">Soto Palacios, Brandon</td>
+    <td style="text-align: justify;">Actualización institucional del Landing Page con la incorporación de la sección audiovisual (About The Team), ajustes de estilos y refinamiento de componentes visuales.</td>
+  </tr>
+  <!-- ROW 5.2 (Sprint 4 - Azure Cloud Infrastructure & Production Deployment) -->
+  <tr>
+    <td style="text-align: center;">1.4.0</td>
+    <td style="text-align: center;">30/11/2026</td>
+    <td style="text-align: center;">Huaco Oliva, Luis Alonso</td>
+    <td style="text-align: justify;">Despliegue en producción de la infraestructura cloud en Microsoft Azure (Azure Container Apps para <code>children-path-api</code> y Azure Database for MySQL para <code>my-children-path-basedata</code>) y sincronización con Firebase Hosting.</td>
+  </tr>
+  <!-- ROW 5.3 (Sprint 4 - Documentation & Collaboration Insights) -->
+  <tr>
+    <td style="text-align: center;">1.4.1</td>
+    <td style="text-align: center;">30/11/2026</td>
+    <td style="text-align: center;">Pareja Caceres, Diana</td>
+    <td style="text-align: justify;">Actualización de perfiles del equipo en el Landing Page, documentación técnica de despliegue en el repositorio Frontend (README) y consolidación histórica de métricas de colaboración (Team Collaboration Insights: AV1, TB1, AV2 y TB2).</td>
+  </tr>
+  <!-- ROW 5.4 (TB2 - Final Review & Consolidation) -->
+  <tr>
+    <td style="text-align: center;">2.0.0</td>
+    <td style="text-align: center;">30/11/2026</td>
+    <td style="text-align: center;">Huaco Oliva, Luis Alonso<br>Pareja Caceres, Diana<br>Soto Palacios, Brandon</td>
+    <td style="text-align: justify;">Revisión final integral del informe, verificación de evidencias de despliegue (Azure, Firebase Hosting y GitHub Pages), validación de rúbrica y cierre oficial para la entrega final TB2.</td>
+  </tr>
+</table>
 </table>
 </table>
