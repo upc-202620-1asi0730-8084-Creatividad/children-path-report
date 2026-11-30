@@ -1572,9 +1572,81 @@ Durante el Sprint 4 se ejecutó la solución backend refactorizada en .NET 10 co
 | **Profiles** | `ProfilesController.cs` | Prueba del controlador refactorizado para consulta y administración de perfiles de usuario del sistema. | <img src="../assets/chapter-5/4-sprint-Profiles.png" width="280" alt="Scalar Profiles Evidence"> |
 | **Trips** | `TripsController.cs` | Validación de endpoints REST del ciclo de vida de viajes escolares y paradas tras la refactorización transversal. | <img src="../assets/chapter-5/4-sprint-Trips.png" width="280" alt="Scalar Trips Evidence"> |
 
-Services Documentation Evidence for Sprint Review**
+#### **5.2.4.6. Services Documentation Evidence for Sprint Review**
 
-#### **5.2.2.7. Software Deployment Evidence for Sprint Review** corregir titulo numeracion
+Durante el Sprint 4 se completó la implementación, estandarización de rutas bajo convención *kebab-case* y documentación interactiva de todos los servicios RESTful del ecosistema **Children Path** mediante la especificación **OpenAPI (v3)** y **Scalar (`Scalar API Reference`)** en ASP.NET Core, integrados con persistencia relacional en MySQL a través de Entity Framework Core (`AppDbContext`). La documentación interactiva local de los contratos de API se encuentra disponible en `http://localhost:5178/scalar/v1`.
+
+A continuación, se detallan los **Bounded Contexts** documentados, las acciones HTTP soportadas en cada controlador, la sintaxis de llamada de sus endpoints principales, parámetros requeridos y ejemplos reales de respuesta validados con datos de muestra:
+
+| Bounded Context | Acciones Soportadas | Endpoint Principal Documentado y Enlace Scalar | Parámetros | Códigos HTTP | Explicación y Ejemplo de Response |
+| :--- | :---: | :--- | :--- | :---: | :--- |
+| **IAM** (`Authentication` / `User Management`) | `POST` | `POST /api/v1/Tokens`<br>`http://localhost:5178/scalar/#tag/authentication/POST/api/v1/Tokens` | Body (JSON):<br>`{"username": "diana", "password": "123"}` | `200 OK`<br>`401 Unauthorized` | Valida las credenciales del usuario registrado (`POST /api/v1/Users`) y emite un token JWT para sesiones autenticadas.<br>`{"id": 1, "username": "diana", "token": "eyJhbGciOiJIUzI1NiIs..."}` |
+| **Trips** | `GET`, `POST`, `PATCH` | `GET /api/v1/Trips`<br>`http://localhost:5178/scalar/#tag/trips/GET/api/v1/Trips` | N/A *(soporta `id` en ruta y filtros por `status`/`shift`)* | `200 OK` | Retorna el listado de viajes escolares programados y en curso con su ruta, unidad, conductor, capacidad y paradas asociadas.<br>`[{"id": 1, "code": "TRP-1001", "routeName": "San Isidro Morning Route", "vehiclePlate": "KW-118", "driverName": "Elena Castillo", "status": "inprogress", "stops": [{"id": 1, "name": "Calle Pino 42", "status": "reached"}]}]` |
+| **Tracking** | `GET`, `POST` | `GET /api/v1/Tracking/{id}`<br>`http://localhost:5178/scalar/#tag/tracking/GET/api/v1/Tracking/{id}` | Path: `id` *(int, requerido)* | `200 OK`<br>`404 Not Found` | Obtiene el estado activo y las coordenadas de geolocalización de una sesión de rastreo vehicular vinculada a un viaje.<br>`{"id": 1, "tripId": 1, "vehicleId": 1, "status": "Active", "startedAt": "2026-11-30T13:41:14.320789", "currentLatitude": 0, "currentLongitude": 0, "currentSpeed": 0}` |
+| **Subscriptions** | `GET`, `POST`, `PUT`, `PATCH` | `GET /api/v1/Subscriptions/plans`<br>`http://localhost:5178/scalar/#tag/subscriptions/GET/api/v1/Subscriptions/plans` | Query: `activeOnly` *(boolean, opcional)* | `200 OK` | Devuelve el catálogo de planes comerciales disponibles con tarifas, periodicidad y límites de vehículos, estudiantes y usuarios.<br>`[{"id": 1, "code": "basic", "name": "Basic Plan", "price": 49.99, "currency": "USD", "interval": "month", "vehicleLimit": 5, "studentLimit": 50, "isActive": true}]` |
+| **Students** (`Student Management`) | `GET`, `POST`, `PUT`, `DELETE` | `GET /api/v1/students`<br>`http://localhost:5178/scalar/#tag/students/GET/api/v1/students` | N/A *(soporta `id` en ruta para consulta y edición puntual)* | `200 OK` | Lista el padrón de estudiantes registrados junto con los datos de contacto del apoderado, ruta asignada, punto de recojo y tasa de asistencia.<br>`[{"id": 1, "code": "STU-001", "firstName": "Lucía", "lastName": "Vargas", "grade": "4th Grade", "school": "Lima Norte School", "routeCode": "TRP-1001", "authorizationStatus": "approved", "attendanceRate": 98}]` |
+| **Profiles** | `GET`, `POST` | `GET /api/v1/Profiles`<br>`http://localhost:5178/scalar/#tag/profiles/GET/api/v1/Profiles` | N/A *(soporta `id` en ruta; `POST` recibe `userId`, `firstName`, `lastName`, `phone`, `role`)* | `200 OK` | Retorna los perfiles personales y operativos asociados a cada cuenta de usuario registrada en la plataforma.<br>`[{"id": 1, "userId": 1, "firstName": "Diana", "lastName": "Pareja", "phone": "987654321", "role": "Parent"}]` |
+| **Fleet & Vehicles** | `GET`, `POST`, `PUT`, `PATCH`, `DELETE` | `GET /api/v1/Fleet/summary`<br>`http://localhost:5178/scalar/#tag/fleet/GET/api/v1/Fleet/summary` | N/A | `200 OK` | Consolida los indicadores operativos de la flota vehicular, unidades disponibles, vehículos en mantenimiento y ocupación promedio.<br>`{"totalVehicles": 3, "availableVehicles": 1, "onRouteVehicles": 0, "maintenanceVehicles": 1, "averageAvailability": 74, "averageCapacityUsage": 48}` |
+| **Drivers** (`Driver Management`) | `GET`, `POST`, `PUT`, `DELETE` | `GET /api/v1/drivers`<br>`http://localhost:5178/scalar/#tag/drivers/GET/api/v1/drivers` | N/A *(soporta `id` en ruta para consulta, edición y baja)* | `200 OK` | Retorna la nómina de conductores registrados, vigencia de licencias, vehículo y ruta asignada, disponibilidad e indicadores de seguridad y puntualidad.<br>`[{"id": 2, "code": "DRV-002", "fullName": "Carlos Ruiz", "licenseNumber": "AIIb-998811", "assignedVehicle": "KW-204", "status": "onRoute", "safetyScore": 88, "punctualityScore": 85}]` |
+| **Dashboard** | `GET` | `GET /api/v1/dashboardViews`<br>`http://localhost:5178/scalar/#tag/dashboard/GET/api/v1/dashboardViews` | Query: `role` *(string, requerido, ej. `company`)* | `200 OK`<br>`400 Bad Request` | Entrega las tarjetas de métricas principales y tendencias operativas personalizadas según el rol del usuario autenticado.<br>`{"role": "company", "heroValue": "96.8%", "metrics": [{"id": "trips", "value": "12", "labelKey": "Active trips", "trend": "+3", "trendDirection": "up"}]}` |
+| **Companies** (`Company Management`) | `GET`, `POST`, `PUT`, `DELETE` | `GET /api/v1/companies`<br>`http://localhost:5178/scalar/#tag/companies/GET/api/v1/companies` | N/A *(soporta `id` en ruta)* | `200 OK` | Lista las empresas de transporte escolar registradas, plan contratado, límites operativos y distritos autorizados.<br>`[{"id": 1, "legalName": "Transportes Escolares del Perú S.A.C.", "commercialName": "TransEscolar S.A.C.", "ruc": "20601234567", "status": "active", "plan": "Enterprise Fleet", "verified": true}]` |
+| **Attendance** | `GET`, `POST`, `PUT`, `PATCH` | `GET /api/v1`<br>`http://localhost:5178/scalar/#tag/attendance/GET/api/v1` | N/A *(soporta `id`, `tripId` y `studentId` en consultas y actualizaciones)* | `200 OK` | Retorna el historial de eventos de abordaje y descenso escolar registrados por estudiante y viaje con sus marcas de tiempo.<br>`[{"id": 1, "studentId": 1, "tripId": 1, "status": "DroppedOff", "timestamp": "2026-11-30T13:41:14.643429", "droppedOffAt": "2026-11-30T13:41:14.643098"}]` |
+| **Assignments** | `GET`, `POST`, `PUT`, `PATCH`, `DELETE` | `GET /api/v1/Assignments`<br>`http://localhost:5178/scalar/#tag/assignments/GET/api/v1/Assignments` | N/A *(soporta filtros por `id`, `status`, `shift` y `studentCode`)* | `200 OK` | Devuelve las asignaciones validadas que vinculan a cada estudiante con su ruta, vehículo, conductor y ventana horaria de recojo.<br>`[{"id": 5, "studentCode": "STU-005", "studentName": "Camila Torres", "routeCode": "TRP-1006", "vehiclePlate": "KW-401", "driverName": "Luis Paredes", "status": "Validated"}]` |
+| **Analytics** | `GET`, `POST` | `GET /api/v1/analyticsDashboard`<br>`http://localhost:5178/scalar/#tag/analytics/GET/api/v1/analyticsDashboard` | N/A | `200 OK` | Consolida las métricas analíticas de puntualidad, tasa de asistencia, calidad de servicio y rutas monitoreadas en tiempo real.<br>`{"summary": {"totalTrips": 184, "transportedStudents": 2450, "onTimeRate": 91, "attendanceRate": 96.8, "serviceQualityScore": 93}, "monitoringMetrics": [{"id": "m1", "label": "Active monitored routes", "value": "14", "status": "healthy"}]}` |
+| **Alerts** | `GET`, `POST`, `PATCH` | `GET /api/v1/Alerts/notification-center`<br>`http://localhost:5178/scalar/#tag/alerts/GET/api/v1/Alerts/notification-center` | N/A | `200 OK` | Obtiene el *Alert Dashboard Snapshot* con el resumen de alertas abiertas/críticas y el listado de notificaciones formateadas con tiempo relativo.<br>`{"summary": {"total": 12, "unread": 12, "criticalAlerts": 2, "deliveryRate": 98.4}, "items": [{"id": "al-001", "type": "delay", "priority": "high", "title": "Route delay detected", "time": "1:36 PM", "date": "Today", "vehiclePlate": "KW-118"}]}` |
+
+**Explicación de Evidencias Visuales de Interacción:**
+La validación funcional e interactiva de los endpoints documentados en OpenAPI/Scalar utilizando datos de muestra persistidos en MySQL se encuentra ilustrada y desglosada por módulo en la matriz de evidencias de la sección **5.2.4.5** (*Backend Implementation Evidence for Sprint Review*), así como en la vista general de arquitectura OpenAPI de la **Figura 5.3** (sección **5.2.4.4**). En cada captura se evidencia el verbo HTTP ejecutado, la ruta del recurso, los parámetros de entrada (*Request Body* / *Path* / *Query*), el código de respuesta satisfactorio (`200 OK`) y la estructura JSON retornada.
+
+* **URL del Repositorio de Web Services:** [https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-backend/tree/develop](https://github.com/upc-202620-1asi0730-8084-Creatividad/children-path-backend/tree/develop)
+* **Commits Clave Relacionados con Endpoints, Contratos y Documentación OpenAPI (Sprint 4):**
+  * **Estandarización de rutas y persistencia SQL:** `453df08` (*add kebab-case route naming convention*), `565f783` (*emigrations tables sql*) y `40610b5` (*using BD*).
+  * **Controladores y recursos REST por Bounded Context:** `a43769f` / `5e0a0c0` (*AttendanceController endpoints*), `6a8271a` / `44da530` / merge `d32aef0` (*AssignmentsController endpoints*), `dae0148` / `b7f654a` / merge `9218bd3` (*StudentManagementController CRUD endpoints*), `d0faa89` / `f149494` / merge `66a64a4` (*DriverManagementController y DriversController APIs*), y `65197a8` / `0659c41` / merge `fb68f45` (*SubscriptionsController endpoints*).
+  * **Consolidación, refactorización de endpoints y snapshots:** `d1b5597` (*merge feature/advancing-and-refactoring-iam*), `fa9cab4` (*merge feature/fixing-some-bounded-contexts*, consolidando `6edcc1e`, `b8597fa`, `8c3e3b6`, `1bfad16` y `81094d9`), `5e5e806` (*merge feature/adding-end-points* / `195731e`) y `1e2f1cc` (*merge feature/refactor-bounded-context-attendance* / `f5ae8e6`).
+    
+
+#### **5.2.4.7. Software Deployment Evidence for Sprint Review**
+
+Durante el Sprint 4 se ejecutaron actividades de configuración de entornos, empaquetado de compilaciones de producción, publicación en plataformas *cloud* y validación de persistencia relacional para los tres productos del ecosistema **Children Path** (*Landing Page*, *Web Application* y *Web Services*):
+
+* **Landing Page (`children-path-website`):** Se consolidó la publicación continua en **GitHub Pages** mediante el flujo automatizado `pages-build-deployment`, que reconstruye y actualiza el portal institucional cada vez que se integra un *Pull Request* en la rama `main`.
+* **Web Application (`children-path-web-application`):** Se configuraron las variables de entorno de producción en `.env.production` (parametrizando la URL base de la API `VITE_CHILDREN_PATH_API_URL`, los *endpoints* de cada *Bounded Context* y las llaves de servicios externos) junto con los archivos de enlace a **Firebase Hosting** (`.firebaserc` y `firebase.json`), generando el paquete optimizado `dist/` mediante `npm run build` (`vite v6.3.2`) y desplegándolo en el dominio público del proyecto.
+* **Web Services (`children-path-backend`):** Se configuró y validó el entorno de ejecución sobre **ASP.NET Core (.NET 10.0 / Kestrel)** con documentación interactiva **Scalar (OpenAPI)** y conexión persistente hacia la base de datos relacional **MySQL (`childrenpath_db`)** administrada mediante Entity Framework Core (`AppDbContext` y `SeedData`).
+
+A continuación, se resume el estado de despliegue, infraestructura y acceso de cada producto al cierre del Sprint 4:
+
+| Producto / Componente | Plataforma / Infraestructura | Entorno | URL / Punto de Acceso | Evidencia de Operación |
+| :--- | :--- | :---: | :--- | :--- |
+| **Landing Page** (`children-path-website`) | GitHub Pages (`pages-build-deployment`) | Producción | [https://upc-202620-1asi0730-8084-creatividad.github.io/children-path-website/](https://upc-202620-1asi0730-8084-creatividad.github.io/children-path-website/) | Despliegue automático activo desde la rama `main` con soporte bilingüe (EN/ES) y recursos estáticos optimizados. |
+| **Frontend Web Application** (`children-path-web-application`) | Firebase Hosting (`firebase.json` / `.firebaserc`) | Producción / Staging | [https://children-path-4d5c3.web.app/](https://children-path-4d5c3.web.app/) | Aplicación SPA compilada con Vite (`dist/`) y publicada en Firebase Hosting con selección de roles (Apoderados, Conductores y Empresas). |
+| **RESTful Web Services API & DB** (`children-path-backend`) | ASP.NET Core (.NET 10.0 / Kestrel) + MySQL 8.0 | Desarrollo / Integración Local | `http://localhost:5178/scalar/v1` | Servicio backend ejecutándose con los 14 *Bounded Contexts*, contratos OpenAPI en Scalar y persistencia verificada en `childrenpath_db`. |
+
+**Pasos Realizados y Evidencias Visuales del Proceso de Deployment:**
+
+1. **Despliegue Automatizado de la Landing Page en GitHub Pages:** Tras integrar los cambios finales en la rama `main` del repositorio `children-path-website`, GitHub Actions ejecutó automáticamente el flujo `pages-build-deployment`, dejando publicada la versión activa del portal institucional.
+
+* **Figura 5.7:** *Historial de despliegues automatizados (`github-pages`) y URL pública activa de la Landing Page.*
+
+![Figura 5.7](../assets/chapter-5/sprint4-deploy-landing.png)
+
+2. **Configuración de Entorno de Producción y Compilación de la Web Application:** En el proyecto `children-path-web-application` se parametrizaron las rutas de servicios en `.env.production` y la configuración de Firebase Hosting (`.firebaserc` y `firebase.json`). Posteriormente se ejecutó el comando `npm run build`, generando los activos estáticos optimizados en la carpeta `dist/`.
+
+* **Figura 5.8:** *Configuración de variables de producción (`.env.production`) y generación exitosa del bundle `dist/` mediante `npm run build`.*
+
+![Figura 5.8](../assets/chapter-5/sprint4-deploy-webapp-build.png)
+
+3. **Verificación de Disponibilidad de la Web Application en Firebase Hosting:** Una vez desplegado el paquete de compilación en Firebase Hosting, se validó el acceso público a través del navegador en `https://children-path-4d5c3.web.app/iam`, comprobando la carga correcta de la interfaz de inicio de sesión por rol.
+
+* **Figura 5.9:** *Aplicación web de Children Path desplegada y operativa en Firebase Hosting (`children-path-4d5c3.web.app`).*
+
+![Figura 5.9](../assets/chapter-5/sprint4-deploy-webapp-live.png)
+
+4. **Ejecución del Backend RESTful e Integración con Base de Datos MySQL:** Se levantó la solución `ChildrenPath.Backend` en JetBrains Rider verificando la inicialización automática del esquema relacional (`EnsureCreatedAsync`) y la carga de datos semilla en la instancia `childrenpath_db` de MySQL Workbench.
+
+* **Figura 5.10:** *Ejecución activa de `ChildrenPath.Platform` (.NET 10.0) junto con las tablas y registros persistidos en `childrenpath_db` (MySQL Workbench).*
+
+![Figura 5.10](../assets/chapter-5/sprint4-deploy-backend.png)
+
 
 #### **5.2.2.8. Team Collaboration Insights during Sprint**
 
