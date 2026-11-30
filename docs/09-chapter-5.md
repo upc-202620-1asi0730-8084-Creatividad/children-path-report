@@ -1648,7 +1648,64 @@ A continuación, se resume el estado de despliegue, infraestructura y acceso de 
 ![Figura 5.10](../assets/chapter-5/4-sprint-deploy-mysql-backend.png)
 
 
-#### **5.2.2.8. Team Collaboration Insights during Sprint**
+#### **5.2.4.8. Team Collaboration Insights for Sprint Review**
+
+Durante el Sprint 4, el equipo de desarrollo consolidó una dinámica de trabajo colaborativa basada en **GitFlow** y arquitectura modular por **Bounded Contexts (DDD)**, coordinando la implementación, integración y despliegue continuo de los tres productos del ecosistema **Children Path** (*Web Services*, *Web Application* y *Landing Page*).
+
+##### **1. Dinámica de Trabajo y Participación por Producto**
+
+La distribución de responsabilidades permitió avanzar en paralelo sin conflictos de integración, asegurando la participación del equipo en los tres repositorios:
+
+* **Web Services (`children-path-backend`):**
+  * **Diana Pareja Caceres (`DianaParejaCaceres`):** Implementación integral (dominio, repositorios en Entity Framework Core, comandos/consultas y controladores REST) de los *Bounded Contexts* de `Trips`, `Attendance`, `Assignments` y `Subscriptions`.
+  * **Brandon (`Brandon1677`):** Desarrollo completo de los módulos `Students` (`StudentManagementController`) y `Drivers` (`DriverManagementController` y `DriversController`), además de la estandarización global de rutas bajo convención *kebab-case*.
+  * **Luis Alonso Huaco Oliva (`perghormaru-pixel`):** Configuración de persistencia relacional en MySQL (`AppDbContext` y migraciones de tablas), refactorización transversal de los contextos `IAM`, `Dashboard`, `Alerts`, `Analytics`, `Fleet`, `Profiles` y `Companies`, y consolidación unificada de endpoints.
+* **Web Application (`children-path-web-application`):**
+  * **Integración y Despliegue (`perghormaru-pixel`, `Brandon1677`, `DianaParejaCaceres`):** Conexión de los servicios API (`*-api.js`) y tiendas Pinia con los contratos REST del backend, creación de la vista de gestión de perfiles (`Profile`), validación funcional de flujos operativos por rol y empaquetado de la versión `release/4.0.0` hacia `main` para su publicación en Firebase Hosting.
+* **Landing Page (`children-path-website`):**
+  * **Actualización y Mantenimiento Continuo (`Brandon1677`, `perghormaru-pixel`, `DianaParejaCaceres`):** Incorporación de la sección *About the Team* con video institucional embebido, ajustes de contraste tipográfico, actualización de información del producto, depuración de recursos estáticos y revisión visual de contenidos y perfiles del equipo desplegados en GitHub Pages.
+
+##### **2. Evidencias de Analíticos de Colaboración (`Insights`) y Commits en GitHub**
+
+A continuación, se presentan las métricas de contribución extraídas de **GitHub Insights (`Contributors`)** para cada repositorio del proyecto al cierre del Sprint 4:
+
+* **Figura 5.11:** *Analíticos de contribución e historial de actividad del equipo en `children-path-backend` (Web Services).*
+
+![Figura 5.11](../assets/chapter-5/sprint4-insights-backend.png)
+
+* **Figura 5.12:** *Analíticos de contribución e historial de actividad del equipo en `children-path-web-application` (Web Application).*
+
+![Figura 5.12](../assets/chapter-5/sprint4-insights-webapp.png)
+
+* **Figura 5.13:** *Analíticos de contribución e historial de actividad del equipo en `children-path-website` (Landing Page).*
+
+![Figura 5.13](../assets/chapter-5/sprint4-insights-landing.png)
+
+**Historial de Commits Representativos del Sprint 4 por Repositorio:**
+
+* **Web Services (`children-path-backend`):**
+  * `453df08` — Estandarización de nomenclatura de rutas REST en formato *kebab-case*.
+  * `565f783` / `40610b5` — Configuración de esquemas SQL y habilitación de persistencia relacional en MySQL.
+  * `d32aef0` / `9218bd3` / `66a64a4` / `fb68f45` — Integración de *Pull Requests* para los *Bounded Contexts* de `Assignments`, `Students`, `Drivers` y `Subscriptions`.
+  * `fa9cab4` / `5e5e806` / `1e2f1cc` — Refactorización transversal de controladores, *snapshots* de alertas/analítica y unificación de endpoints.
+* **Web Application (`children-path-web-application`):**
+  * `15a513c` / `3813ff8` — Refactorización e integración de endpoints del backend en los servicios de infraestructura del frontend.
+  * `32ac5f4` / `f27af73` — Implementación de la vista y flujo de gestión de perfiles de usuario (`Profile`).
+  * `91793f2` / `443527f` — Consolidación de `develop` e integración de `release/4.0.0` en la rama `main` para producción.
+* **Landing Page (`children-path-website`):**
+  * `24716e5` — Limpieza y depuración de archivos de fuentes estáticas del portal.
+  * `b4c0af5` / `68603df` — Actualización de la sección del equipo e inserción del video institucional (*Pull Request #12*).
+  * `c27cede` / `9819f52` — Ajuste visual de contraste en el encabezado de la sección *About the Team* (*Pull Request #13*).
+
+##### **3. Lecciones Aprendidas y Prácticas de Ingeniería**
+
+| Insight | Descripción |
+| :--- | :--- |
+| **Desacoplamiento por Bounded Contexts (DDD):** | Estructurar el backend en 14 contextos independientes con capas bien definidas de dominio, aplicación e infraestructura permitió que cada integrante desarrollara sus módulos en ramas `feature/*` sin bloquear el avance del resto del equipo. |
+| **Transición Fluida a Persistencia Relacional:** | La unificación de configuraciones de entidades en `AppDbContext` y la siembra controlada de datos (`SeedData`) facilitaron el paso de pruebas aisladas a una base de datos MySQL consistente para validar todos los flujos de negocio. |
+| **Contratos Estandarizados con OpenAPI / Scalar:** | Mantener rutas uniformes (*kebab-case*) y respuestas documentadas en Scalar agilizó la conexión de las tiendas Pinia de la aplicación web con los servicios RESTful reales. |
+| **Automatización de Entregas Continuas:** | La combinación de ramas de lanzamiento (`release/*` hacia `main`) con flujos automatizados en GitHub Pages y compilaciones parametrizadas (`.env.production`) para Firebase Hosting aseguró despliegues ordenados y verificables. |
+
 
 
 ## **5.3. Validation Interviews**
