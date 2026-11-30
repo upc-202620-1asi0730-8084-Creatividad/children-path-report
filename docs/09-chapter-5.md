@@ -1627,7 +1627,7 @@ A continuación, se resume el estado de despliegue, infraestructura y acceso de 
 
 * **Figura 5.7:** *Historial de despliegues automatizados (`github-pages`) y URL pública activa de la Landing Page.*
 
-![Figura 5.7](../assets/chapter-5/sprint4-deploy-landing.png)
+![Figura 5.7](../assets/chapter-5/4-sprint-deploy-landing.png)
 
 2. **Configuración de Entorno de Producción y Compilación de la Web Application:** En el proyecto `children-path-web-application` se parametrizaron las rutas de servicios en `.env.production` y la configuración de Firebase Hosting (`.firebaserc` y `firebase.json`). Posteriormente se ejecutó el comando `npm run build`, generando los activos estáticos optimizados en la carpeta `dist/`.
 
@@ -1645,7 +1645,7 @@ A continuación, se resume el estado de despliegue, infraestructura y acceso de 
 
 * **Figura 5.10:** *Ejecución activa de `ChildrenPath.Platform` (.NET 10.0) junto con las tablas y registros persistidos en `childrenpath_db` (MySQL Workbench).*
 
-![Figura 5.10](../assets/chapter-5/sprint4-deploy-backend.png)
+![Figura 5.10](../assets/chapter-5/4-sprint-deploy-mysql-backend.png)
 
 
 #### **5.2.2.8. Team Collaboration Insights during Sprint**
