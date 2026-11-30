@@ -671,13 +671,11 @@ El alcance priorizó el desarrollo de los Bounded Contexts funcionales y operati
 
 **Sprint Goal & User Stories**
 
-| Campo | Detalle                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| :--- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Sprint 3 Goal** | Our focus is on consolidar un núcleo transaccional real que persista la información operativa de la plataforma (viajes, abordajes, flota e incidencias) y conecte la aplicación web con servicios documentados, reemplazando de forma progresiva los datos simulados, además de optimizar el portal público con contenido institucional y legal. We believe it delivers un respaldo operativo confiable y escalable a los administradores de transporte escolar, permitiéndoles registrar y consultar información real de su operación, y una mayor transparencia y credibilidad a los visitantes del portal.  This will be confirmed when la aplicación web complete los flujos operativos principales consumiendo datos persistidos en base de datos en lugar de la capa simulada, y los servicios REST queden documentados y disponibles para el consumo de los clientes actuales y futuros. |
-| **Sprint 3 Velocity** | 24 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| **Sum of Story Points** | 24 Story Points (US01: 3 SP, US05: 3 SP, US07: 3 SP, US12: 2 SP, US14: 2 SP, US36: 2 SP, US65: 3 SP, US66: 3 SP, US68: 3 SP)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-
-
+| Campo | Detalle |
+| :--- | :--- |
+| **Sprint 3 Goal** | **Our focus is on** offering clearer product previews and legal transparency to new visitors, providing centralized operational control of fleets, school contracts, trips, alerts, and analytics to school transport companies, and providing reliable trip and student boarding traceability to drivers and parents.<br><br>**We believe it delivers** greater confidence in the platform to prospective visitors, higher operational visibility and efficiency to transport administrators, and greater peace of mind regarding student pickup and boarding to drivers and families.<br><br>**This will be confirmed when** new visitors can explore the mobile app previews, team profile, and legal terms on the landing page; transport administrators can manage vehicles, partner schools, students, and operational alerts directly in the web application with persistent records; and drivers can record trip lifecycles and student boarding events that remain available for real-time tracking and review. |
+| **Sprint 3 Velocity** | 24 Story Points |
+| **Sum of Story Points** | 24 Story Points (US01: 3 SP, US05: 3 SP, US07: 3 SP, US12: 2 SP, US14: 2 SP, US36: 2 SP, US65: 3 SP, US66: 3 SP, US68: 3 SP) |                                                                                                                                                                                                               
 
 #### **5.2.3.2. Aspect Leaders and Collaborators**
 
@@ -1438,14 +1436,6 @@ El análisis conjunto de las tres sesiones de validación realizadas con padres 
 
 ### **5.3.3. Evaluations Based on Heuristics**
 
-## **5.4. About-the-Product Video**
-
-| Atributo | Contenido |
-|----------|-----------|
-| **Duración** | 3:31 |
-|**Link**|[Link de about the product](https://www.youtube.com/watch?v=j_AJ4PF_nkI)|
-
-## **5.5. Auditoria Realizada**
 
 #### UX Heuristics & Principles Evaluation
 
@@ -1786,6 +1776,22 @@ La tabla de "Assignment registry" lista 24 asignaciones (según la tarjeta "Tota
 
 **Recomendación:**
 Se debe incorporar una barra de búsqueda encima de la tabla que permita buscar por nombre de estudiante o ID. Asimismo, se deben añadir filtros rápidos (por ejemplo, botones o un menú desplegable) para mostrar solo las asignaciones en estado "Validated", "Pending" o "Conflict". También sería útil permitir la ordenación de las columnas haciendo clic en sus encabezados.
+
+
+## **5.4. About-the-Product Video**
+
+El video *About-the-Product* de **Children Path** presenta nuestra propuesta de valor y modelo de negocio orientado a modernizar y asegurar el transporte escolar. Dirigido tanto a los visitantes del *Landing Page* —interesados en conocer el alcance comercial y los planes de suscripción de la plataforma— como a los usuarios finales de nuestras aplicaciones (empresas de transporte escolar, conductores y padres de familia), el video recorre las funcionalidades clave que respaldan la operación diaria: gestión de flotas y conductores, administración de estudiantes y asignaciones de rutas, control de viajes y abordajes, monitoreo, alertas operativas y gestión de suscripciones.
+
+La narración mantiene un tono cercano, profesional y enfocado en la seguridad y transparencia, consistente con la identidad de **Children Path**. Asimismo, el material audiovisual incorpora el testimonio positivo de un usuario participante en nuestras entrevistas de validación, quien respalda la utilidad y claridad de la plataforma para optimizar el seguimiento y la coordinación del traslado escolar.
+
+| Atributo | Contenido |
+|----------|-----------|
+| **Duración** | 3:31 |
+|**Link**|[Link de about the product](https://www.youtube.com/watch?v=j_AJ4PF_nkI)|
+
+**Vista previa del video:**
+
+![Screenshot del Video About-the-Product de Children Path](../assets/chapter-5/about-the-product.png)
 
 ---
 
