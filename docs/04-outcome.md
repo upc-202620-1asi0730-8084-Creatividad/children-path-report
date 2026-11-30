@@ -23,7 +23,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       </td>
       <td style="text-align: justify; vertical-align: top; padding: 10px;">
         <b>Huaco Oliva, Luis Alonso (u202417743)</b><br>
-        <i><b>AV1:</b></i> Asumió el rol de facilitador general, coordinando las reuniones iniciales de alineamiento y la distribución equitativa de las actividades de elicitación. Lideró la estructuración de los tres segmentos objetivo y supervisó el análisis competitivo preliminar.<br>
+        <i><b>AV1:</b></i> Asumió el rol de facilitador general, coordinando las reuniones iniciales de alineamiento y la distribución equitativa de las actividades de obtención de requisitos. Lideró la estructuración de los tres segmentos objetivo y supervisó el análisis competitivo preliminar.<br>
         <i><b>TB1:</b></i> Lideró la implementación del bounded context transversal <b>Shared</b>, estableciendo las bases reutilizables del frontend: layout principal (AppShell), servicios de navegación, gestión de sidebar y topbar. Asimismo, desarrolló los módulos de <b>Tracking</b>, <b>Dashboard</b> y <b>Routes</b>, coordinando la integración de mapas interactivos y consolidando el flujo operativo central de la aplicación.<br>
         <i><b>AV2:</b></i> Lideró la consolidación y estructuración del Capítulo V del informe, coordinando la integración técnica del backend transaccional en .NET Core (.NET 10) bajo Clean Architecture y Domain-Driven Design (DDD), y dirigiendo la documentación de endpoints RESTful mediante Scalar/OpenAPI en los repositorios de la entrega.<br>
         <i><b>TB2:</b></i> Lideró el despliegue en producción de la infraestructura cloud en Microsoft Azure (<b>Azure Container Apps</b> para <code>children-path-api</code> y <b>Azure Database for MySQL</b> para <code>my-children-path-basedata</code>), dirigiendo la integración full-stack end-to-end entre el backend RESTful (.NET 10) y el frontend en Vue 3 desplegado en Firebase Hosting.<br>
@@ -73,7 +73,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <b>Razuri Ucañan, Piero Alejandro (piero-razuri)</b><br>
         <i><b>AV1:</b></i> Mantuvo espacios colaborativos en línea para la co-creación de interfaces, permitiendo revisiones simultáneas de los artefactos visuales.<br>
         <i><b>TB1:</b></i> Planificó y ejecutó las tareas vinculadas a la consistencia de estilos entre el Landing Page y la aplicación web, integrando las sugerencias de los compañeros en las iteraciones de los mock-ups.<br>
-        <i><b>AV2:</b></i> Participó en las coordinaciones grupales y apoyó en la revisión de los requerimientos de la entrega actual para mantener el consenso en el equipo.<br>
+        <i><b>AV2:</b></i> Participó en las coordinaciones grupales y apoyó en la revisión de los requisitos de la entrega actual para mantener el consenso en el equipo.<br>
         <hr style="border: 0.5px solid #ccc; margin: 8px 0;">        
         <b>Soto Palacios, Brandon Wilder (u202315640)</b><br>
         <i><b>AV1:</b></i> Estableció acuerdos de trabajo y estimaciones temporales realistas para la formulación de los supuestos de Lean UX, asegurando que todos los miembros comprendieran los objetivos.<br>

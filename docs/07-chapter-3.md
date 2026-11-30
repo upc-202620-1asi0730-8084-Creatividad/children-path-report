@@ -222,7 +222,7 @@ En esta sección se definen los requisitos funcionales del sistema mediante Epic
 <tr>
     <td class="user-story-id" style="text-align:center">US06</td>
     <td style="text-align:center">Notificar a los padres por incidencia</td>
-    <td>Como <strong>sistema</strong>, quiero notificar automáticamente a los padres cuando se registra una incidencia que afecta la ruta de sus hijos, para mantenerlos informados sin intervención manual del conductor.</td>
+    <td>Como <strong>padre de familia</strong>, quiero notificar automáticamente a los padres cuando se registra una incidencia que afecta la ruta de sus hijos, para mantenerlos informados sin intervención manual del conductor.</td>
     <td class="acceptance-criteria">
         <ul>
             <li><strong>Dado que</strong> se registra una incidencia que afecta los tiempos estimados, <strong>cuando</strong> el sistema calcula el nuevo tiempo de llegada, <strong>entonces</strong> envía una notificación push a los padres de los estudiantes afectados con el mensaje "El bus se retrasará X minutos".</li>
@@ -1211,6 +1211,7 @@ En esta sección se definen los requisitos funcionales del sistema mediante Epic
 
 ## **3.2. Impact Mapping**
 
+El *Impact Mapping* de **Children Path** alinea los objetivos de negocio (*Business Goals* bajo criterios SMART) con los actores clave del ecosistema —padres de familia, conductores independientes y administradores de empresas de transporte escolar— y los cambios de comportamiento esperados (*Impacts*) para alcanzar dichas metas. A partir de estos impactos se derivan los entregables funcionales (*Deliverables*) —como el seguimiento GPS en tiempo real, las alertas automatizadas de proximidad, el registro digital de asistencia y el panel centralizado de flota— que dan origen directo a las Epics y User Stories del proyecto.
 
 ![Impact Mapping](https://raw.githubusercontent.com/upc-202610-1asi0730-8084-Creatividad/children-path-report/develop/assets/chapter-3/Impact%20map-tb1.png)
 
@@ -1219,7 +1220,7 @@ En esta sección se definen los requisitos funcionales del sistema mediante Epic
 
 ## **3.3. Product Backlog**
 
-En esta sección se presenta el Product Backlog priorizado por valor de negocio para los distintos actores de la plataforma. Siguiendo las directrices metodológicas, las historias de usuario asociadas al sitio web estático (Landing Page) han sido situadas al inicio para su despliegue y validación temprana desde el Sprint 1. Asimismo, los ítems han sido estimados en Story Points utilizando la escala estándar (1, 2, 3, 5, 8).
+En esta sección se presenta el Product Backlog priorizado por valor de negocio para los distintos actores de la plataforma. Siguiendo los lineamientos del marco de trabajo ágil, las historias de usuario asociadas al sitio web estático (Landing Page) han sido situadas al inicio para su despliegue y validación temprana desde el Sprint 1. Asimismo, los ítems han sido estimados en Story Points utilizando la escala estándar (1, 2, 3, 5, 8).
 
 | # Orden | User Story Id | Título | Descripción | Story Points |
 | :---: | :---: | :--- | :--- | :---: |

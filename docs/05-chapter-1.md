@@ -17,7 +17,7 @@ Convertirnos en la plataforma líder y referente de seguridad en el transporte e
 **Objetivos de la Startup**
 
 - Optimizar la gestión del transporte escolar a través de herramientas digitales que reemplacen los procesos manuales.
-- Diseñar una aplicación intuitiva y accesible que facilite la interacción entre padres y conductores.
+- Diseñar una solución web intuitiva y accesible que facilite la interacción entre padres, conductores y empresas de transporte escolar.
 - Promover la adopción tecnológica en el sector del transporte escolar, fomentando soluciones modernas y eficientes.
 - Establecer alianzas estratégicas con instituciones educativas y servicios de transporte para ampliar la cobertura del servicio.
 
@@ -45,6 +45,7 @@ Convertirnos en la plataforma líder y referente de seguridad en el transporte e
         <br>
 <p><b>Sobre mí:</b></p>
 <p>Me apasiona aprender y disfruto adquirir nuevos conocimientos. Tengo conocimientos de HTML y lógica de programación, y actualmente curso las asignaturas de Aplicaciones Web. Me considero una persona que busca aprender las cosas de manera adecuada para poder aplicarlas en diferentes contextos y evitar limitar el conocimiento a un solo tema.</p>
+        </td>
     </tr>
           <tr>
       <td width="30%" align="center" valign="middle">
@@ -60,6 +61,7 @@ Convertirnos en la plataforma líder y referente de seguridad en el transporte e
         <br>
 <p><b>Sobre mí:</b></p>
 <p>Estudiante de software con alta capacidad de aprendizaje y gusto por la excelencia técnica. Cuento con formación en lógica de programación, HTML y desarrollo de Aplicaciones Web. Me considero una persona meticulosa y orientada al detalle, enfocada en dominar las tecnologías desde su raíz para aplicarlas de forma versátil y con criterio en diversos contextos digitales.</p>
+        </td>
     </tr>
            <tr>
       <td width="30%" align="center" valign="middle">
@@ -112,7 +114,7 @@ En este contexto, el principal problema que buscamos abordar es la falta de form
 
 * **¿Cómo?**
 
-  El problema se refleja en tiempos de espera innecesarios, congestión en los puntos de recojo y llamadas constantes al conductor preguntando por su ubicación. Para solucionarlo, proponemos **Children Path**, una aplicación que permite a los usuarios visualizar la ubicación del vehículo escolar y recibir notificaciones sobre el estado del viaje.
+  El problema se refleja en tiempos de espera innecesarios, congestión en los puntos de recojo y llamadas constantes al conductor preguntando por su ubicación. Para solucionarlo, proponemos **Children Path**, una plataforma web adaptable (conformada por un Landing Page, una aplicación web y servicios RESTful) que permite a los usuarios visualizar el estado del viaje escolar y recibir notificaciones oportunas.
 
 * **¿Cuánto?**
 
@@ -125,7 +127,7 @@ En este contexto, el principal problema que buscamos abordar es la falta de form
 
 **Lo que los productos y servicios existentes no logran resolver es** la ausencia de una solución integrada, accesible y de bajo costo que proporcione alertas automatizadas de proximidad y trazabilidad de abordaje en tiempo real sin obligar al conductor a manipular dispositivos móviles mientras opera el vehículo.
 
-**Nuestro producto, Children Path, abordará esta brecha mediante** una plataforma web y móvil que automatiza las notificaciones de llegada y paradas, registra digitalmente la asistencia con mínima interacción del chofer y centraliza el monitoreo en vivo para brindar tranquilidad a las familias y optimizar la logística vehicular.
+**Nuestro producto, Children Path, abordará esta brecha mediante** una plataforma web adaptable (responsive) que automatiza las notificaciones de llegada y paradas, registra digitalmente la asistencia con mínima interacción del chofer y centraliza el monitoreo en vivo para brindar tranquilidad a las familias y optimizar la logística vehicular.
 
 **Nuestro enfoque inicial se centrará en** conductores independientes y padres de familia de colegios privados en distritos de alta demanda de Lima Metropolitana.
 
@@ -153,16 +155,16 @@ En este contexto, el principal problema que buscamos abordar es la falta de form
 
 **User Outcome and Benefit Assumptions**
 * Para los Padres:
-* Obtienen tranquilidad y reducen el estrés cotidiano al visualizar la posición del transporte escolar en tiempo real sin tener que interrumpir al conductor.
-* Anticipan la salida del hogar mediante notificaciones automáticas previas a la llegada de la unidad, optimizando sus tiempos matutinos.
-* Cuentan con confirmación inmediata del abordaje y llegada del menor al colegio o domicilio
+  * Obtienen tranquilidad y reducen el estrés cotidiano al visualizar la posición del transporte escolar en tiempo real sin tener que interrumpir al conductor.
+  * Anticipan la salida del hogar mediante notificaciones automáticas previas a la llegada de la unidad, optimizando sus tiempos matutinos.
+  * Cuentan con confirmación inmediata del abordaje y llegada del menor al colegio o domicilio
   
 * Para los Conductores:
-* Conducen con mayor seguridad al volante eliminando la necesidad de responder llamadas o audios de WhatsApp en pleno tráfico.
-* Ahorran tiempo en paradas y reducen el consumo innecesario de combustible al encontrar a los alumnos listos en la puerta gracias a las alertas de proximidad.
-* Simplifican el pase de lista diario a un solo toque en pantalla en lugar de planillas manuales en papel.
+  * Conducen con mayor seguridad al volante eliminando la necesidad de responder llamadas o audios de WhatsApp en pleno tráfico.
+  * Ahorran tiempo en paradas y reducen el consumo innecesario de combustible al encontrar a los alumnos listos en la puerta gracias a las alertas de proximidad.
+  * Simplifican el pase de lista diario a un solo toque en pantalla en lugar de planillas manuales en papel.
 * Para los Administradores:
-* Visualizan el estado consolidado de su flota en un panel centralizado para detectar demoras e imprevistos de forma proactiva.
+  * Visualizan el estado consolidado de su flota en un panel centralizado para detectar demoras e imprevistos de forma proactiva.
 
 **Feature Assumptions**
 
