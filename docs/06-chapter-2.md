@@ -88,7 +88,7 @@ BatOnRoute es un software de origen europeo que ayuda a gestionar las rutas del 
     </tr>
     <tr>
       <td><b>Productos y servicios</b></td>
-      <td>App para padres y conductores, ubicación en tiempo real y panel web con control de asistencia.</td>
+      <td>Aplicación web adaptable (responsive) para padres, conductores y administradores con ubicación en tiempo real y control de asistencia.</td>
       <td>App de rastreo con registro digital y validación por QR.</td>
       <td>Plataforma web, apps y herramientas para organizar rutas.</td>
       <td>Aplicaciones móviles, panel administrativo e informes de ruta.</td>
@@ -102,7 +102,7 @@ BatOnRoute es un software de origen europeo que ayuda a gestionar las rutas del 
     </tr>
     <tr>
       <td><b>Canales de distribución<br>(Web y/o móvil)</b></td>
-      <td>Aplicación móvil y plataforma web.</td>
+      <td>Plataforma web adaptable (Desktop Web y Mobile Web Browser).</td>
       <td>Aplicación móvil y plataforma web.</td>
       <td>Aplicación móvil y plataforma web.</td>
       <td>Aplicación móvil y plataforma web.</td>
@@ -1504,7 +1504,7 @@ Las tareas han sido evaluadas según dos variables: frecuencia, es decir, qué t
 
 <br>
 
-El análisis de la User Task Matrix muestra una clara diferencia en las necesidades operativas de los tres segmentos, lo que justifica el diseño de interfaces diferenciadas dentro de la plataforma. Por un lado, el Segmento 1 necesita una interfaz móvil enfocada en la ejecución, que priorice la navegación con la menor interacción posible y un registro de asistencia rápido, ya que sus tareas se realizan mientras el vehículo está en movimiento y su atención debe mantenerse en la conducción. Por otro lado, el Segmento 2 requiere una visión más amplia del sistema a través de un panel centralizado que facilite el monitoreo de múltiples unidades y la gestión eficiente de incidentes. Finalmente, el Segmento 3 necesita una interfaz simple y pasiva, centrada en recibir notificaciones claras y visualizar la ubicación del vehículo, ya que su principal necesidad es la tranquilidad y no la operación del servicio.
+El análisis de la User Task Matrix muestra una clara diferencia en las necesidades operativas de los tres segmentos, lo que justifica el diseño de interfaces diferenciadas dentro de la plataforma. Por un lado, el Segmento 1 necesita una interfaz web adaptable a dispositivos móviles enfocada en la ejecución, que priorice la navegación con la menor interacción posible y un registro de asistencia rápido, ya que sus tareas se realizan mientras el vehículo está en movimiento y su atención debe mantenerse en la conducción. Por otro lado, el Segmento 2 requiere una visión más amplia del sistema a través de un panel centralizado que facilite el monitoreo de múltiples unidades y la gestión eficiente de incidentes. Finalmente, el Segmento 3 necesita una interfaz simple y pasiva, centrada en recibir notificaciones claras y visualizar la ubicación del vehículo, ya que su principal necesidad es la tranquilidad y no la operación del servicio.
 
 Existe una clara diferencia entre los tres, pero también se revela un punto común clave: la comunicación entre los actores. Los Segmentos 1, 2 y 3 presentan una alta frecuencia en el envío y la recepción de información, lo que genera una carga operativa significativa. En el caso de los padres, esta carga se traduce en ansiedad y dependencia del celular; en el de los conductores, en distracciones al volante; y en el de las empresas, en horas perdidas coordinando manualmente. Esta coincidencia confirma que la automatización de las notificaciones de proximidad y el registro digital de asistencia abordan directamente el problema compartido por los tres segmentos, ya que reducen la necesidad de llamadas y mensajes. De esta manera, el conductor puede concentrarse en manejar sin distracciones, el administrador deja de depender de la coordinación manual y el padre obtiene la tranquilidad que busca, cumpliendo así con el objetivo central de la solución.
 
@@ -1580,7 +1580,7 @@ El Big Picture Event Storming permitió al equipo de **Creatividad** obtener una
 
 ## **2.5. Ubiquitous Language**
 
-Ubiquitous Language is a common and standardized vocabulary shared by the development team and domain experts, who in this case are school transportation drivers, administrators, and parents. It is a type of glossary that ensures all stakeholders share the same understanding of the key business concepts, reducing ambiguity in requirements specification and source code.
+El *Ubiquitous Language* (Lenguaje Ubicuo) es un vocabulario común y estandarizado compartido entre el equipo de desarrollo y los expertos del dominio, quienes en este caso son los conductores de transporte escolar, los administradores y los padres de familia. Funciona como un glosario que garantiza que todos los involucrados compartan el mismo entendimiento sobre los conceptos clave del negocio, reduciendo ambigüedades en la especificación de requisitos y en el código fuente.
 
 * **School Transport Operator / Company (Empresa Operadora de Transporte Escolar):** Entidad o persona natural autorizada legalmente para gestionar y prestar el servicio de traslado escolar mediante una flota asignada.
 * **School Route (Ruta Escolar):** Secuencia planificada de puntos de recogida y paradas ordenadas cronológicamente para el traslado diario de estudiantes entre sus hogares y la institución educativa.
