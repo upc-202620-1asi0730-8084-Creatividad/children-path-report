@@ -1633,20 +1633,23 @@ A continuación, se resume el estado de despliegue, infraestructura y acceso de 
 
 * **Figura 5.8:** *Configuración de variables de producción (`.env.production`) y generación exitosa del bundle `dist/` mediante `npm run build`.*
 
-![Figura 5.8](../assets/chapter-5/sprint4-deploy-webapp-build.png)
+![Figura 5.8](../assets/chapter-5/4-sprint-deploy-webapp-build.png)
 
-3. **Verificación de Disponibilidad de la Web Application en Firebase Hosting:** Una vez desplegado el paquete de compilación en Firebase Hosting, se validó el acceso público a través del navegador en `https://children-path-4d5c3.web.app/iam`, comprobando la carga correcta de la interfaz de inicio de sesión por rol.
+3. **Despliegue y Verificación en Firebase Hosting:** Se vinculó el proyecto `Children-Path` (`children-path-4d5c3`) en Firebase Console y se ejecutó la publicación del paquete de compilación (`dist/`), verificando tanto el registro de implementación en la nube como el acceso público en `https://children-path-4d5c3.web.app/iam`.
 
-* **Figura 5.9:** *Aplicación web de Children Path desplegada y operativa en Firebase Hosting (`children-path-4d5c3.web.app`).*
+* **Figura 5.9:** *Panel de Firebase Console (`Children-Path`) confirmando el estado de implementación en Hosting (`30 nov 2026`).*
 
-![Figura 5.9](../assets/chapter-5/sprint4-deploy-webapp-live.png)
+![Figura 5.9](../assets/chapter-5/4-sprint-deploy-frontend.jpg)
+
+* **Figura 5.10:** *Aplicación web de Children Path desplegada y operativa en el navegador (`children-path-4d5c3.web.app`).*
+
+![Figura 5.10](../assets/chapter-5/4-sprint-login-evidence.png)
 
 4. **Ejecución del Backend RESTful e Integración con Base de Datos MySQL:** Se levantó la solución `ChildrenPath.Backend` en JetBrains Rider verificando la inicialización automática del esquema relacional (`EnsureCreatedAsync`) y la carga de datos semilla en la instancia `childrenpath_db` de MySQL Workbench.
 
-* **Figura 5.10:** *Ejecución activa de `ChildrenPath.Platform` (.NET 10.0) junto con las tablas y registros persistidos en `childrenpath_db` (MySQL Workbench).*
+* **Figura 5.11:** *Ejecución activa de `ChildrenPath.Platform` (.NET 10.0) junto con las tablas y registros persistidos en `childrenpath_db` (MySQL Workbench).*
 
-![Figura 5.10](../assets/chapter-5/4-sprint-deploy-mysql-backend.png)
-
+![Figura 5.11](../assets/chapter-5/4-sprint-deploy-mysql-backend.png)
 
 #### **5.2.4.8. Team Collaboration Insights for Sprint Review**
 
