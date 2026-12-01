@@ -30,6 +30,6 @@ En el video *About-the-Team*, el equipo **Creatividad** presenta una síntesis i
 
 | Atributo | Contenido |
 | :--- | :--- |
-| **Duración** | 00:08:56 |
-| **Enlace Microsoft Stream** | [Video About-the-Team — Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315640_upc_edu_pe/IQClQkoHJIT3S64s73dxrU7dAV0t60DwLLBconzXwRJapmY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1ahbeO) |
+| **Duración** | 00:08:37 |
+| **Enlace Microsoft Stream** | [Video About-the-Team — Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202315640_upc_edu_pe/IQCLq1nQ3hHbQrH-Ta56xo0XAdlhZet_iCQrK7BhPpUnVjY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fI2ET3) |
 | **Secuencia de Contenido (`hh:mm:ss`)** | `00:00:05` – Proceso de trabajo del equipo (sesiones reales y narración en off)<br>`00:04:42` – Testimonio de Brandon Wilder Soto Palacios<br>`00:06:37` – Testimonio de Diana Pareja Cáceres<br>`00:07:35` – Testimonio de Luis Alonso Huaco Oliva |
